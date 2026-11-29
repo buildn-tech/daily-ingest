@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agent Fleet Ops Comes Home — Daily Ingest 2026-11-29</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+        --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+        --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      h3 { font-size:1rem; font-weight:700; margin:0 0 .35rem; }
+      a { color:var(--deep); }
+      a.src { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:11px; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); font-family:var(--sans); font-weight:600; }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; margin-top:1rem; }
+      .callout.red { border-left-color:var(--red); background:#fef2f2; color:#7f1d1d; }
+      .hl { background:rgba(207,230,106,.6); padding:0 .15em; }
+      .readout { font-size:1.02rem; color:var(--muted); max-width:52rem; }
+      .item { border-top:1px solid var(--line); padding:1.1rem 0; }
+      .item:first-of-type { border-top:none; }
+      .item p { margin:.35rem 0; font-size:.93rem; }
+      .item .meta { font-size:.8rem; color:var(--muted); font-family:ui-monospace,Menlo,monospace; }
+      .item .what { color:var(--ink); }
+      .why { color:var(--muted); }
+      .kv { width:100%; border-collapse:collapse; font-size:.86rem; margin:1rem 0; }
+      .kv th, .kv td { border:1px solid var(--line); padding:.45rem .6rem; text-align:left; vertical-align:top; }
+      .kv th { background:#f8fafc; color:var(--muted); font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; }
+      .yes { color:#166534; font-weight:600; } .part { color:var(--amber); font-weight:600; } .no { color:var(--red); font-weight:600; }
+      .trail li { margin:.2rem 0; font-size:.88rem; }
+      .back { font-size:.85rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22"><path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/><path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/><path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/></svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Agent Fleet Ops Comes Home</h1>
+        <p class="meta" style="color:var(--muted);font-size:.85rem;">Daily Ingest Dossier &middot; 2026-11-29</p>
+        <p class="readout">Running one coding agent is solved. Running several &mdash; across machines, accounts, and trust levels &mdash; is the fresh problem, and this weekend produced a self-hosted control plane for it, a hosted answer inside ChatGPT that people are actually reviewing, and two very different demos of what an always-on agent does with a cloud computer.</p>
+      </header>
+      <section>
+
+        <article class="card">
+          <h2>Signal map</h2>
+          <div class="badges"><span class="badge good">Strong signal</span><span class="badge">agents &middot; orchestration &middot; self-hosting</span></div>
+          <div class="diagram">
+            <svg viewBox="0 0 640 150" role="img" aria-label="Fleetlayer sits between local agents on laptop and home server, with rules, approvals, audit; OpenAI dots is the hosted counterpart; Tesseracted LLM.OS shows local agents shrinking into the browser">
+              <defs><marker id="a1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="10" y="30" width="120" height="42" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="70" y="56" text-anchor="middle" class="label">Laptop agents</text>
+              <rect x="10" y="88" width="120" height="42" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="70" y="114" text-anchor="middle" class="label">Home server</text>
+              <line x1="130" y1="51" x2="210" y2="66" stroke="#94a3b8" marker-end="url(#a1)"/>
+              <line x1="130" y1="109" x2="210" y2="90" stroke="#94a3b8" marker-end="url(#a1)"/>
+              <rect x="210" y="52" width="170" height="52" rx="6" fill="#fff" stroke="#01dc82" stroke-width="1.5"/>
+              <text x="295" y="74" text-anchor="middle" class="label" fill="#033330">Fleetlayer control plane</text>
+              <text x="295" y="92" text-anchor="middle" class="label">rules &middot; approvals &middot; audit</text>
+              <line x1="380" y1="78" x2="450" y2="78" stroke="#94a3b8" stroke-dasharray="4 4" marker-end="url(#a1)"/>
+              <rect x="450" y="52" width="90" height="52" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="495" y="74" text-anchor="middle" class="label">OpenAI dots</text>
+              <text x="495" y="92" text-anchor="middle" class="label">hosted twin</text>
+              <line x1="540" y1="78" x2="590" y2="78" stroke="#94a3b8" marker-end="url(#a1)"/>
+              <rect x="576" y="52" width="56" height="52" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="604" y="82" text-anchor="middle" class="label">LLM.OS</text>
+            </svg>
+          </div>
+          <p class="why" style="font-size:.9rem;">Same day pattern: multi-agent fleets get a self-hosted brain, a hosted one, and a chip-scale one. Review and rules are the shared primitive.</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="https://fleetlayer.ai/">Fleetlayer: a control layer for your fleet of AI agents</a></h2>
+          <div class="badges"><span class="badge good">Try this week</span><span class="badge">source-available</span></div>
+          <ul class="facts">
+            <li>github.com/fleetlayer/fleetlayer &middot; Show HN &middot; Linux/macOS &middot; built on herdr sessions</li>
+          </ul>
+          <p class="what"><strong>What it is.</strong> Self-hosted control plane that connects Claude Code, Codex, Gemini CLI and pi sessions across laptop, home server and VPS under one set of rules: cross-machine agent messaging, webhooks routed to the session that owns the branch, shared browser via Playwright MCP, per-role secrets from 1Password, per-role egress allowlists, a timed admin window, and a tamper-evident audit log. Each machine runs a small node with one outbound connection, so it works behind NAT.</p>
+          <p class="why"><strong>Why it matters.</strong> This is the missing layer for exactly the setup Buildn runs: several agents, several machines, secrets that must not cross roles, and approvals that must be legible. The access-rule and untrusted-input design (email-reading agents run as their own Unix user and can only message you) is the cleanest published implementation of the trust boundaries Buildn OS encodes as task gates.</p>
+          <p class="what"><strong>Buildn use.</strong> Run it between the existing Pi/agent sessions and the home infra node; its webhooks-that-find-the-right-agent pattern maps directly to Buildn OS task notifications. Also a reference architecture for the Env Vault local-trusted MCP story (per-role secrets, machine-bound keys, no central secret storage).</p>
+          <p class="why"><strong>Caveat.</strong> Early and source-available, not open-source-licensed; expect breaking changes; Linux-first for the strict isolation features.</p>
+          <p class="what"><strong>Action.</strong> Install on the home server, connect one Claude Code session and one pi session, set an access rule that keeps the email-triage agent from messaging infra.</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="https://openai.com/index/introducing-dots/">OpenAI dots, one quarter in: always-on agents with review built in</a></h2>
+          <div class="badges"><span class="badge warn">Material update</span><span class="badge">product</span></div>
+          <ul class="facts">
+            <li>Launched Sep 29, 2026 &middot; expanded to GPT-6.1 Terra Nov 3 &middot; third-party reviews now out</li>
+          </ul>
+          <p class="what"><strong>What it is.</strong> The always-on personal agent with its own cloud computer, connected apps, read-only background &ldquo;proactive research,&rdquo; auto-review of consequential actions, and specialist dots with enterprise identity. It is the hosted mirror image of everything Fleetlayer self-hosts.</p>
+          <p class="why"><strong>Why it matters now.</strong> The early-review cycle landed this week and the consistent verdict is that safety design is best-in-class but friction and price cap daily usefulness. The transferable pattern is not the product, it is the control set: read-only defaults for background work, approval gates keyed to consequence, activity you can inspect mid-run.</p>
+          <p class="what"><strong>Buildn use.</strong> Borrow the auto-review taxonomy (proceed / approve / must-do-yourself) for Buildn OS HITL gates. Watch specialist dots as the template for agent identity + IT provisioning in client work.</p>
+          <p class="why"><strong>Caveat.</strong> 3/5-style reviews cite friction; not available in EEA/UK at launch; enterprise pilots only for specialist dots.</p>
+          <p class="what"><strong>Action.</strong> Read the safety write-up, not the launch film: openai.com/index/how-we-build-safety-security-and-privacy-into-dots.</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="https://tesseracted.com/experiments-llm-os/">LLM.OS: Qwen in a browser tab from a 76 KB WebAssembly engine</a></h2>
+          <div class="badges"><span class="badge good">Practical demo</span><span class="badge spec">benchmark carefully</span></div>
+          <ul class="facts">
+            <li>Qwen3.5-2B Q4_K_M in-browser &middot; ~39 tok/s on M3 Max &middot; Zig&rarr;wasm32 &middot; no server in inference</li>
+          </ul>
+          <p class="what"><strong>What it is.</strong> A personal agent loop that runs entirely in a tab: 4-bit weights cached in the browser, a 76 KB Zig-compiled wasm engine computing every token on the CPU, an embedded Python sandbox (Pyodide) for the arithmetic small models get wrong, and opt-in search as the only egress.</p>
+          <p class="why"><strong>Why it matters.</strong> The game-demo section is the real find: a model classifying one of four one-token labels per frame, reading only changed tokens against a saved state, hits ~56 decisions/second. That is a recipe for cheap, private agent decisions &mdash; classification not generation &mdash; that applies far beyond games (routing gates, triage, form actions).</p>
+          <p class="what"><strong>Buildn use.</strong> Prototype a zero-backend client-side agent surface for Env Vault demos where nothing may leave the device; steal the &ldquo;decision = 4-row classification&rdquo; trick for cheap local intent gates.</p>
+          <p class="why"><strong>Caveat.</strong> Small models, confident wrong answers; prompt-reading is 5x slower than llama.cpp; author publishes exact logs deltas &mdash; read the limits section.</p>
+          <p class="what"><strong>Action.</strong> Open the page, run /bench, then read the &ldquo;How the model plays a game&rdquo; section &mdash; that is the part to copy.</p>
+        </article>
+
+        <article class="card">
+          <h2>Use-case matrix</h2>
+          <table class="kv">
+            <tr><th></th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+            <tr><td><strong>Fleetlayer</strong></td><td class="yes">Direct</td><td class="yes">Direct</td><td class="yes">Direct</td><td class="part">Setup cost</td></tr>
+            <tr><td><strong>dots control set</strong></td><td class="yes">Gate taxonomy</td><td class="part">Enterprise pilots</td><td class="yes">Reference</td><td class="no">Price</td></tr>
+            <tr><td><strong>LLM.OS</strong></td><td class="part">Pattern only</td><td class="yes">Private demos</td><td class="yes">Decision trick</td><td class="yes">Free to try</td></tr>
+          </table>
+        </article>
+
+        <article class="card">
+          <h2>Top actions</h2>
+          <ol class="wins">
+            <li>Install Fleetlayer on the home server; wire two sessions and one access rule.</li>
+            <li>Map dots&rsquo; proceed/approve/self taxonomy onto Buildn OS task gates.</li>
+            <li>Run the LLM.OS in-browser agent; note the classification-not-generation trick.</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h2>Source trail</h2>
+          <ul class="facts trail">
+            <li><a class="src" href="https://fleetlayer.ai/">fleetlayer.ai</a> &middot; <a class="src" href="https://github.com/fleetlayer/fleetlayer">github.com/fleetlayer/fleetlayer</a></li>
+            <li><a class="src" href="https://openai.com/index/introducing-dots/">openai.com/index/introducing-dots</a> &middot; <a class="src" href="https://www.eesel.ai/blog/openai-dots-review">eesel.ai dots review</a></li>
+            <li><a class="src" href="https://tesseracted.com/experiments-llm-os/">tesseracted.com/experiments-llm-os</a></li>
+          </ul>
+        </article>
+
+      </section>
+    </main>
+  </body>
+</html>

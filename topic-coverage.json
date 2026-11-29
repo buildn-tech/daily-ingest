@@ -2057,6 +2057,30 @@
       "times_covered": 1,
       "last_covered": "2026-11-28",
       "last_selection_rationale": "Extends Nov 23 local-models lane with hardware leverage instead of weights: AMD RDNA llama.cpp patches (~2x prefill), Rayshader 1.0, chiller-free datacenter economics."
+    },
+    "agent-fleet-ops": {
+      "title": "Agent Fleet Ops Comes Home",
+      "times_covered": 1,
+      "last_covered": "2026-11-29",
+      "last_selection_rationale": "Nov 28 covered the agent skill/tooling wave; the frontier moved up a layer to governing whole fleets across machines. Fleetlayer (self-hosted control plane) is new to the archive; dots appears only as a material control-plane update (Nov 3 model expansion, first third-party reviews); LLM.OS contributes the classification-not-generation decision trick."
+    },
+    "platform-email-mailbox": {
+      "title": "Your Mailbox Is Not a Platform",
+      "times_covered": 1,
+      "last_covered": "2026-11-29",
+      "last_selection_rationale": "Gmail's Send-as removal (Jan 2027) and PocketBase's completed GitHub exit are fresh platform-term changes with no prior coverage; the understanding essay and webOS Archive rescue story give the lane human counterweights. Zero overlap with Nov 28 breach-focused platform-trust lane."
+    },
+    "compilers-fp-numerics": {
+      "title": "Compilers and the Numbers Beneath",
+      "times_covered": 1,
+      "last_covered": "2026-11-29",
+      "last_selection_rationale": "Fills a deliberate gap: no compiler/numerics lane since Nov 26 formal-math (which was proof verification, not runtime performance). Rust 1.102 trait solver with a 28x benchmark win, low-precision FP papers, softfpu differential testing, Lua-as-query-language; all four sources new."
+    },
+    "local-serving-engineering": {
+      "title": "Local Serving: From Toy to Measured",
+      "times_covered": 1,
+      "last_covered": "2026-11-29",
+      "last_selection_rationale": "Extends Nov 28's local-inference lane from models to the serving layer with entirely new sources: measured 101 tok/s GB10 tuning runbook, WordPress PHP EOL census (runtime-hygiene angle absent since early Nov), RK3588 QEMU port, 45C inlet economics."
     }
   },
   "item_history": [
@@ -4539,6 +4563,126 @@
       "published_or_updated": "2026-11-26",
       "selection_rationale": "First creative-tools lane since Nov 22; the signal moved from design platforms to local-first media production. AutoClip is the day's fastest-growing repo (889 stars/day) and its MCP server makes media pipelines agent-callable.",
       "usefulness": "Dashboards inside architecture walkthroughs; novel client demo."
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "agent-fleet-ops",
+      "title": "Fleetlayer: a control layer for your fleet of AI agents",
+      "url": "https://fleetlayer.ai/",
+      "source_type": "product",
+      "published_or_updated": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "agent-fleet-ops",
+      "title": "OpenAI dots: always-on agents with review built in",
+      "url": "https://openai.com/index/introducing-dots/",
+      "source_type": "product",
+      "published_or_updated": "2026-11-03"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "agent-fleet-ops",
+      "title": "LLM.OS: Qwen in a browser tab from a 76 KB WebAssembly engine",
+      "url": "https://tesseracted.com/experiments-llm-os/",
+      "source_type": "product",
+      "published_or_updated": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "platform-email-mailbox",
+      "title": "Gmail kills “Send as” for third-party domains in January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "source_type": "news",
+      "published_or_updated": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "platform-email-mailbox",
+      "title": "PocketBase has left GitHub for its own domain",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "source_type": "release",
+      "published_or_updated": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "platform-email-mailbox",
+      "title": "The importance of understanding what is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "source_type": "blog",
+      "published_or_updated": "2026-11-28"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "platform-email-mailbox",
+      "title": "The webOS Archive: AI as the last-resort maintainer",
+      "url": "https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/",
+      "source_type": "blog",
+      "published_or_updated": "2026-11-27"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "compilers-fp-numerics",
+      "title": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "source_type": "blog",
+      "published_or_updated": "2026-11-28"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "compilers-fp-numerics",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "source_type": "paper",
+      "published_or_updated": "2026-11-28"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "compilers-fp-numerics",
+      "title": "softfpu: a software x87 FPU in Rust, verified against Intel hardware",
+      "url": "https://github.com/robertothais/softfpu",
+      "source_type": "repo",
+      "published_or_updated": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "compilers-fp-numerics",
+      "title": "Lua as a Query Language",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "source_type": "blog",
+      "published_or_updated": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "local-serving-engineering",
+      "title": "101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+      "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+      "source_type": "blog",
+      "published_or_updated": "2026-11-27"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "local-serving-engineering",
+      "title": "Half of WordPress runs PHP that is EOL by January",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "source_type": "blog",
+      "published_or_updated": "2026-11-28"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "local-serving-engineering",
+      "title": "RK3588 emulated in QEMU, booting unmodified Armbian",
+      "url": "https://github.com/petabyt/clanker-rkqemu",
+      "source_type": "repo",
+      "published_or_updated": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "lane": "local-serving-engineering",
+      "title": "45°C inlets just killed the chiller",
+      "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
+      "source_type": "news",
+      "published_or_updated": "2026-11-26"
     }
   ],
   "runs": [
@@ -6218,8 +6362,8 @@
     }
   ],
   "updated_at": "2026-11-25T10:09:32.341830",
-  "last_run": "2026-11-24",
-  "last_editorial_thesis": "The independent-compute layer is being rebuilt in public (Ladybird alpha, GPUI) while agent capability consolidates into portable skills, first-party AI-visibility data, and human-gated ops agents.",
+  "last_run": "2026-11-29T09:04:35.158961+00:00",
+  "last_editorial_thesis": "The weekend's strongest signal is ownership of the loop: who controls a fleet of agents, who controls the mailbox and the forge, and who can verify the numbers beneath the compiler.",
   "coverage_history": [
     {
       "date": "2026-09-13",
@@ -8628,29 +8772,24 @@
   ],
   "last_run_selection": [
     {
-      "lane": "browser-engine-independence",
-      "title": "Independent Engines and Native Platforms",
-      "items": 5
-    },
-    {
-      "lane": "agent-skill-ecosystem",
-      "title": "The Agent Skill and Plugin Economy",
-      "items": 7
-    },
-    {
-      "lane": "runtime-shields",
-      "title": "Runtime Shields Before the Patch",
-      "items": 2
-    },
-    {
-      "lane": "ai-growth-visibility",
-      "title": "AI Visibility Gets First-Party Instruments",
-      "items": 5
-    },
-    {
-      "lane": "agent-ops-reliability",
-      "title": "Agents Take the Ops Pager",
+      "lane": "agent-fleet-ops",
+      "title": "Agent Fleet Ops Comes Home",
       "items": 3
+    },
+    {
+      "lane": "platform-email-mailbox",
+      "title": "Your Mailbox Is Not a Platform",
+      "items": 4
+    },
+    {
+      "lane": "compilers-fp-numerics",
+      "title": "Compilers and the Numbers Beneath",
+      "items": 4
+    },
+    {
+      "lane": "local-serving-engineering",
+      "title": "Local Serving: From Toy to Measured",
+      "items": 4
     }
   ],
   "sources": {
@@ -9186,150 +9325,6 @@
     }
   },
   "recent_runs": [
-    {
-      "date": "2026-09-26",
-      "selected_lanes": [
-        "agentic-developer-surfaces",
-        "agent-systems-evals",
-        "agentic-security-defense",
-        "ai-native-operator-workflows"
-      ],
-      "items": [
-        {
-          "lane": "agentic-developer-surfaces",
-          "title": "GitHub Copilot weekly releases — September 21",
-          "url": "https://github.blog/changelog/2026-09-25-github-copilot-weekly-releases-september-21/",
-          "source_type": "release",
-          "rationale": "The surface area for safe agent operation is moving into ordinary developer tooling."
-        },
-        {
-          "lane": "agentic-developer-surfaces",
-          "title": "Agentic autofix now uses Copilot Memory",
-          "url": "https://github.blog/changelog/2026-09-25-agentic-autofix-now-uses-copilot-memory",
-          "source_type": "improvement",
-          "rationale": "Memory is becoming an active security control, not just a personalization layer."
-        },
-        {
-          "lane": "agentic-developer-surfaces",
-          "title": "Enterprise managed settings in-product validator",
-          "url": "https://github.blog/changelog/2026-09-25-enterprise-managed-settings-in-product-validator",
-          "source_type": "governance",
-          "rationale": "Configuration drift is now treated as an operational failure mode worth catching at the product boundary."
-        },
-        {
-          "lane": "agentic-developer-surfaces",
-          "title": "Usage metrics API adds pull-request review stages",
-          "url": "https://github.blog/changelog/2026-09-25-usage-metrics-api-adds-pull-request-review-stages",
-          "source_type": "measurement",
-          "rationale": "Outcome measurement needs workflow stages, not one aggregate usage number."
-        },
-        {
-          "lane": "agentic-developer-surfaces",
-          "title": "CodeQL 2.27.1",
-          "url": "https://github.blog/changelog/2026-09-25-codeql-2-27-1-adds-c-and-c-query-and-kotlin-2-4-20-support",
-          "source_type": "security release",
-          "rationale": "Agent-generated code increases the value of fast, language-aware security feedback."
-        },
-        {
-          "lane": "agent-systems-evals",
-          "title": "Towards a science of scaling agent systems",
-          "url": "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
-          "source_type": "research",
-          "rationale": "“More agents” is not a design principle; task structure should choose the architecture."
-        },
-        {
-          "lane": "agent-systems-evals",
-          "title": "ARE: scaling up agent environments and evaluations",
-          "url": "https://ai.meta.com/research/publications/are-scaling-up-agent-environments-and-evaluations/",
-          "source_type": "platform/paper",
-          "rationale": "Static benchmarks miss timing, changing state, ambiguity, and coordination failures."
-        },
-        {
-          "lane": "agent-systems-evals",
-          "title": "AIRA₂: Overcoming Bottlenecks in AI Research Agents",
-          "url": "https://ai.meta.com/research/publications/aira-overcoming-bottlenecks-in-ai-research-agents/",
-          "source_type": "research",
-          "rationale": "Throughput, evaluation noise, and rigid operators are separate bottlenecks that compound over long searches."
-        },
-        {
-          "lane": "agent-systems-evals",
-          "title": "OpenAI Agents API",
-          "url": "https://openai.com/index/introducing-the-agents-api/",
-          "source_type": "product release",
-          "rationale": "The harness becomes a deployable primitive; teams can own UX and compute while outsourcing orchestration mechanics."
-        },
-        {
-          "lane": "agentic-security-defense",
-          "title": "Google Cloud + Wiz: agentic defense",
-          "url": "https://cloud.google.com/blog/products/identity-security/next26-redefining-security-for-the-ai-era-with-google-cloud-and-wiz",
-          "source_type": "security platform",
-          "rationale": "Agent security is becoming an operating model spanning identity, runtime, code, and response—not a prompt filter."
-        },
-        {
-          "lane": "agentic-security-defense",
-          "title": "Cisco AI Defense 26.9.3",
-          "url": "https://securitydocs.cisco.com/docs/ai-def/user/168305.dita",
-          "source_type": "release notes",
-          "rationale": "Policy systems are moving toward specific, inspectable rules and operational cost visibility."
-        },
-        {
-          "lane": "agentic-security-defense",
-          "title": "Agent Anomaly Detection",
-          "url": "https://developers.googleblog.com/agent-anomaly-detection-now-in-private-preview-on-the-gemini-enterprise-agent-platform",
-          "source_type": "product preview",
-          "rationale": "Behavioral monitoring is the bridge between static policy and real-world drift."
-        },
-        {
-          "lane": "agentic-security-defense",
-          "title": "GitHub local sandboxing",
-          "url": "https://github.blog/changelog/2026-09-23-local-sandboxing-in-the-github-copilot-app",
-          "source_type": "developer security",
-          "rationale": "Least privilege is finally visible as a normal agent setting rather than an infrastructure-only concern."
-        },
-        {
-          "lane": "agentic-security-defense",
-          "title": "Require proof of presence for high-impact actions",
-          "url": "https://github.blog/changelog/2026-09-24-require-proof-of-presence-for-high-impact-actions",
-          "source_type": "access control",
-          "rationale": "High-impact automation needs a human signal at the moment of consequence, not only at setup."
-        },
-        {
-          "lane": "ai-native-operator-workflows",
-          "title": "How AI-native companies turn workflows into operating capability",
-          "url": "https://openai.com/index/ai-native-company-workflows/",
-          "source_type": "operator playbook",
-          "rationale": "The transferable pattern is not “use an agent”; it is encode a repeatable job with context, permissions, checks, and an owner."
-        },
-        {
-          "lane": "ai-native-operator-workflows",
-          "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
-          "url": "https://openai.com/index/proaction/",
-          "source_type": "case study",
-          "rationale": "A visual artifact can compress the gap between discovery, sales, product, and engineering."
-        },
-        {
-          "lane": "ai-native-operator-workflows",
-          "title": "1Password increases engineering productivity 21% with Codex",
-          "url": "https://openai.com/index/1password/",
-          "source_type": "case study",
-          "rationale": "Speed and security are designed together instead of traded off after the fact."
-        },
-        {
-          "lane": "ai-native-operator-workflows",
-          "title": "V7 gives AI agents institutional memory",
-          "url": "https://openai.com/index/v7/",
-          "source_type": "customer story",
-          "rationale": "Persistent context with source links may matter more than adding more agents."
-        },
-        {
-          "lane": "ai-native-operator-workflows",
-          "title": "Travelers deploys AI-powered claims countrywide",
-          "url": "https://openai.com/index/travelers/",
-          "source_type": "enterprise case study",
-          "rationale": "It shows the operational pattern for high-volume intake: bounded scope, system integration, escalation for complexity."
-        }
-      ]
-    },
     {
       "date": "2026-09-27",
       "selected_lanes": [
@@ -10600,6 +10595,123 @@
           "rationale": "Long-horizon harness iteration (shared with skills lane)."
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "selected_lanes": [
+        "agent-fleet-ops",
+        "platform-email-mailbox",
+        "compilers-fp-numerics",
+        "local-serving-engineering"
+      ],
+      "items": [
+        {
+          "lane": "agent-fleet-ops",
+          "title": "Fleetlayer: a control layer for your fleet of AI agents",
+          "url": "https://fleetlayer.ai/",
+          "source_type": "product",
+          "rationale": "First self-hosted cross-machine agent control plane seen in the archive; new lane, no overlap with prior orchestration coverage."
+        },
+        {
+          "lane": "agent-fleet-ops",
+          "title": "OpenAI dots: always-on agents with review built in",
+          "url": "https://openai.com/index/introducing-dots/",
+          "source_type": "product",
+          "rationale": "Material update, not a launch repeat: GPT-6.1 Terra expansion and first third-party reviews landed this week; archive covered dots only as platform background in Sep/Oct."
+        },
+        {
+          "lane": "agent-fleet-ops",
+          "title": "LLM.OS: Qwen in a browser tab from a 76 KB WebAssembly engine",
+          "url": "https://tesseracted.com/experiments-llm-os/",
+          "source_type": "product",
+          "rationale": "New Show HN demo with a genuinely transferable trick: classification-not-generation agent decisions at 56/sec."
+        },
+        {
+          "lane": "platform-email-mailbox",
+          "title": "Gmail kills “Send as” for third-party domains in January 2027",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "source_type": "news",
+          "rationale": "Fresh (412-pt HN thread); no prior archive mention; direct operational impact on Buildn email."
+        },
+        {
+          "lane": "platform-email-mailbox",
+          "title": "PocketBase has left GitHub for its own domain",
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "source_type": "release",
+          "rationale": "Completed migration announced this weekend; 305-pt HN thread; not previously covered."
+        },
+        {
+          "lane": "platform-email-mailbox",
+          "title": "The importance of understanding what is going on",
+          "url": "https://blog.jsbarretto.com/post/understanding",
+          "source_type": "blog",
+          "rationale": "370-pt essay, new to archive; articulates the HITL value proposition better than any vendor material."
+        },
+        {
+          "lane": "platform-email-mailbox",
+          "title": "The webOS Archive: AI as the last-resort maintainer",
+          "url": "https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/",
+          "source_type": "blog",
+          "rationale": "Show HN counterpoint to the essay: AI-assisted maintenance worked because 15 years of documentation existed first."
+        },
+        {
+          "lane": "compilers-fp-numerics",
+          "title": "Optimizing Rustc's next trait solver",
+          "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+          "source_type": "blog",
+          "rationale": "New to archive; the solver lands in Rust 1.102 and the caching scheme is a transferable pattern."
+        },
+        {
+          "lane": "compilers-fp-numerics",
+          "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+          "url": "https://arxiv.org/abs/2609.37693",
+          "source_type": "paper",
+          "rationale": "Front-page HN numerics papers, no prior numerics coverage since Nov 26 formal-math lane."
+        },
+        {
+          "lane": "compilers-fp-numerics",
+          "title": "softfpu: a software x87 FPU in Rust, verified against Intel hardware",
+          "url": "https://github.com/robertothais/softfpu",
+          "source_type": "repo",
+          "rationale": "New Show HN; differential testing against ground truth, the method reused from last week's Lean story."
+        },
+        {
+          "lane": "compilers-fp-numerics",
+          "title": "Lua as a Query Language",
+          "url": "https://remy.wang/blog/lua-ql.html",
+          "source_type": "blog",
+          "rationale": "New to archive; a parser-free DSL alternative with an AST backend."
+        },
+        {
+          "lane": "local-serving-engineering",
+          "title": "101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+          "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+          "source_type": "blog",
+          "rationale": "New to archive; extends the local-model lane to measured serving with a reproducible methodology."
+        },
+        {
+          "lane": "local-serving-engineering",
+          "title": "Half of WordPress runs PHP that is EOL by January",
+          "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+          "source_type": "blog",
+          "rationale": "New census with the PHP2Shell patch timeline; runtime-hygiene angle absent from recent lanes."
+        },
+        {
+          "lane": "local-serving-engineering",
+          "title": "RK3588 emulated in QEMU, booting unmodified Armbian",
+          "url": "https://github.com/petabyt/clanker-rkqemu",
+          "source_type": "repo",
+          "rationale": "New Show HN; agent-assisted systems work with exact references plus a grounding device."
+        },
+        {
+          "lane": "local-serving-engineering",
+          "title": "45°C inlets just killed the chiller",
+          "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
+          "source_type": "news",
+          "rationale": "Fresh infra trend piece; changes the cost floor for self-hosted inference racks."
+        }
+      ],
+      "editorial_thesis": "The weekend's strongest signal is ownership of the loop: who controls a fleet of agents, who controls the mailbox and the forge, and who can verify the numbers beneath the compiler."
     }
   ],
   "run_history": [
@@ -11389,150 +11501,6 @@
     }
   ],
   "daily_history": [
-    {
-      "date": "2026-09-26",
-      "selected_lanes": [
-        "agentic-developer-surfaces",
-        "agent-systems-evals",
-        "agentic-security-defense",
-        "ai-native-operator-workflows"
-      ],
-      "items": [
-        {
-          "lane": "agentic-developer-surfaces",
-          "title": "GitHub Copilot weekly releases — September 21",
-          "url": "https://github.blog/changelog/2026-09-25-github-copilot-weekly-releases-september-21/",
-          "source_type": "release",
-          "rationale": "The surface area for safe agent operation is moving into ordinary developer tooling."
-        },
-        {
-          "lane": "agentic-developer-surfaces",
-          "title": "Agentic autofix now uses Copilot Memory",
-          "url": "https://github.blog/changelog/2026-09-25-agentic-autofix-now-uses-copilot-memory",
-          "source_type": "improvement",
-          "rationale": "Memory is becoming an active security control, not just a personalization layer."
-        },
-        {
-          "lane": "agentic-developer-surfaces",
-          "title": "Enterprise managed settings in-product validator",
-          "url": "https://github.blog/changelog/2026-09-25-enterprise-managed-settings-in-product-validator",
-          "source_type": "governance",
-          "rationale": "Configuration drift is now treated as an operational failure mode worth catching at the product boundary."
-        },
-        {
-          "lane": "agentic-developer-surfaces",
-          "title": "Usage metrics API adds pull-request review stages",
-          "url": "https://github.blog/changelog/2026-09-25-usage-metrics-api-adds-pull-request-review-stages",
-          "source_type": "measurement",
-          "rationale": "Outcome measurement needs workflow stages, not one aggregate usage number."
-        },
-        {
-          "lane": "agentic-developer-surfaces",
-          "title": "CodeQL 2.27.1",
-          "url": "https://github.blog/changelog/2026-09-25-codeql-2-27-1-adds-c-and-c-query-and-kotlin-2-4-20-support",
-          "source_type": "security release",
-          "rationale": "Agent-generated code increases the value of fast, language-aware security feedback."
-        },
-        {
-          "lane": "agent-systems-evals",
-          "title": "Towards a science of scaling agent systems",
-          "url": "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
-          "source_type": "research",
-          "rationale": "“More agents” is not a design principle; task structure should choose the architecture."
-        },
-        {
-          "lane": "agent-systems-evals",
-          "title": "ARE: scaling up agent environments and evaluations",
-          "url": "https://ai.meta.com/research/publications/are-scaling-up-agent-environments-and-evaluations/",
-          "source_type": "platform/paper",
-          "rationale": "Static benchmarks miss timing, changing state, ambiguity, and coordination failures."
-        },
-        {
-          "lane": "agent-systems-evals",
-          "title": "AIRA₂: Overcoming Bottlenecks in AI Research Agents",
-          "url": "https://ai.meta.com/research/publications/aira-overcoming-bottlenecks-in-ai-research-agents/",
-          "source_type": "research",
-          "rationale": "Throughput, evaluation noise, and rigid operators are separate bottlenecks that compound over long searches."
-        },
-        {
-          "lane": "agent-systems-evals",
-          "title": "OpenAI Agents API",
-          "url": "https://openai.com/index/introducing-the-agents-api/",
-          "source_type": "product release",
-          "rationale": "The harness becomes a deployable primitive; teams can own UX and compute while outsourcing orchestration mechanics."
-        },
-        {
-          "lane": "agentic-security-defense",
-          "title": "Google Cloud + Wiz: agentic defense",
-          "url": "https://cloud.google.com/blog/products/identity-security/next26-redefining-security-for-the-ai-era-with-google-cloud-and-wiz",
-          "source_type": "security platform",
-          "rationale": "Agent security is becoming an operating model spanning identity, runtime, code, and response—not a prompt filter."
-        },
-        {
-          "lane": "agentic-security-defense",
-          "title": "Cisco AI Defense 26.9.3",
-          "url": "https://securitydocs.cisco.com/docs/ai-def/user/168305.dita",
-          "source_type": "release notes",
-          "rationale": "Policy systems are moving toward specific, inspectable rules and operational cost visibility."
-        },
-        {
-          "lane": "agentic-security-defense",
-          "title": "Agent Anomaly Detection",
-          "url": "https://developers.googleblog.com/agent-anomaly-detection-now-in-private-preview-on-the-gemini-enterprise-agent-platform",
-          "source_type": "product preview",
-          "rationale": "Behavioral monitoring is the bridge between static policy and real-world drift."
-        },
-        {
-          "lane": "agentic-security-defense",
-          "title": "GitHub local sandboxing",
-          "url": "https://github.blog/changelog/2026-09-23-local-sandboxing-in-the-github-copilot-app",
-          "source_type": "developer security",
-          "rationale": "Least privilege is finally visible as a normal agent setting rather than an infrastructure-only concern."
-        },
-        {
-          "lane": "agentic-security-defense",
-          "title": "Require proof of presence for high-impact actions",
-          "url": "https://github.blog/changelog/2026-09-24-require-proof-of-presence-for-high-impact-actions",
-          "source_type": "access control",
-          "rationale": "High-impact automation needs a human signal at the moment of consequence, not only at setup."
-        },
-        {
-          "lane": "ai-native-operator-workflows",
-          "title": "How AI-native companies turn workflows into operating capability",
-          "url": "https://openai.com/index/ai-native-company-workflows/",
-          "source_type": "operator playbook",
-          "rationale": "The transferable pattern is not “use an agent”; it is encode a repeatable job with context, permissions, checks, and an owner."
-        },
-        {
-          "lane": "ai-native-operator-workflows",
-          "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
-          "url": "https://openai.com/index/proaction/",
-          "source_type": "case study",
-          "rationale": "A visual artifact can compress the gap between discovery, sales, product, and engineering."
-        },
-        {
-          "lane": "ai-native-operator-workflows",
-          "title": "1Password increases engineering productivity 21% with Codex",
-          "url": "https://openai.com/index/1password/",
-          "source_type": "case study",
-          "rationale": "Speed and security are designed together instead of traded off after the fact."
-        },
-        {
-          "lane": "ai-native-operator-workflows",
-          "title": "V7 gives AI agents institutional memory",
-          "url": "https://openai.com/index/v7/",
-          "source_type": "customer story",
-          "rationale": "Persistent context with source links may matter more than adding more agents."
-        },
-        {
-          "lane": "ai-native-operator-workflows",
-          "title": "Travelers deploys AI-powered claims countrywide",
-          "url": "https://openai.com/index/travelers/",
-          "source_type": "enterprise case study",
-          "rationale": "It shows the operational pattern for high-volume intake: bounded scope, system integration, escalation for complexity."
-        }
-      ]
-    },
     {
       "date": "2026-09-27",
       "selected_lanes": [
@@ -12652,6 +12620,123 @@
         }
       ],
       "selection_rationale": "Useful agent leverage is moving down a layer: portable skills, model routing economics, embedded evidence, and structured domain APIs make the seam explicit and reviewable."
+    },
+    {
+      "date": "2026-11-29",
+      "selected_lanes": [
+        "agent-fleet-ops",
+        "platform-email-mailbox",
+        "compilers-fp-numerics",
+        "local-serving-engineering"
+      ],
+      "items": [
+        {
+          "lane": "agent-fleet-ops",
+          "title": "Fleetlayer: a control layer for your fleet of AI agents",
+          "url": "https://fleetlayer.ai/",
+          "source_type": "product",
+          "rationale": "First self-hosted cross-machine agent control plane seen in the archive; new lane, no overlap with prior orchestration coverage."
+        },
+        {
+          "lane": "agent-fleet-ops",
+          "title": "OpenAI dots: always-on agents with review built in",
+          "url": "https://openai.com/index/introducing-dots/",
+          "source_type": "product",
+          "rationale": "Material update, not a launch repeat: GPT-6.1 Terra expansion and first third-party reviews landed this week; archive covered dots only as platform background in Sep/Oct."
+        },
+        {
+          "lane": "agent-fleet-ops",
+          "title": "LLM.OS: Qwen in a browser tab from a 76 KB WebAssembly engine",
+          "url": "https://tesseracted.com/experiments-llm-os/",
+          "source_type": "product",
+          "rationale": "New Show HN demo with a genuinely transferable trick: classification-not-generation agent decisions at 56/sec."
+        },
+        {
+          "lane": "platform-email-mailbox",
+          "title": "Gmail kills “Send as” for third-party domains in January 2027",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "source_type": "news",
+          "rationale": "Fresh (412-pt HN thread); no prior archive mention; direct operational impact on Buildn email."
+        },
+        {
+          "lane": "platform-email-mailbox",
+          "title": "PocketBase has left GitHub for its own domain",
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "source_type": "release",
+          "rationale": "Completed migration announced this weekend; 305-pt HN thread; not previously covered."
+        },
+        {
+          "lane": "platform-email-mailbox",
+          "title": "The importance of understanding what is going on",
+          "url": "https://blog.jsbarretto.com/post/understanding",
+          "source_type": "blog",
+          "rationale": "370-pt essay, new to archive; articulates the HITL value proposition better than any vendor material."
+        },
+        {
+          "lane": "platform-email-mailbox",
+          "title": "The webOS Archive: AI as the last-resort maintainer",
+          "url": "https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/",
+          "source_type": "blog",
+          "rationale": "Show HN counterpoint to the essay: AI-assisted maintenance worked because 15 years of documentation existed first."
+        },
+        {
+          "lane": "compilers-fp-numerics",
+          "title": "Optimizing Rustc's next trait solver",
+          "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+          "source_type": "blog",
+          "rationale": "New to archive; the solver lands in Rust 1.102 and the caching scheme is a transferable pattern."
+        },
+        {
+          "lane": "compilers-fp-numerics",
+          "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+          "url": "https://arxiv.org/abs/2609.37693",
+          "source_type": "paper",
+          "rationale": "Front-page HN numerics papers, no prior numerics coverage since Nov 26 formal-math lane."
+        },
+        {
+          "lane": "compilers-fp-numerics",
+          "title": "softfpu: a software x87 FPU in Rust, verified against Intel hardware",
+          "url": "https://github.com/robertothais/softfpu",
+          "source_type": "repo",
+          "rationale": "New Show HN; differential testing against ground truth, the method reused from last week's Lean story."
+        },
+        {
+          "lane": "compilers-fp-numerics",
+          "title": "Lua as a Query Language",
+          "url": "https://remy.wang/blog/lua-ql.html",
+          "source_type": "blog",
+          "rationale": "New to archive; a parser-free DSL alternative with an AST backend."
+        },
+        {
+          "lane": "local-serving-engineering",
+          "title": "101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+          "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+          "source_type": "blog",
+          "rationale": "New to archive; extends the local-model lane to measured serving with a reproducible methodology."
+        },
+        {
+          "lane": "local-serving-engineering",
+          "title": "Half of WordPress runs PHP that is EOL by January",
+          "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+          "source_type": "blog",
+          "rationale": "New census with the PHP2Shell patch timeline; runtime-hygiene angle absent from recent lanes."
+        },
+        {
+          "lane": "local-serving-engineering",
+          "title": "RK3588 emulated in QEMU, booting unmodified Armbian",
+          "url": "https://github.com/petabyt/clanker-rkqemu",
+          "source_type": "repo",
+          "rationale": "New Show HN; agent-assisted systems work with exact references plus a grounding device."
+        },
+        {
+          "lane": "local-serving-engineering",
+          "title": "45°C inlets just killed the chiller",
+          "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
+          "source_type": "news",
+          "rationale": "Fresh infra trend piece; changes the cost floor for self-hosted inference racks."
+        }
+      ],
+      "editorial_thesis": "The weekend's strongest signal is ownership of the loop: who controls a fleet of agents, who controls the mailbox and the forge, and who can verify the numbers beneath the compiler."
     }
   ],
   "themes": {
@@ -12751,7 +12836,7 @@
       "last_covered": "2026-11-09"
     }
   },
-  "last_successful_run": "2026-11-24T09:11:41.145499+00:00",
+  "last_successful_run": "2026-11-29T09:04:35.158961+00:00",
   "history": [
     {
       "date": "2026-09-07",
@@ -15266,10 +15351,10 @@
       "editorial_thesis": "Useful agent autonomy is bounded by task shape, runtime controls, and independent verification."
     }
   ],
-  "last_updated": "2026-11-28T09:06:30.653749+00:00",
+  "last_updated": "2026-11-29T09:04:35.158961+00:00",
   "successful_runs": "2026-11-24",
-  "last_selection_rationale": "Dynamic five-lane pick for 2026-11-24: Ladybird alpha (largest HN story, web-independence gap since Sept), trending skill/plugin economy step-change, OpenAI+Cisco Shirudo launch (defensive, distinct from Nov 23 offense lane), longest-gap marketing lane revived by ChatGPT Business Hub first-party data, and ops-agent releases (OpenSRE, Genie ZeroOps, DeerFlow).",
-  "last_generated_at": "2026-11-24T09:11:41.145499+00:00",
+  "last_selection_rationale": "agent-fleet-ops: Nov 28 covered the agent skill/tooling wave; today the frontier moved up a layer to controlling whole fleets of agents across machines. Flee; platform-email-mailbox: Gmail's Send-as removal (Jan 2027) and PocketBase's completed GitHub exit are both fresh this weekend with no prior archive coverage; the un; compilers-fp-numerics: Fills a deliberate gap: no compiler/numerics lane since Nov 26's formal-math coverage, and that was about proof verification, not runtime pe; local-serving-engineering: Extends Nov 28's local-inference lane from models to the serving layer with entirely new sources; the PHP EOL census adds a neglected runtim",
+  "last_generated_at": "2026-11-29T09:04:35.158961+00:00",
   "latest_selection": {
     "date": "2026-11-21",
     "selected_lanes": [
@@ -15352,5 +15437,5 @@
     "selection_rationale": "Filled a neglected memory lane, extended identity governance into a measurable control plane, and selected infrastructure changes with direct staging value."
   },
   "pruned_before": "2026-09-26",
-  "items_pruned_before": "2026-09-29"
+  "items_pruned_before": "2026-09-30"
 }

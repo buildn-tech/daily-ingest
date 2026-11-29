@@ -1,0 +1,155 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T10:00:00+01:00",
+  "editorial_thesis": "The weekend's strongest signal is ownership of the loop: who controls a fleet of agents, who controls the mailbox and the forge, and who can verify the numbers beneath the compiler.",
+  "topic_groups": [
+    {
+      "slug": "agent-fleet-ops",
+      "title": "Agent Fleet Ops Comes Home",
+      "selection_rationale": "Nov 28 covered the agent skill/tooling wave; today the frontier moved up a layer to controlling whole fleets of agents across machines. Fleetlayer is new to the archive; dots appears only as a material control-plane update (Nov 3 model expansion, first third-party reviews), not a launch repeat.",
+      "sources": [
+        {
+          "title": "Fleetlayer: a control layer for your fleet of AI agents",
+          "url": "https://fleetlayer.ai/",
+          "source_type": "product",
+          "published_or_updated": "2026-11-29",
+          "why_selected": "First self-hosted cross-machine agent control plane seen in the archive; new lane, no overlap with prior orchestration coverage.",
+          "usefulness": "Connect multi-machine agent fleets under rules, approvals, and an audit log — directly matches Buildn's multi-agent setup."
+        },
+        {
+          "title": "OpenAI dots: always-on agents with review built in",
+          "url": "https://openai.com/index/introducing-dots/",
+          "source_type": "product",
+          "published_or_updated": "2026-11-03",
+          "why_selected": "Material update, not a launch repeat: GPT-6.1 Terra expansion and first third-party reviews landed this week; archive covered dots only as platform background in Sep/Oct.",
+          "usefulness": "Its proceed/approve/must-do-yourself action taxonomy is a ready-made HITL gate design for Buildn OS."
+        },
+        {
+          "title": "LLM.OS: Qwen in a browser tab from a 76 KB WebAssembly engine",
+          "url": "https://tesseracted.com/experiments-llm-os/",
+          "source_type": "product",
+          "published_or_updated": "2026-11-29",
+          "why_selected": "New Show HN demo with a genuinely transferable trick: classification-not-generation agent decisions at 56/sec.",
+          "usefulness": "Zero-backend private agent surface plus a cheap local intent-gate recipe."
+        }
+      ]
+    },
+    {
+      "slug": "platform-email-mailbox",
+      "title": "Your Mailbox Is Not a Platform",
+      "selection_rationale": "Gmail's Send-as removal (Jan 2027) and PocketBase's completed GitHub exit are both fresh this weekend with no prior archive coverage; the understanding-essay and webOS Archive story give the lane its human counterweights. Direct overlap with Nov 28 platform-trust lane is zero: those were breaches, these are platform-term changes.",
+      "sources": [
+        {
+          "title": "Gmail kills “Send as” for third-party domains in January 2027",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "source_type": "news",
+          "published_or_updated": "2026-11-29",
+          "why_selected": "Fresh (412-pt HN thread); no prior archive mention; direct operational impact on Buildn email.",
+          "usefulness": "Time-boxed migration decision for buildn.tech addresses before Google starts blocking setups."
+        },
+        {
+          "title": "PocketBase has left GitHub for its own domain",
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "source_type": "release",
+          "published_or_updated": "2026-11-29",
+          "why_selected": "Completed migration announced this weekend; 305-pt HN thread; not previously covered.",
+          "usefulness": "Tests whether a major project can exit GitHub — with lessons for release mirroring and self-hosted distribution."
+        },
+        {
+          "title": "The importance of understanding what is going on",
+          "url": "https://blog.jsbarretto.com/post/understanding",
+          "source_type": "blog",
+          "published_or_updated": "2026-11-28",
+          "why_selected": "370-pt essay, new to archive; articulates the HITL value proposition better than any vendor material.",
+          "usefulness": "Pitch language and a design constraint for evidence-bearing agent PRs."
+        },
+        {
+          "title": "The webOS Archive: AI as the last-resort maintainer",
+          "url": "https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/",
+          "source_type": "blog",
+          "published_or_updated": "2026-11-27",
+          "why_selected": "Show HN counterpoint to the essay: AI-assisted maintenance worked because 15 years of documentation existed first.",
+          "usefulness": "Template for legacy-platform rescue offers and docs-before-AI sequencing."
+        }
+      ]
+    },
+    {
+      "slug": "compilers-fp-numerics",
+      "title": "Compilers and the Numbers Beneath",
+      "selection_rationale": "Fills a deliberate gap: no compiler/numerics lane since Nov 26's formal-math coverage, and that was about proof verification, not runtime performance. All four items are new to the archive.",
+      "sources": [
+        {
+          "title": "Optimizing Rustc's next trait solver",
+          "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+          "source_type": "blog",
+          "published_or_updated": "2026-11-28",
+          "why_selected": "New to archive; the solver lands in Rust 1.102 and the caching scheme is a transferable pattern.",
+          "usefulness": "Cheap-key caching with bounded re-runs maps to evidence caching in agent pipelines."
+        },
+        {
+          "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+          "url": "https://arxiv.org/abs/2609.37693",
+          "source_type": "paper",
+          "published_or_updated": "2026-11-28",
+          "why_selected": "Front-page HN numerics papers, no prior numerics coverage since Nov 26 formal-math lane.",
+          "usefulness": "Vocabulary for local-inference sizing and for explaining quantization trade-offs to clients."
+        },
+        {
+          "title": "softfpu: a software x87 FPU in Rust, verified against Intel hardware",
+          "url": "https://github.com/robertothais/softfpu",
+          "source_type": "repo",
+          "published_or_updated": "2026-11-29",
+          "why_selected": "New Show HN; differential testing against ground truth, the method reused from last week's Lean story.",
+          "usefulness": "Reference technique for verifying legacy refactors and agent rewrites."
+        },
+        {
+          "title": "Lua as a Query Language",
+          "url": "https://remy.wang/blog/lua-ql.html",
+          "source_type": "blog",
+          "published_or_updated": "2026-11-29",
+          "why_selected": "New to archive; a parser-free DSL alternative with an AST backend.",
+          "usefulness": "Design note: prefer host-language builders over string mini-languages in Buildn surfaces."
+        }
+      ]
+    },
+    {
+      "slug": "local-serving-engineering",
+      "title": "Local Serving: From Toy to Measured",
+      "selection_rationale": "Extends Nov 28's local-inference lane from models to the serving layer with entirely new sources; the PHP EOL census adds a neglected runtime-hygiene angle absent since early November.",
+      "sources": [
+        {
+          "title": "101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+          "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+          "source_type": "blog",
+          "published_or_updated": "2026-11-27",
+          "why_selected": "New to archive; extends the local-model lane to measured serving with a reproducible methodology.",
+          "usefulness": "Profile-first tuning rules and hash-pinned overlays for any local inference deployment."
+        },
+        {
+          "title": "Half of WordPress runs PHP that is EOL by January",
+          "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+          "source_type": "blog",
+          "published_or_updated": "2026-11-28",
+          "why_selected": "New census with the PHP2Shell patch timeline; runtime-hygiene angle absent from recent lanes.",
+          "usefulness": "EOL census template for client security audits."
+        },
+        {
+          "title": "RK3588 emulated in QEMU, booting unmodified Armbian",
+          "url": "https://github.com/petabyt/clanker-rkqemu",
+          "source_type": "repo",
+          "published_or_updated": "2026-11-29",
+          "why_selected": "New Show HN; agent-assisted systems work with exact references plus a grounding device.",
+          "usefulness": "Zero-hardware ARM test targets; milestone-list harness pattern."
+        },
+        {
+          "title": "45°C inlets just killed the chiller",
+          "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
+          "source_type": "news",
+          "published_or_updated": "2026-11-26",
+          "why_selected": "Fresh infra trend piece; changes the cost floor for self-hosted inference racks.",
+          "usefulness": "Background for physical sizing in local-inference client work."
+        }
+      ]
+    }
+  ]
+}

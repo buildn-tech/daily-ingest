@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Local Serving: From Toy to Measured — Daily Ingest 2026-11-29</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+        --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+        --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      h3 { font-size:1rem; font-weight:700; margin:0 0 .35rem; }
+      a { color:var(--deep); }
+      a.src { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:11px; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); font-family:var(--sans); font-weight:600; }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; margin-top:1rem; }
+      .callout.red { border-left-color:var(--red); background:#fef2f2; color:#7f1d1d; }
+      .hl { background:rgba(207,230,106,.6); padding:0 .15em; }
+      .readout { font-size:1.02rem; color:var(--muted); max-width:52rem; }
+      .item { border-top:1px solid var(--line); padding:1.1rem 0; }
+      .item:first-of-type { border-top:none; }
+      .item p { margin:.35rem 0; font-size:.93rem; }
+      .item .meta { font-size:.8rem; color:var(--muted); font-family:ui-monospace,Menlo,monospace; }
+      .item .what { color:var(--ink); }
+      .why { color:var(--muted); }
+      .kv { width:100%; border-collapse:collapse; font-size:.86rem; margin:1rem 0; }
+      .kv th, .kv td { border:1px solid var(--line); padding:.45rem .6rem; text-align:left; vertical-align:top; }
+      .kv th { background:#f8fafc; color:var(--muted); font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; }
+      .yes { color:#166534; font-weight:600; } .part { color:var(--amber); font-weight:600; } .no { color:var(--red); font-weight:600; }
+      .trail li { margin:.2rem 0; font-size:.88rem; }
+      .back { font-size:.85rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22"><path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/><path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/><path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/></svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Local Serving: From Toy to Measured</h1>
+        <p class="meta" style="color:var(--muted);font-size:.85rem;">Daily Ingest Dossier &middot; 2026-11-29</p>
+        <p class="readout">Local/edge inference moved from &ldquo;does it run&rdquo; to &ldquo;how fast, with evidence&rdquo; this weekend: a documented 101 tok/s Inkling tuning pass on a GB10, the WordPress PHP end-of-life census as the counter-example in abandoned runtimes, and two emulators (RK3588 in QEMU, Linux kernel to WebAssembly) that make hardware questions reproducible. Continues yesterday&rsquo;s local-model lane at the serving layer, with all-new sources.</p>
+      </header>
+      <section>
+
+        <article class="card">
+          <h2>Signal map</h2>
+          <div class="badges"><span class="badge good">Follows Nov 28 lane</span><span class="badge">local inference &middot; emulation &middot; runtime EOL</span></div>
+          <div class="diagram">
+            <svg viewBox="0 0 640 130" role="img" aria-label="Serving tuning raises throughput on small hardware; emulation makes hardware reproducible; WordPress PHP census shows the cost of unmanaged runtimes">
+              <defs><marker id="a4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="10" y="35" width="190" height="56" rx="6" fill="#fff" stroke="#01dc82" stroke-width="1.5"/>
+              <text x="105" y="58" text-anchor="middle" class="label">Inkling on GB10</text>
+              <text x="105" y="74" text-anchor="middle" class="label">101 tok/s, measured</text>
+              <rect x="240" y="35" width="180" height="56" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="330" y="58" text-anchor="middle" class="label">RK3588 in QEMU</text>
+              <text x="330" y="74" text-anchor="middle" class="label">unmodified Armbian</text>
+              <rect x="460" y="35" width="170" height="56" rx="6" fill="#fff" stroke="var(--red)"/>
+              <text x="545" y="58" text-anchor="middle" class="label">WordPress PHP census</text>
+              <text x="545" y="74" text-anchor="middle" class="label">53% EOL by Jan</text>
+              <text x="320" y="118" text-anchor="middle" class="label">run small, measure everything, or the runtime rots under you</text>
+            </svg>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2><a href="https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/">101 tok/s from Inkling 2 Mini in vLLM on one GB10</a></h2>
+          <div class="badges"><span class="badge good">Methodology gold</span><span class="badge">blog &middot; reproducible overlay</span></div>
+          <ul class="facts">
+            <li>runtimenotes.com &middot; GB10 (DGX Spark class) &middot; 196 tok/s aggregate at 4 concurrent &middot; 9.7 s 32K prefill</li>
+          </ul>
+          <p class="what"><strong>What it is.</strong> A careful serving-tuning write-up: compile-stall fix (round kernel-compile keys to powers of two, cutting first-token stalls 67&ndash;90%), INT8 copies of the draft model, probabilistic drafting, adaptive verify width, and prefill GEMM configuration &mdash; every change mapped onto the request path with before/after numbers and a hash-pinned overlay.</p>
+          <p class="why"><strong>Why it matters.</strong> This is what &ldquo;local model&rdquo; means in practice now: not whether it runs, but a measured serving budget on one small box. The discipline rules (profile real steps, not microbenchmarks; write acceptance rules before each A/B; hash-pin every overlay) are directly reusable on any inference deployment.</p>
+          <p class="what"><strong>Buildn use.</strong> Playbook for any client local-inference deployment; the profile-first method and pinned overlays should be standard in Env Vault&rsquo;s local serving docs.</p>
+          <p class="why"><strong>Caveat.</strong> Hardware-specific (GB10/Blackwell); gains from speculative decoding shrink with temperature and concurrency.</p>
+          <p class="what"><strong>Action.</strong> Copy the &ldquo;approach to tuning&rdquo; section into the internal inference playbook.</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="https://adamgreenough.net/blog/wordpress-php-versions/">Half of WordPress runs PHP that is EOL by January</a></h2>
+          <div class="badges"><span class="badge warn">Census</span><span class="badge">98 points on HN</span></div>
+          <ul class="facts">
+            <li>53% of WordPress sites on PHP past official support by Jan 1 &middot; 14% still on PHP 7.4 (EOL 2022)</li>
+          </ul>
+          <p class="what"><strong>What it is.</strong> A data-driven census of WordPress PHP versions with the PHP2Shell incident timeline: the October pre-auth RCE pair, the exceptional backports to PHP 7.4&ndash;8.1, and who actually patched (Ubuntu Pro back to 5.5, CloudLinux to 5.2, WP Engine overnight) &mdash; old PHP survives only because someone else pays to fix it.</p>
+          <p class="why"><strong>Why it matters.</strong> The clearest public dataset on what runtime EOL means commercially, and the best documented case study of a supply-chain emergency handled well. For any agency or hosting-adjacent offer, this is the slide: unsupported runtimes are the norm, not the exception, and the patch duty quietly lands on hosts.</p>
+          <p class="what"><strong>Buildn use.</strong> Content for client security audits (check client PHP versions against this table); template for an &ldquo;EOL census&rdquo; product applied to any stack, not just PHP.</p>
+          <p class="why"><strong>Caveat.</strong> WordPress-centric; the backport exception for PHP2Shell may not repeat.</p>
+          <p class="what"><strong>Action.</strong> Run the PHP-version check across client sites; reuse the census format for one other runtime.</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="https://github.com/petabyt/clanker-rkqemu">RK3588 emulated in QEMU, booting unmodified Armbian</a></h2>
+          <div class="badges"><span class="badge good">Show HN</span><span class="badge">agent-assisted</span></div>
+          <ul class="facts">
+            <li>github.com/petabyt/clanker-rkqemu &middot; mostly written by GLM 5.3 from a leaked TRM &middot; 16 commits</li>
+          </ul>
+          <p class="what"><strong>What it is.</strong> QEMU platform support for the Rockchip RK3588: DDR training, bootloader, EDKII, ATF, Linux and a desktop, booting stock Armbian images &mdash; built largely by an LLM working from the leaked register manual plus a real Orange Pi 5 for grounding.</p>
+          <p class="why"><strong>Why it matters.</strong> Two signals. Cheap ARM SBCs become reproducible test targets (no hardware in CI), and this is a vivid example of an agent doing long-horizon systems work when given exact references plus a grounding device &mdash; the milestone-list-in-README structure is itself a nice agent-harness artifact.</p>
+          <p class="what"><strong>Buildn use.</strong> Pattern for device-farm-free testing of ARM targets; the &ldquo;reference docs split into text files + milestones&rdquo; harness is reusable for gnarly integrations.</p>
+          <p class="why"><strong>Caveat.</strong> Mali GPU not implemented; NPU is a maybe.</p>
+          <p class="what"><strong>Action.</strong> If you test on SBCs, try the AppImage against an Armbian image before buying hardware.</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831">45&deg;C inlets just killed the chiller</a></h2>
+          <div class="badges"><span class="badge spec">Infra trend</span><span class="badge">The Register</span></div>
+          <ul class="facts">
+            <li>Datacenter cooling margins quietly absorbing AI heat loads</li>
+          </ul>
+          <p class="what"><strong>What it is.</strong> The Register&rsquo;s HPC piece on servers now shipping with 45&deg;C inlet tolerance, ending the era where liquid chillers were mandatory for dense racks.</p>
+          <p class="why"><strong>Why it matters.</strong> For self-hosters and small-colocation buyers, this changes the cost floor for running local inference racks; heat tolerance, not tokens, is the practical constraint on &ldquo;AI in the basement.&rdquo;</p>
+          <p class="what"><strong>Buildn use.</strong> Background for any physical-sizing conversation in local-inference client work.</p>
+          <p class="why"><strong>Caveat.</strong> Trend piece, not a how-to.</p>
+          <p class="what"><strong>Action.</strong> Read if sizing anything beyond a single workstation; skip otherwise.</p>
+        </article>
+
+        <article class="card">
+          <h2>Use-case matrix</h2>
+          <table class="kv">
+            <tr><th></th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+            <tr><td><strong>Inkling tuning</strong></td><td class="yes">Serving playbook</td><td class="yes">Local inference</td><td class="part">Latency budget</td><td class="yes">Homelab</td></tr>
+            <tr><td><strong>PHP census</strong></td><td class="part">Audit input</td><td class="yes">Security audits</td><td class="no">n/a</td><td class="part">Awareness</td></tr>
+            <tr><td><strong>RK3588 QEMU</strong></td><td class="part">CI target</td><td class="yes">Device testing</td><td class="yes">Harness pattern</td><td class="yes">SBC testing</td></tr>
+            <tr><td><strong>45&deg;C inlets</strong></td><td class="no">n/a</td><td class="part">Sizing</td><td class="no">n/a</td><td class="part">Awareness</td></tr>
+          </table>
+        </article>
+
+        <article class="card">
+          <h2>Top actions</h2>
+          <ol class="wins">
+            <li>Extract the tuning-method rules into the internal inference playbook.</li>
+            <li>Check client PHP (or equivalent runtime) versions against EOL tables.</li>
+            <li>Try the RK3588 emulator as a zero-hardware ARM test target.</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h2>Source trail</h2>
+          <ul class="facts trail">
+            <li><a class="src" href="https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/">runtimenotes.com GB10 tuning</a></li>
+            <li><a class="src" href="https://adamgreenough.net/blog/wordpress-php-versions/">adamgreenough.net WordPress PHP census</a></li>
+            <li><a class="src" href="https://github.com/petabyt/clanker-rkqemu">github.com/petabyt/clanker-rkqemu</a></li>
+            <li><a class="src" href="https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831">theregister.com 45C inlets</a></li>
+          </ul>
+        </article>
+
+      </section>
+    </main>
+  </body>
+</html>

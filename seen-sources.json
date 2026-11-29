@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-11-28T09:05:23.670512+00:00",
+  "updated_at": "2026-11-29T09:05:12.451137+00:00",
   "sources": {
+    "https://fleetlayer.ai/": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "title": "Fleetlayer: a control layer for your fleet of AI agents"
+    },
+    "https://openai.com/index/introducing-dots": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-09-30",
+      "title": "Dots: an always-on project steward"
+    },
+    "https://tesseracted.com/experiments-llm-os": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "title": "LLM.OS: Qwen in a browser tab from a 76 KB WebAssembly engine"
+    },
+    "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "title": "Gmail kills \u201cSend as\u201d for third-party domains in January 2027"
+    },
+    "https://github.com/pocketbase/pocketbase/issues/7872": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "title": "PocketBase has left GitHub for its own domain"
+    },
+    "https://blog.jsbarretto.com/post/understanding": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "title": "The importance of understanding what is going on"
+    },
+    "https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "title": "The webOS Archive: AI as the last-resort maintainer"
+    },
+    "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "title": "Optimizing Rustc's next trait solver"
+    },
+    "https://arxiv.org/abs/2609.37693": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have"
+    },
+    "https://github.com/robertothais/softfpu": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "title": "softfpu: a software x87 FPU in Rust, verified against Intel hardware"
+    },
+    "https://remy.wang/blog/lua-ql.html": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "title": "Lua as a Query Language"
+    },
+    "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "title": "101 tok/s from Inkling 2 Mini in vLLM on one GB10"
+    },
+    "https://adamgreenough.net/blog/wordpress-php-versions": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "title": "Half of WordPress runs PHP that is EOL by January"
+    },
+    "https://github.com/petabyt/clanker-rkqemu": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "title": "RK3588 emulated in QEMU, booting unmodified Armbian"
+    },
+    "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-28",
+      "title": "45C inlets just killed the chiller"
+    },
     "https://1password.com/blog/update-on-nov-2026-security-incident": {
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-26",
@@ -70,11 +145,6 @@
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
       "title": "Rayshader 1.0: Exit the Matrix"
-    },
-    "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831": {
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "title": "45C inlets just killed the chiller"
     },
     "https://kendell.dev/blog/arkwrapper": {
       "first_seen": "2026-11-27",
@@ -2585,11 +2655,6 @@
       "first_seen": "2026-10-13",
       "last_seen": "2026-10-01",
       "title": "Claude Partner Network Services Track"
-    },
-    "https://openai.com/index/introducing-dots": {
-      "first_seen": "2026-10-12",
-      "last_seen": "2026-09-30",
-      "title": "Dots: an always-on project steward"
     },
     "https://github.com/ChromeDevTools/chrome-devtools-mcp": {
       "first_seen": "2026-10-12",

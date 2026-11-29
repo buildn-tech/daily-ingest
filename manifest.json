@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-28T09:05:23.670512+00:00",
+  "updated_at": "2026-11-29T09:05:12.451137+00:00",
   "days": [
+    {
+      "date": "2026-11-29",
+      "path": "2026-11-29",
+      "reports": [
+        {
+          "lane": "agent-fleet-ops",
+          "title": "Agent Fleet Ops Comes Home",
+          "url": "2026-11-29/agent-fleet-ops.html"
+        },
+        {
+          "lane": "platform-email-mailbox",
+          "title": "Your Mailbox Is Not a Platform",
+          "url": "2026-11-29/platform-email-mailbox.html"
+        },
+        {
+          "lane": "compilers-fp-numerics",
+          "title": "Compilers and the Numbers Beneath",
+          "url": "2026-11-29/compilers-fp-numerics.html"
+        },
+        {
+          "lane": "local-serving-engineering",
+          "title": "Local Serving: From Toy to Measured",
+          "url": "2026-11-29/local-serving-engineering.html"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "path": "2026-11-28",
