@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest Dossier — Patch the Bastion, Mount the Garage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+        --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+        --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      h3 { font-size:1rem; font-weight:700; margin:0 0 .35rem; }
+      a { color:var(--deep); }
+      a.src { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:11px; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); font-family:var(--sans); font-weight:600; }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; margin-top:1rem; }
+      .callout.red { border-left-color:var(--red); background:#fef2f2; color:#7f1d1d; }
+      .hl { background:rgba(207,230,106,.6); padding:0 .15em; }
+      .readout { font-size:1.02rem; color:var(--muted); max-width:52rem; }
+      .item { border-top:1px solid var(--line); padding:1.1rem 0; }
+      .item:first-of-type { border-top:none; }
+      .item p { margin:.35rem 0; font-size:.93rem; }
+      .item .meta { font-size:.8rem; color:var(--muted); font-family:ui-monospace,Menlo,monospace; }
+      .item .what { color:var(--ink); }
+      .why { color:var(--muted); }
+      .kv { width:100%; border-collapse:collapse; font-size:.86rem; margin:1rem 0; }
+      .kv th, .kv td { border:1px solid var(--line); padding:.45rem .6rem; text-align:left; vertical-align:top; }
+      .kv th { background:#f8fafc; color:var(--muted); font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; }
+      .yes { color:#166534; font-weight:600; } .part { color:var(--amber); font-weight:600; } .no { color:var(--red); font-weight:600; }
+      .trail li { margin:.2rem 0; font-size:.88rem; }
+      .back { font-size:.85rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark"><svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22"><path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/><path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/><path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/></svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Patch the Bastion, Mount the Garage</h1>
+        <p class="meta" style="color:var(--muted);font-size:.85rem;">Daily Ingest Dossier &middot; 2026-12-07</p>
+        <p class="readout">The self-hosted access layer matured (Warpgate 0.31 adds GitOps-managed targets and roles; Garage v2.6 ships a web admin and end-of-lifes v1.x) while two actively-exploited server CVEs landed on adjacent surfaces: Exchange OWA CVE-2026-145693 and a TeamCity authentication bypass, CVE-2026-136858. One rule for the week: verify every Exchange mitigation and TeamCity build before holiday change freezes.</p>
+      </header>
+      <section>
+
+        <article class="card">
+          <h2>Signal map</h2>
+          <div class="badges"><span class="badge good">Operational</span><span class="badge">self-hosting &middot; access &middot; patching</span></div>
+          <div class="diagram">
+            <svg viewBox="0 0 660 150" role="img" aria-label="Bastions and storage get GitOps and web admin while two exploitable CVEs sit on the same operational surface: Exchange OWA zero-day and TeamCity auth bypass">
+              <defs><marker id="a4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="8" y="46" width="150" height="56" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="83" y="70" text-anchor="middle" class="label" fill="#033330">Warpgate 0.31</text>
+              <text x="83" y="88" text-anchor="middle" class="label">bastion gains GitOps</text>
+              <rect x="8" y="112" width="150" height="30" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="83" y="132" text-anchor="middle" class="label">Garage v2.6 web admin</text>
+              <rect x="228" y="46" width="170" height="56" rx="6" fill="#fff" stroke="#01dc82" stroke-width="1.5"/>
+              <text x="313" y="70" text-anchor="middle" class="label" fill="#033330">Same surface, two fires</text>
+              <text x="313" y="88" text-anchor="middle" class="label">patch before the holidays</text>
+              <rect x="468" y="30" width="184" height="40" rx="6" fill="#fff" stroke="#b3261e"/>
+              <text x="560" y="48" text-anchor="middle" class="label" fill="#b3261e">Exchange OWA CVE-2026-145693</text>
+              <text x="560" y="63" text-anchor="middle" class="label">zero-day, exploitation detected</text>
+              <rect x="468" y="80" width="184" height="40" rx="6" fill="#fff" stroke="#b3261e"/>
+              <text x="560" y="98" text-anchor="middle" class="label" fill="#b3261e">TeamCity CVE-2026-136858</text>
+              <text x="560" y="113" text-anchor="middle" class="label">auth bypass, versions updated Dec 6</text>
+              <line x1="398" y1="74" x2="462" y2="55" stroke="#94a3b8" marker-end="url(#a4)"/>
+              <line x1="398" y1="74" x2="462" y2="95" stroke="#94a3b8" marker-end="url(#a4)"/>
+            </svg>
+          </div>
+          <p class="why" style="font-size:.9rem;">Self-hosted access and storage tooling matured this week (GitOps bastions, web-admin S3), while two actively-exploited server vulnerabilities landed on adjacent surfaces. The lane is one theme: your access layer is only as current as its worst patch.</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588">Exchange OWA zero-day CVE-2026-145693 under active exploitation</a></h2>
+          <div class="badges"><span class="badge warn" style="background:#fef2f2;color:#b3261e;">Patch now</span><span class="badge">CVE</span></div>
+          <ul class="facts">
+            <li>CVSS-class: OWA, crafted email, exploitation detected &middot; disclosed Dec 6, 2026</li>
+          </ul>
+          <p class="what"><strong>What it is.</strong> Microsoft disclosed an OWA vulnerability exploited in the wild via crafted email. Exchange Online is not affected. The mitigation is the same one published for the May 2026 CVE-2026-42897, re-enabled automatically; a security update for Exchange Server SE is still pending. Exchange 2016/2019 are out of support and permanently vulnerable.</p>
+          <p class="why"><strong>Why it matters.</strong> Any client still running on-prem Exchange needs a same-day check that the EOMT mitigation is applied, and unsupported Exchange 2016/2019 estates now carry a live exploit. This is also the second time this year the same mitigation had to be re-armed.</p>
+          <p class="what"><strong>Buildn use.</strong> Add to the client checklist: confirm Exchange SE + mitigation tool run; treat unsupported Exchange as an incident waiting for a date.</p>
+          <p class="why"><strong>Caveat.</strong> Microsoft&rsquo;s post is the only authoritative source so far; the permanent fix has no ship date.</p>
+          <p class="what"><strong>Action.</strong> Ask every on-prem Exchange client to run <code>.\EOMT.ps1 -CVE "CVE-2026-42897"</code> verification today.</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/">TeamCity authentication bypass CVE-2026-136858</a></h2>
+          <div class="badges"><span class="badge warn" style="background:#fef2f2;color:#b3261e;">Patch now</span><span class="badge">CVE</span></div>
+          <ul class="facts">
+            <li>watchtowr.com intelligence &middot; affected/fixed versions updated Dec 6</li>
+          </ul>
+          <p class="what"><strong>What it is.</strong> A JetBrains TeamCity authentication bypass. TeamCity builds software and holds every secret your CI has; an auth bypass there is build-pipeline compromise, not page defacement. Watchtowr updated affected and fixed versions from the vendor advisory on Dec 6.</p>
+          <p class="why"><strong>Why it matters.</strong> TeamCity has form: the 2023 CVE-2023-8135 chain became APT ransomware infra within days. An auth bypass in the build server is the highest-leverage target in most dev shops, including any Buildn client running CI on-prem.</p>
+          <p class="what"><strong>Buildn use.</strong> Inventory which clients run self-hosted TeamCity; verify patched versions before the holidays freeze change windows.</p>
+          <p class="why"><strong>Caveat.</strong> Check JetBrains&rsquo; advisory for the exact fixed build; watchtowr is an exploit vendor page, version data as of Dec 6.</p>
+          <p class="what"><strong>Action.</strong> Compare client TeamCity builds against the advisory&rsquo;s fixed list this week.</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="https://warpgate.null.page/">Warpgate 0.31: the self-hosted bastion gains GitOps</a></h2>
+          <div class="badges"><span class="badge good">Try this week</span><span class="badge">open source</span></div>
+          <ul class="facts">
+            <li>warpgate.null.page &middot; Show HN Dec 2 &middot; SSH/HTTPS/RDP/VNC/K8s/Postgres/MySQL, no client software</li>
+          </ul>
+          <p class="what"><strong>What it is.</strong> A clientless bastion and PAM for SSH, HTTPS, RDP, VNC, Kubernetes and databases with SSO, RBAC and session recording. Version 0.31 adds GitOps: targets, roles and keys managed as YAML resource files in a repo, locally, or pushed to the API from CI/CD.</p>
+          <p class="why"><strong>Why it matters.</strong> Bastions historically rot because their config is unversioned hand-edited state. GitOps targets and roles make access reviewable in PRs &mdash; which composes exactly with Buildn&rsquo;s agent-workflow story: an agent can propose an access change as a diff, and a human approves it.</p>
+          <p class="what"><strong>Buildn use.</strong> Natural fit for the home-lab and client VPS access layer; the YAML-in-repo pattern doubles as the audit trail Env Vault wants for device keys and shares.</p>
+          <p class="why"><strong>Caveat.</strong> 0.x version; record sessions and review the recording story before putting it in front of clients.</p>
+          <p class="what"><strong>Action.</strong> Deploy on one VPS, define two targets as YAML, and open a PR that rotates a role.</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/">Garage v2.6.0: a web admin for the self-hosted S3</a></h2>
+          <div class="badges"><span class="badge good">Storage lane</span><span class="badge">v1.x EoL announced</span></div>
+          <ul class="facts">
+            <li>garagehq.deuxfleurs.fr &middot; web admin UI funded by NLnet &middot; released Nov 2026</li>
+          </ul>
+          <p class="what"><strong>What it is.</strong> The lightweight, geo-distributed S3-compatible storage server shipped its first web administration UI (NLnet-funded) in v2.6.0, alongside the announcement that v1.x is end-of-life.</p>
+          <p class="why"><strong>Why it matters.</strong> Garage is the small-cluster S3 behind many self-hosted stacks, and admin-by-CLI was its main onboarding tax. A web console plus a forced v1.x migration makes this the natural moment to re-decide where client backups and static assets actually live.</p>
+          <p class="what"><strong>Buildn use.</strong> Pairs with Self-Host Weekly&rsquo;s DumpStation (scheduled Postgres backups to S3-compatible buckets): Garage as the target, DumpStation as the scheduler &mdash; a complete self-hosted backup tier for client sites.</p>
+          <p class="why"><strong>Caveat.</strong> Plan the v1.x &rarr; v2.x migration explicitly; EoL means unpatched old clusters keep running at their own risk.</p>
+          <p class="what"><strong>Action.</strong> Read the v2.6 notes; if any Garage cluster still runs v1.x, schedule the migration before the new year.</p>
+        </article>
+
+        <article class="card">
+          <h2>Use-case matrix</h2>
+          <table class="kv">
+            <tr><th></th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+            <tr><td><strong>Exchange CVE</strong></td><td class="no">&mdash;</td><td class="yes">Checklist</td><td class="no">&mdash;</td><td class="no">&mdash;</td></tr>
+            <tr><td><strong>TeamCity CVE</strong></td><td class="no">&mdash;</td><td class="yes">Inventory</td><td class="part">CI risk</td><td class="no">&mdash;</td></tr>
+            <tr><td><strong>Warpgate 0.31</strong></td><td class="part">Audit pattern</td><td class="yes">Direct</td><td class="yes">PR-based access</td><td class="yes">Home lab</td></tr>
+            <tr><td><strong>Garage 2.6</strong></td><td class="part">Backups</td><td class="yes">Direct</td><td class="no">&mdash;</td><td class="yes">Storage</td></tr>
+          </table>
+        </article>
+
+        <article class="card">
+          <h2>Top actions</h2>
+          <ol class="wins">
+            <li>Verify on-prem Exchange clients have the EOMT mitigation applied.</li>
+            <li>Check every self-hosted TeamCity against the CVE-2026-136858 fix list.</li>
+            <li>Stand up Warpgate 0.31 on one VPS and rotate a role via PR.</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h2>Source trail</h2>
+          <ul class="facts trail">
+            <li><a class="src" href="https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588">Microsoft Exchange team advisory</a> &middot; <a class="src" href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html">HN coverage</a></li>
+            <li><a class="src" href="https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/">watchtowr CVE-2026-136858</a></li>
+            <li><a class="src" href="https://warpgate.null.page/">warpgate.null.page</a> &middot; <a class="src" href="https://github.com/warp-tech/warpgate">github.com/warp-tech/warpgate</a></li>
+            <li><a class="src" href="https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/">Garage v2.6.0 notes</a> &middot; <a class="src" href="https://selfh.st/weekly/2026-12-04/">Self-Host Weekly 4 Dec</a></li>
+          </ul>
+        </article>
+
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-29T09:05:12.451137+00:00",
+  "updated_at": "2026-12-07T12:02:31.054641+00:00",
   "days": [
+    {
+      "date": "2026-12-07",
+      "path": "2026-12-07",
+      "reports": [
+        {
+          "lane": "agent-ecosystem-open",
+          "title": "The Open Agent Platform Grows Up",
+          "url": "2026-12-07/agent-ecosystem-open.html"
+        },
+        {
+          "lane": "coding-agent-review",
+          "title": "The Review Loop Is the Product",
+          "url": "2026-12-07/coding-agent-review.html"
+        },
+        {
+          "lane": "fast-rewrites",
+          "title": "Rust Rewrites: Small, Fast, Same Answers",
+          "url": "2026-12-07/fast-rewrites.html"
+        },
+        {
+          "lane": "self-hosting-patch-radar",
+          "title": "Patch the Bastion, Mount the Garage",
+          "url": "2026-12-07/self-hosting-patch-radar.html"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "path": "2026-11-29",

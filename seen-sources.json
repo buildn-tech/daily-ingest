@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-11-29T09:05:12.451137+00:00",
+  "updated_at": "2026-12-07T12:02:31.054641+00:00",
   "sources": {
+    "https://openclaw.ai/blog/openclaw-runs-on-postgres": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "OpenClaw can now run on Postgres, should you make the switch?"
+    },
+    "https://openclaw.ai/blog/shellbench-december-update": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "ShellBench expands to 19 models across five agent harnesses"
+    },
+    "https://allenai.org/blog/molmoweb2": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "MolmoWeb 2: Advancing open visual web agents with RL"
+    },
+    "https://openclaw.ai/blog/tencent-openclaw-foundation-partnership": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "Tencent deepens its partnership with the OpenClaw Foundation"
+    },
+    "https://code.claude.com/docs/en/changelog": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "Claude Code changelog 2.1.335 / 2.1.337"
+    },
+    "https://news.ycombinator.com/item?id=50780860": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "Ask HN: Are PRs still the right way to review AI written code?"
+    },
+    "https://grok.com/news/cursor-is-now-grok-build": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "Cursor is now Grok Build"
+    },
+    "https://github.com/weavon/weavon": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "Weavon: 99.93% Pandoc in 9.3 MB of Rust, 15\u201350x faster"
+    },
+    "https://github.com/welcome-to-the-sunny-side/misa77": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "misa77: up to 3x faster decompression than zstd with better ratios"
+    },
+    "https://github.com/praveenperera/warpspec": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "Warpspec: TLA+ model checking on a GPU, 4,600x faster than TLC"
+    },
+    "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693"
+    },
+    "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "JetBrains TeamCity Authentication Bypass (CVE-2026-136858)"
+    },
+    "https://warpgate.null.page/": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "Warpgate 0.31: open-source SSH/HTTP/RDP/K8s bastion/PAM, now with GitOps"
+    },
+    "https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "Garage v2.6.0 released with web admin, v1.x EoL"
+    },
+    "https://selfh.st/weekly/2026-12-04": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "title": "Self-Host Weekly (4 December 2026)"
+    },
     "https://fleetlayer.ai/": {
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",

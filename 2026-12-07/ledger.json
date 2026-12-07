@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:02:23.041902+00:00",
+  "editorial_thesis": "A week of catch-up resolves into one thesis: speed with fidelity — equivalence-validated rewrites and RL-trained open agents cut cost and latency without changing the answer, while agent platforms gain operator-grade storage and the review loop gets renegotiated under two live CVEs.",
+  "topic_groups": [
+    {
+      "slug": "agent-ecosystem-open",
+      "title": "The Open Agent Platform Grows Up",
+      "selection_rationale": "All four items are Dec 2–6 releases with zero prior archive coverage; the open agent runtime gains operator storage, an honest cost/reliability benchmark, and open web agents that beat closed frontier models.",
+      "sources": [
+        {
+          "title": "OpenClaw can now run on Postgres, should you make the switch?",
+          "url": "https://openclaw.ai/blog/openclaw-runs-on-postgres",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-03",
+          "why_selected": "First Postgres backend for the leading open agent runtime, with a dry-run/resume/rollback migration recipe.",
+          "usefulness": "Reference for the SQLite-local vs Postgres-hosted split Buildn uses in Env Vault."
+        },
+        {
+          "title": "ShellBench expands to 19 models across five agent harnesses",
+          "url": "https://openclaw.ai/blog/shellbench-december-update",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-03",
+          "why_selected": "New 84,600-attempt study with a cost frontier ending at GPT-6.1 Sol at $0.19/attempt and a harness-gap finding that dwarfs model choice.",
+          "usefulness": "Direct pricing input for agentic-coding proposals and a correctness-vs-safety gate pattern."
+        },
+        {
+          "title": "MolmoWeb 2: Advancing open visual web agents with RL",
+          "url": "https://allenai.org/blog/molmoweb2",
+          "source_type": "release",
+          "published_or_updated": "2026-12-02",
+          "why_selected": "First open web agent family (Apache 2.0, 4B/9B/27B) to beat Claude Opus 4.6 on Online-Mind2Web, full recipe and data published.",
+          "usefulness": "Self-hosted browser automation for flows where client data cannot touch a hosted agent."
+        },
+        {
+          "title": "Tencent deepens its partnership with the OpenClaw Foundation",
+          "url": "https://openclaw.ai/blog/tencent-openclaw-foundation-partnership",
+          "source_type": "news",
+          "published_or_updated": "2026-12-06",
+          "why_selected": "Governance signal: the most-watched open agent project now carries multi-national corporate patronage.",
+          "usefulness": "Client guidance on institutional acceptability of OpenClaw deployments."
+        }
+      ]
+    },
+    {
+      "slug": "coding-agent-review",
+      "title": "The Review Loop Is the Product",
+      "selection_rationale": "Rotates off the Nov 28–29 fleet/platform lanes into review process and market consolidation; Claude Code appears only as a material changelog update (archive last covered 2.1.329 on Nov 23).",
+      "sources": [
+        {
+          "title": "Claude Code changelog 2.1.335 / 2.1.337",
+          "url": "https://code.claude.com/docs/en/changelog",
+          "source_type": "docs",
+          "published_or_updated": "2026-12-04",
+          "why_selected": "Material update since 2.1.329: git-address plugin install, background skills, MCP built_in provenance flag, idle-runner release.",
+          "usefulness": "Background skills map to Buildn OS long-running tasks; provenance flag informs Env Vault MCP trust design."
+        },
+        {
+          "title": "Ask HN: Are PRs still the right way to review AI written code?",
+          "url": "https://news.ycombinator.com/item?id=50780860",
+          "source_type": "news",
+          "published_or_updated": "2026-12-06",
+          "why_selected": "Front-page live debate containing the working synthesis: verification replaces reading, PRs remain the discussion staging area.",
+          "usefulness": "Raw material for Buildn's own agent-PR review policy."
+        },
+        {
+          "title": "Cursor is now Grok Build",
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "source_type": "product",
+          "published_or_updated": "2026-11-30",
+          "why_selected": "Major consolidation: SpaceX folds Cursor into the Grok brand with a from-scratch rewrite and unverified 3–10x claims.",
+          "usefulness": "Client renewal-timing guidance; re-test any workflow standardized on Cursor."
+        }
+      ]
+    },
+    {
+      "slug": "fast-rewrites",
+      "title": "Rust Rewrites: Small, Fast, Same Answers",
+      "selection_rationale": "Untouched territory since Nov 27's language essays; three Show HN projects this week share one pattern — tiny fast equivalents validated byte-for-byte against the incumbent.",
+      "sources": [
+        {
+          "title": "Weavon: 99.93% Pandoc in 9.3 MB of Rust, 15–50x faster",
+          "url": "https://github.com/weavon/weavon",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-04",
+          "why_selected": "Top Show HN of the week (348 pts); drop-in Pandoc with a built-in PDF engine, MCP server, and Office/PDF diff driver.",
+          "usefulness": "Immediate candidate for the daily-ingest and report PDF pipelines."
+        },
+        {
+          "title": "misa77: up to 3x faster decompression than zstd with better ratios",
+          "url": "https://github.com/welcome-to-the-sunny-side/misa77",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-03",
+          "why_selected": "Decode-first codec with silesia benchmarks beating zstd by 2–3x on decode at equal-or-better ratios.",
+          "usefulness": "Candidate for asset serving; compress-once/read-many only."
+        },
+        {
+          "title": "Warpspec: TLA+ model checking on a GPU, 4,600x faster than TLC",
+          "url": "https://github.com/praveenperera/warpspec",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-01",
+          "why_selected": "Billion-state protocol checks in ~4 s with TLC-identical outputs; makes formal verification conversational.",
+          "usefulness": "Pattern for evidence-producing agents; revisit when GPU liveness lands."
+        }
+      ]
+    },
+    {
+      "slug": "self-hosting-patch-radar",
+      "title": "Patch the Bastion, Mount the Garage",
+      "selection_rationale": "Folds security back in after Nov 28's incident lane, this time as actionable server CVEs rather than breaches, alongside two maturing self-hosted access/storage releases.",
+      "sources": [
+        {
+          "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693",
+          "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+          "source_type": "news",
+          "published_or_updated": "2026-12-06",
+          "why_selected": "Zero-day OWA exploitation detected; same mitigation re-enabled as May's CVE-2026-42897; unsupported Exchange permanently vulnerable.",
+          "usefulness": "Same-day client checklist item before holiday freezes."
+        },
+        {
+          "title": "JetBrains TeamCity Authentication Bypass (CVE-2026-136858)",
+          "url": "https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-06",
+          "why_selected": "Auth bypass on the build server that holds every CI secret; versions updated from vendor advisory Dec 6.",
+          "usefulness": "Inventory client TeamCity builds against the fixed list this week."
+        },
+        {
+          "title": "Warpgate 0.31: open-source SSH/HTTP/RDP/K8s bastion/PAM, now with GitOps",
+          "url": "https://warpgate.null.page/",
+          "source_type": "release",
+          "published_or_updated": "2026-12-02",
+          "why_selected": "Targets, roles and keys as YAML in a repo — access changes become reviewable PRs.",
+          "usefulness": "Fits home lab and client VPS access; the audit pattern matches Env Vault key shares."
+        },
+        {
+          "title": "Garage v2.6.0 released with web admin, v1.x EoL",
+          "url": "https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/",
+          "source_type": "release",
+          "published_or_updated": "2026-11-27",
+          "why_selected": "First web admin UI for the self-hosted S3, with a forced v1.x migration moment.",
+          "usefulness": "Backup target for client sites; pairs with DumpStation scheduling."
+        },
+        {
+          "title": "Self-Host Weekly (4 December 2026)",
+          "url": "https://selfh.st/weekly/2026-12-04/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-04",
+          "why_selected": "Weekly digest anchor for the lane; archive last covered the Nov 20 edition.",
+          "usefulness": "Newswire for DumpStation, AT Protocol Spaces beta, Raspberry Pi OS release changes."
+        }
+      ]
+    }
+  ]
+}

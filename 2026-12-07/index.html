@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest — 07 December 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+        --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+        --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      h3 { font-size:1rem; font-weight:700; margin:0 0 .35rem; }
+      a { color:var(--deep); }
+      a.src { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:11px; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); font-family:var(--sans); font-weight:600; }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; margin-top:1rem; }
+      .callout.red { border-left-color:var(--red); background:#fef2f2; color:#7f1d1d; }
+      .hl { background:rgba(207,230,106,.6); padding:0 .15em; }
+      .readout { font-size:1.02rem; color:var(--muted); max-width:52rem; }
+      .item { border-top:1px solid var(--line); padding:1.1rem 0; }
+      .item:first-of-type { border-top:none; }
+      .item p { margin:.35rem 0; font-size:.93rem; }
+      .item .meta { font-size:.8rem; color:var(--muted); font-family:ui-monospace,Menlo,monospace; }
+      .item .what { color:var(--ink); }
+      .why { color:var(--muted); }
+      .kv { width:100%; border-collapse:collapse; font-size:.86rem; margin:1rem 0; }
+      .kv th, .kv td { border:1px solid var(--line); padding:.45rem .6rem; text-align:left; vertical-align:top; }
+      .kv th { background:#f8fafc; color:var(--muted); font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; }
+      .yes { color:#166534; font-weight:600; } .part { color:var(--amber); font-weight:600; } .no { color:var(--red); font-weight:600; }
+      .trail li { margin:.2rem 0; font-size:.88rem; }
+      .back { font-size:.85rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark"><svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22"><path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/><path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/><path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/></svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest — 07 December 2026</h1>
+        <p class="meta" style="color:var(--muted);font-size:.85rem;">Daily Ingest Dossier &middot; 2026-12-07</p>
+        <p class="readout">First run in a week, and the signal stacks into one thesis: <span class="hl">speed with fidelity</span>. Rewrites and RL training cut cost and latency without changing the answer (Weavon, misa77, warpspec, MolmoWeb 2); the platforms underneath agents got operator-grade controls (Postgres-backed OpenClaw, GitOps bastions, web-admin storage); and the review loop itself is being renegotiated while two exploitation-class CVEs demand same-day verification. Lane selection rotates fully off the Nov 29 fleet/mailbox/numerics lanes; zero source overlap.</p>
+      </header>
+      <section>
+        <article class="card">
+          <h2><a href="agent-ecosystem-open.html">The Open Agent Platform Grows Up</a></h2>
+          <div class="badges"><span class="badge good">Lane</span></div>
+          <p class="why">OpenClaw gains Postgres; ShellBench hits 19 models with a $0.19/attempt cost frontier; Ai2&rsquo;s MolmoWeb 2 beats Claude Opus 4.6 on live-web tasks with open weights.</p>
+        </article>
+        <article class="card">
+          <h2><a href="coding-agent-review.html">The Review Loop Is the Product</a></h2>
+          <div class="badges"><span class="badge good">Lane</span></div>
+          <p class="why">Claude Code 2.1.335/337 (git plugins, background skills), the Ask HN debate on PRs in the agentic era, and Cursor&rsquo;s rename to Grok Build under SpaceX.</p>
+        </article>
+        <article class="card">
+          <h2><a href="fast-rewrites.html">Rust Rewrites: Small, Fast, Same Answers</a></h2>
+          <div class="badges"><span class="badge good">Lane</span></div>
+          <p class="why">Weavon (Pandoc in 9.3 MB, 15&ndash;50x), misa77 (faster decode than zstd), warpspec (TLA+ on GPU, 4,600x) &mdash; equivalence-validated rewrites.</p>
+        </article>
+        <article class="card">
+          <h2><a href="self-hosting-patch-radar.html">Patch the Bastion, Mount the Garage</a></h2>
+          <div class="badges"><span class="badge good">Lane</span></div>
+          <p class="why">Warpgate 0.31 GitOps and Garage v2.6 web admin &mdash; plus two patch-now CVEs on Exchange OWA and TeamCity.</p>
+        </article>
+        <article class="card">
+          <h2>Lane selection rationale</h2>
+          <p class="why" style="font-size:.93rem;">First run since Nov 29, so a week of catch-up drove selection. All four lanes are new or materially updated relative to the archive: the OpenClaw Postgres/ShellBench/Tencent items (Dec 3&ndash;6) and MolmoWeb 2 (Dec 2) have no prior coverage; the coding-agent lane rotates off Nov 28&ndash;29&rsquo;s fleet/platform themes into review-process and consolidation, with Claude Code included only as a material changelog update (archive last covered 2.1.329 on Nov 23); the Rust-rewrite lane is untouched territory since Nov 27&rsquo;s language essays; and the patch radar folds security back in after the Nov 28 breach-lane, this time as actionable server CVEs rather than incidents. Zero source overlap with the Nov 29 run.</p>
+        </article>
+        <article class="card">
+          <h2>All-lanes top three</h2>
+          <ol class="wins">
+            <li><strong>MolmoWeb 2 (Ai2)</strong> &mdash; open web agents beating Claude Opus 4.6 on live-site tasks; self-hosted browser automation is now a real option for client work.</li>
+            <li><strong>ShellBench December</strong> &mdash; GPT-6.1 Sol anchors the cost frontier at $0.19 per agent attempt; reprice all agentic-coding work.</li>
+            <li><strong>Patch radar</strong> &mdash; verify Exchange EOMT mitigation and TeamCity fixes before the holidays; both CVEs are exploitation-class.</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h2>Source trail</h2>
+          <ul class="facts trail">
+            <li><a class="src" href="https://openclaw.ai/blog/openclaw-runs-on-postgres">openclaw.ai/blog/openclaw-runs-on-postgres</a> &middot; <a class="src" href="https://openclaw.ai/blog/shellbench-december-update">shellbench-december-update</a> &middot; <a class="src" href="https://openclaw.ai/blog/tencent-openclaw-foundation-partnership">tencent-partnership</a></li>
+            <li><a class="src" href="https://allenai.org/blog/molmoweb2">allenai.org/blog/molmoweb2</a> &middot; <a class="src" href="https://code.claude.com/docs/en/changelog">code.claude.com changelog</a></li>
+            <li><a class="src" href="https://news.ycombinator.com/item?id=50780860">news.ycombinator.com/item?id=50780860</a> &middot; <a class="src" href="https://grok.com/news/cursor-is-now-grok-build">grok.com/news/cursor-is-now-grok-build</a></li>
+            <li><a class="src" href="https://github.com/weavon/weavon">github.com/weavon/weavon</a> &middot; <a class="src" href="https://github.com/welcome-to-the-sunny-side/misa77">misa77</a> &middot; <a class="src" href="https://github.com/praveenperera/warpspec">warpspec</a></li>
+            <li><a class="src" href="https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588">Exchange CVE-2026-145693</a> &middot; <a class="src" href="https://watchtowr.com/intelligence/jetbrains-teamcity-authentication-bypass-cve-2026-136858/">TeamCity CVE-2026-136858</a></li>
+            <li><a class="src" href="https://warpgate.null.page/">warpgate.null.page</a> &middot; <a class="src" href="https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/">Garage v2.6</a> &middot; <a class="src" href="https://selfh.st/weekly/2026-12-04/">Self-Host Weekly 4 Dec</a></li>
+          </ul>
+        </article>
+
+      </section>
+    </main>
+  </body>
+</html>
