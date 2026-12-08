@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-07T12:02:31.054641+00:00",
+  "updated_at": "2026-12-08T09:12:43.282902+00:00",
   "sources": {
+    "https://www.int08h.com/post/p-256-obituary": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29"
+    },
+    "https://words.filippo.io/nsa-advisory": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "What to Make of the NSA Advisory"
+    },
+    "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "OpenSSH adds composite ML-DSA 87 / ECDSA p384 support (commit fc6f265)"
+    },
+    "https://ecdlp.live/": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "ecdlp.live: daily elliptic-curve discrete log speedrun and canary"
+    },
+    "https://www.johndcook.com/blog/2026/12/05/dlp-attack": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "Cryptography rumors are getting more specific"
+    },
+    "https://interoperable-context.org/letter": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "Interoperable Context letter (interoperable-context.org)"
+    },
+    "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable"
+    },
+    "https://qz.com/nvidia-openai-microsoft-consortium-ai-agents-120726": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "Nvidia, OpenAI and Microsoft are forming an AI agent consortium (Quartz)"
+    },
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "The bitter lesson for agent memory"
+    },
+    "https://github.com/clavia-labs/agent-memory-benchmarks": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "clavia-labs/agent-memory-benchmarks (code + trajectories)"
+    },
+    "https://news.ycombinator.com/item?id=50779419": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "HN discussion: The bitter lesson for agent memory"
+    },
+    "https://matduggan.com/so-all-software-is-free-as-in-money-now": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "So all software is free as in money now?"
+    },
+    "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "GitHub needs collective moderation primitives"
+    },
+    "https://fig.blue/posts/they-are-vibecoding-in-the-field": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "They are vibecoding in the field"
+    },
+    "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "LLM UI Smells and How to Avoid Them"
+    },
+    "https://www.freecad.org/news/freecad-26-3-is-out": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "title": "FreeCAD 26.3 released, moving to three releases a year"
+    },
     "https://openclaw.ai/blog/openclaw-runs-on-postgres": {
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07",

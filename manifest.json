@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-07T12:02:31.054641+00:00",
+  "updated_at": "2026-12-08T09:12:43.282902+00:00",
   "days": [
+    {
+      "date": "2026-12-08",
+      "path": "2026-12-08",
+      "reports": [
+        {
+          "lane": "cryptography-pqc-cliff",
+          "title": "The PQC Cliff: P-256 Dies at 29",
+          "url": "2026-12-08/cryptography-pqc-cliff.html"
+        },
+        {
+          "lane": "agent-context-portability",
+          "title": "The Interoperable Context Consortium",
+          "url": "2026-12-08/agent-context-portability.html"
+        },
+        {
+          "lane": "agent-memory-raw-logs",
+          "title": "Memory: Search Beats Engineering",
+          "url": "2026-12-08/agent-memory-raw-logs.html"
+        },
+        {
+          "lane": "open-source-trust-craft",
+          "title": "Trust, Craft, and the Commons",
+          "url": "2026-12-08/open-source-trust-craft.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "path": "2026-12-07",

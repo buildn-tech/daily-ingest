@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T09:05:00+00:00",
+  "editorial_thesis": "This weekend the easy assumptions snapped: a 29-year-old elliptic curve, the belief that agent memory needs engineering, the moats that made closed software defensible, and the assumption that agents from different vendors stay strangers — four breaking seams with direct Buildn and client consequences.",
+  "topic_groups": [
+    {
+      "slug": "cryptography-pqc-cliff",
+      "title": "The PQC Cliff: P-256 Dies at 29",
+      "selection_rationale": "Crypto-resilience has not been covered since September 9 and the signal is unusually concrete: an NSA advisory, an obituary-grade P-256 story, two OpenSSH commits building an exit path, and a live cryptographic canary. Directly relevant to Env Vault device-key design.",
+      "sources": [
+        {
+          "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+          "url": "https://www.int08h.com/post/p-256-obituary/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-07",
+          "why_selected": "The clearest narrative summary of the P-256 collapse: seed provenance finally solved, SafeCurves failures, Chrome dropping P-256 CA keys on March 15 2027.",
+          "usefulness": "Background for client conversations about rotating long-lived keys and the march-2027 certificate deadline."
+        },
+        {
+          "title": "What to Make of the NSA Advisory",
+          "url": "https://words.filippo.io/nsa-advisory/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-04",
+          "why_selected": "Filippo Valsorda's close reading of the NSA PQC advisory: 256-bit curves (P-256 and the X25519 family) are likely broken or significantly weakened, P-384 remains the fallback.",
+          "usefulness": "Frames the migration urgency correctly instead of chasing rumors; explains why hybrid traffic still rides on ML-KEM."
+        },
+        {
+          "title": "OpenSSH adds composite ML-DSA 87 / ECDSA p384 support (commit fc6f265)",
+          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-05",
+          "why_selected": "Two unreleased commits in 40 hours: default key type moved to ECDSA P-384, then a composite ssh-mldsa87-p384 key type per draft-ietf-sshm-composite-sigs. Not yet default; the exit ramp exists.",
+          "usefulness": "Concrete upgrade target for server bastions and CI runners; Env Vault SSH-style device keys can adopt the composite type early."
+        },
+        {
+          "title": "ecdlp.live: daily elliptic-curve discrete log speedrun and canary",
+          "url": "https://ecdlp.live/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-06",
+          "why_selected": "Nick Sullivan built a live public canary anchored to drand: daily leaderboards measuring real-world ECDLP solving speed across 13 prime curves.",
+          "usefulness": "Instrument to watch rather than a rumor mill; if the solving speed jumps, the migration window is closing."
+        },
+        {
+          "title": "Cryptography rumors are getting more specific",
+          "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-05",
+          "why_selected": "Tracks the rumor's arc from 'encryption is broken' to a specific discrete-log attack claim with a rough energy bound.",
+          "usefulness": "Good calibration check before repeating claims to clients; separates plausible weakening from outright break."
+        }
+      ]
+    },
+    {
+      "slug": "agent-context-portability",
+      "title": "The Interoperable Context Consortium",
+      "selection_rationale": "A brand-new, dated Dec 7–8 signal with zero prior coverage: Nvidia, Microsoft, OpenAI and Notion signed a public letter committing to carry context across agents — naming MCP, AGENTS.md, Agent Skills and Agent Plugins as the base layer. This is the portability lane Buildn already builds for.",
+      "sources": [
+        {
+          "title": "Interoperable Context letter (interoperable-context.org)",
+          "url": "https://interoperable-context.org/letter",
+          "source_type": "product",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "The primary document: shared knowledge bases, reusable skills/instructions, and artifacts that one agent produces and another consumes; conversation history and personalization deliberately stay private.",
+          "usefulness": "Defines exactly the boundary Buildn OS encodes — portable artifacts and skills, private memory and consented state."
+        },
+        {
+          "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+          "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-07",
+          "why_selected": "Reuters confirmation with Bloomberg attribution; the consortium is real and open to new members via join@interoperable-context.org.",
+          "usefulness": "Signal for client messaging: cross-vendor agent handoffs are becoming a procurement expectation."
+        },
+        {
+          "title": "Nvidia, OpenAI and Microsoft are forming an AI agent consortium (Quartz)",
+          "url": "https://qz.com/nvidia-openai-microsoft-consortium-ai-agents-120726",
+          "source_type": "news",
+          "published_or_updated": "2026-12-07",
+          "why_selected": "Pulls the four named standards into one paragraph: MCP, AGENTS.md, Agent Skills, Agent Plugins — the compatibility surface to build against.",
+          "usefulness": "Quick-share explainer for stakeholders who will not read the letter."
+        }
+      ]
+    },
+    {
+      "slug": "agent-memory-raw-logs",
+      "title": "Memory: Search Beats Engineering",
+      "selection_rationale": "Memory was last covered Nov 15 and 23 from the evaluation angle; this is a material update with new sources: the Hatchery essay argues raw event-log search beats engineered memory systems on every major benchmark, and ships the benchmark code publicly.",
+      "sources": [
+        {
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-02",
+          "why_selected": "Letting an agent run SQL and FTS5 over its own immutable event log matches or beats Mem0-style engineered memory, and scales with model intelligence. Proposes an L0/L1/L2 cache-style hierarchy over the log.",
+          "usefulness": "Direct design guidance for Hermes-style memory and Buildn agent memory: keep the log lossless, spend effort on search, not extraction."
+        },
+        {
+          "title": "clavia-labs/agent-memory-benchmarks (code + trajectories)",
+          "url": "https://github.com/clavia-labs/agent-memory-benchmarks",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-05",
+          "why_selected": "Reproducible benchmark harness with evaluation trajectories, grades, and cost logs on HuggingFace — the claims are auditable, not vibes.",
+          "usefulness": "Run it against any candidate memory design before wiring it into a product."
+        },
+        {
+          "title": "HN discussion: The bitter lesson for agent memory",
+          "url": "https://news.ycombinator.com/item?id=50779419",
+          "source_type": "news",
+          "published_or_updated": "2026-12-06",
+          "why_selected": "700 points, 206 comments; the strongest practitioner counterpoint is that memory can actively hurt long-running software projects by preserving stale, wrong 'agreements'.",
+          "usefulness": "The caveat section practically writes itself: what to remember is a state-tracking problem, not a recall problem."
+        }
+      ]
+    },
+    {
+      "slug": "open-source-trust-craft",
+      "title": "Trust, Craft, and the Commons",
+      "selection_rationale": "Rotates away from pure infrastructure lanes into the human layer of open source under AI: a viral essay on why Adobe-style moats failed (and what actually protected software), a maintainer's case for collective spam moderation, and field reports of non-programmers building production software with agents. Culture lane last touched Nov 26 with a different theme.",
+      "sources": [
+        {
+          "title": "So all software is free as in money now?",
+          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+          "source_type": "blog",
+          "published_or_updated": "2026-11-30",
+          "why_selected": "A long-time sysadmin's account of LLM-built Adobe clones (LightCraft, DesignCraft) that are genuinely close to feature parity — and his thesis that the real moat was decades of goodwill and muscle memory, now being spent by incumbents one dark pattern at a time.",
+          "usefulness": "Crisp client narrative on what protects and endangers a software business in 2027: trust, service, and being the system of record."
+        },
+        {
+          "title": "GitHub needs collective moderation primitives",
+          "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-07",
+          "why_selected": "Maintainer frustration is shifting from spam itself to the missing federation primitive: bans do not travel across organizations; shared blocklists like mitchellh/vouch are the emerging workaround.",
+          "usefulness": "Applies directly to Buildn OS governance design: moderation, trust, and exclusion decisions should be portable and auditable, like permissions."
+        },
+        {
+          "title": "They are vibecoding in the field",
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-06",
+          "why_selected": "Field reports from Reef Futures: conservationists with no code experience build tagging systems and fundraising sites with agents. His takeaway: being the system of record with a good API matters more than owning the UI.",
+          "usefulness": "Strong evidence for the Buildn thesis — APIs and data ownership win; UIs become disposable, agent-built shells."
+        },
+        {
+          "title": "LLM UI Smells and How to Avoid Them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-06",
+          "why_selected": "A shared catalog of the tells of agent-generated interfaces (1109 points on HN), useful as a working lint list for anything Buildn ships or reviews.",
+          "usefulness": "Cheap quality gate: run generated screens against this list before client delivery."
+        },
+        {
+          "title": "FreeCAD 26.3 released, moving to three releases a year",
+          "url": "https://www.freecad.org/news/freecad-26-3-is-out/",
+          "source_type": "release",
+          "published_or_updated": "2026-12-03",
+          "why_selected": "A mature open-source project adopting CalVer and a faster cadence — the commons adapting structurally, not just defending.",
+          "usefulness": "Cadence benchmark for how established projects modernize without losing contributors."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest — The PQC Cliff: P-256 Dies at 29</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+              --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+              --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      a { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; }
+      .hl { background:color-mix(in srgb, var(--lime) 60%, transparent); padding:0 .15em; }
+      .seam { stroke-dasharray:4 4; } .accent { stroke:var(--red); }
+      .exec { font-size:1.05rem; color:var(--muted); max-width:52rem; }
+      .matrix { width:100%; border-collapse:collapse; font-size:.85rem; margin-top:1rem; }
+      .matrix th, .matrix td { border:1px solid var(--line); padding:.5rem .6rem; text-align:left; vertical-align:top; }
+      .matrix th { background:#f8fafc; font-weight:600; color:var(--deep); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — The PQC Cliff: P-256 Dies at 29</h1>
+        <p class="exec">The cryptography lane returns after a three-month gap because the signal went from rumor to policy: an NSA advisory, an obituary for P-256 written the way obituaries get written when something is truly finished, and two OpenSSH commits in 40 hours building the exit ramp. For Buildn, this lands on Env Vault's device keys and every SSH bastion we operate for clients.</p>
+      </header>
+      <section id="cards">
+
+        <article class="card">
+          <h2>P-256's obituary is the clearest status report</h2>
+          <div class="badges"><span class="badge good">Primary signal</span><span class="badge">blog</span></div>
+          <ul class="facts">
+            <li>url: https://www.int08h.com/post/p-256-obituary/</li>
+            <li>published: 2026-12-07 · int08h</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 150" role="img" aria-label="P-256 carried TLS, passkeys, and CT; succession moves to P-384 and lattice">
+              <defs><marker id="a1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="10" y="55" width="130" height="40" rx="6" fill="#fff" stroke="var(--red)"/>
+              <text x="75" y="72" text-anchor="middle" class="label">P-256</text>
+              <text x="75" y="86" text-anchor="middle" class="label">died Dec 2, age 29</text>
+              <line x1="140" y1="75" x2="210" y2="75" stroke="#94a3b8" marker-end="url(#a1)"/>
+              <rect x="210" y="20" width="150" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="285" y="38" text-anchor="middle" class="label">P-384</text>
+              <text x="285" y="52" text-anchor="middle" class="label">interim default</text>
+              <rect x="210" y="90" width="150" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="285" y="108" text-anchor="middle" class="label">Ed25519 / X25519</text>
+              <text x="285" y="122" text-anchor="middle" class="label">"own affairs in order"</text>
+              <line x1="360" y1="40" x2="430" y2="75" stroke="#94a3b8" marker-end="url(#a1)"/>
+              <line x1="360" y1="110" x2="430" y2="75" stroke="#94a3b8" marker-end="url(#a1)"/>
+              <rect x="430" y="55" width="200" height="40" rx="6" fill="#fff" stroke="var(--brand)"/>
+              <text x="530" y="72" text-anchor="middle" class="label">Lattice (composite sigs)</text>
+              <text x="530" y="86" text-anchor="middle" class="label">"no curve without a lattice"</text>
+            </svg>
+          </div>
+          <p><strong>What it is.</strong> An obituary-styled post cataloguing P-256's career: born from an NSA seed finally explained in November, failed SafeCurves review in 2013, signed DNSSEC, eSIMs, JWTs, and Certificate Transparency, and now survives only in hardware that cannot be changed. Chrome stops trusting P-256 CA keys on <span class="hl">March 15, 2027</span>.</p>
+          <p><strong>Why it matters.</strong> It is the most shareable one-page summary of a serious event, useful for briefing non-cryptographer clients.</p>
+          <ul class="wins"><li>Certificate deadline is dated</li><li>Explains seed-provenance subplot</li><li>Notes unrotatable hardware keys</li></ul>
+          <div class="callout">No formal paper yet — treat "broken" as "significantly weakened" until a preprint lands.</div>
+        </article>
+
+        <article class="card">
+          <h2>The NSA advisory read closely: 256-bit curves are the casualty</h2>
+          <div class="badges"><span class="badge warn">Interpretation</span><span class="badge">blog</span></div>
+          <ul class="facts">
+            <li>url: https://words.filippo.io/nsa-advisory/</li>
+            <li>published: 2026-12-04 · Filippo Valsorda</li>
+          </ul>
+          <p><strong>What it is.</strong> A close reading of the NSA's immediate-actions PQC advisory. The deductive chain: hybrid key exchange still leans on ML-KEM, the advisory keeps P-384 as fallback, and the phase-out language targets 256-bit curves — so <span class="hl">P-256 and the X25519 family are likely broken or far weaker than assumed</span>, while RSA and P-384 stand, for now.</p>
+          <p><strong>Why useful now.</strong> It tells you what to do without waiting for the paper: plan the migration, don't panic-rotate everything.</p>
+          <ul class="wins"><li>Says what advisory language implies</li><li>Separates rumor from policy</li><li>Gives a coherent fallback story</li></ul>
+        </article>
+
+        <article class="card">
+          <h2>OpenSSH ships the exit ramp: composite ML-DSA-87 / P-384</h2>
+          <div class="badges"><span class="badge good">Actionable</span><span class="badge">repo</span></div>
+          <ul class="facts">
+            <li>url: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</li>
+            <li>commit: fc6f265 · 2026-12-05 · djmdjm, approved by Friedl</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 120" role="img" aria-label="OpenSSH two commits in 40 hours build a PQC path">
+              <defs><marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="10" y="35" width="180" height="50" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="100" y="55" text-anchor="middle" class="label">Dec 3 commit</text>
+              <text x="100" y="70" text-anchor="middle" class="label">default key → ECDSA P-384</text>
+              <line x1="190" y1="60" x2="260" y2="60" stroke="#94a3b8" marker-end="url(#a2)"/>
+              <text x="225" y="52" text-anchor="middle" class="label">40h</text>
+              <rect x="260" y="35" width="180" height="50" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="350" y="55" text-anchor="middle" class="label">Dec 5 commit</text>
+              <text x="350" y="70" text-anchor="middle" class="label">ssh-mldsa87-p384 composite</text>
+              <line x1="440" y1="60" x2="510" y2="60" stroke="#94a3b8" marker-end="url(#a2)"/>
+              <rect x="510" y="35" width="120" height="50" rx="6" fill="#fff" stroke="var(--brand)"/>
+              <text x="570" y="55" text-anchor="middle" class="label">PQC-safe SSH</text>
+              <text x="570" y="70" text-anchor="middle" class="label">not yet default</text>
+            </svg>
+          </div>
+          <p><strong>What it is.</strong> Two unreleased commits in 40 hours: the ssh-keygen default moved to ECDSA P-384, then a new composite key type per draft-ietf-sshm-composite-sigs-01 pairing ML-DSA-87 with P-384. Neither is in a release yet (latest 10.6p2, Nov 5).</p>
+          <p><strong>Use case.</strong> Staging targets for bastions and CI runners; Env Vault's SSH-style device-key model can trial composite host keys before they are default.</p>
+          <ul class="wins"><li>Keygen default already P-384</li><li>Composite type testable early</li><li>IETF-drafted, not ad hoc</li></ul>
+          <div class="callout">Experimental until a release cuts; pin versions before relying on the type in production.</div>
+        </article>
+
+        <article class="card">
+          <h2>ecdlp.live: a cryptographic canary instead of rumor-chasing</h2>
+          <div class="badges"><span class="badge spec">Watchlist</span><span class="badge">product</span></div>
+          <ul class="facts">
+            <li>url: https://ecdlp.live/</li>
+            <li>live: daily speedrun + leaderboard, 13 prime curves</li>
+          </ul>
+          <p><strong>What it is.</strong> Nick Sullivan built a public daily arena that measures real-world elliptic-curve discrete-log solving speed, anchored to the drand quicknet beacon so results are verifiable.</p>
+          <p><strong>Why it matters.</strong> It converts an unverifiable rumor into an instrument: if the solve times collapse, the migration window is closing. Pair it with John Cook's <a href="https://www.johndcook.com/blog/2026/12/05/dlp-attack/">rumor-calibration post</a> before repeating claims to anyone.</p>
+          <ul class="wins"><li>Verifiable, beacon-anchored</li><li>Covers 13 curves</li><li>Separaates signal from hype</li></ul>
+        </article>
+
+        <article class="card">
+          <h2>Use-case matrix</h2>
+          <table class="matrix">
+            <tr><th>Item</th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+            <tr><td>P-256 obituary</td><td>Context for key-rotation policy</td><td>Briefing deck material</td><td>—</td><td>Passkey expiry awareness</td></tr>
+            <tr><td>NSA advisory read</td><td>Env Vault crypto roadmap input</td><td>Security questionnaires</td><td>—</td><td>—</td></tr>
+            <tr><td>OpenSSH composite keys</td><td>Device-key trial candidate</td><td>Bastion hardening offer</td><td>CI runner keys</td><td>Home server keys</td></tr>
+            <tr><td>ecdlp.live</td><td>Migration trigger watch</td><td>—</td><td>—</td><td>Weekly glance</td></tr>
+          </table>
+        </article>
+
+        <article class="card">
+          <h2>Top actions</h2>
+          <ol class="wins">
+            <li>Audit every SSH key on Buildn/infra hosts for curve.</li>
+            <li>Book a March 2027 CA-key review for any client certificate.</li>
+            <li>Trial ssh-mldsa87-p384 in a staging bastion.</li>
+            <li>Bookmark ecdlp.live; check monthly, act on a step-change.</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h2>Source trail</h2>
+          <ul class="wins">
+            <li><a href="https://www.int08h.com/post/p-256-obituary/">int08h.com — P-256 obituary</a></li>
+            <li><a href="https://words.filippo.io/nsa-advisory/">words.filippo.io — NSA advisory analysis</a></li>
+            <li><a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94">github.com — OpenSSH composite commit</a></li>
+            <li><a href="https://ecdlp.live/">ecdlp.live — ECDLP canary</a></li>
+            <li><a href="https://www.johndcook.com/blog/2026/12/05/dlp-attack/">johndcook.com — rumor calibration</a></li>
+            <li><a href="https://hn.algolia.com/?query=P-256&type=story">HN threads — P-256, ecdlp.live, dlp rumors</a></li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
