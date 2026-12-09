@@ -1,6 +1,101 @@
 {
-  "updated_at": "2026-12-08T09:12:43.282902+00:00",
+  "updated_at": "2026-12-09T09:05:59.717582+00:00",
   "sources": {
+    "https://claude.com/changelog/cyber-safeguards-cryptanalysis": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis"
+    },
+    "https://web.eecs.umich.edu/~paulgrub/essay.html": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Un cri de c\u0153ur chiffr\u00e9: why restricting LLM usage for cryptography research is bad"
+    },
+    "https://twitter.com/paulmillr/status/2129049156719427881": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256"
+    },
+    "https://www.anthropic.com/legal/aup": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Our policy now prohibits using Claude to research ways to break cryptography"
+    },
+    "https://github.com/google/anneal": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "google/anneal: Formal verification for Rust programs in Lean 4"
+    },
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost"
+    },
+    "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Local LLM development is here? (Qwen4 35B vs GPT Terra 6.1 bake-off)"
+    },
+    "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Wednesday, December 9, 2026 Security Releases (Node.js)"
+    },
+    "https://openrouter.ai/state-of-ai/2026": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "State of AI, 2026 (OpenRouter)"
+    },
+    "https://ipinfo.io/blog/state-of-the-internet-2026": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "The Internet in 2026 Is Changing Hands (IPinfo State of the Internet)"
+    },
+    "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available"
+    },
+    "https://www.nianticspatial.com/blog/vega": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Introducing Vega (Niantic Spatial)"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Introducing Nano Banana 3"
+    },
+    "https://superspl.at/scene/5a0f9818": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius"
+    },
+    "https://zhoujingyu.com/nedo": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation"
+    },
+    "https://news.ycombinator.com/item?id=50797973": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Ask HN: Is learning a waste of time?"
+    },
+    "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "Donald Knuth, Near The End \u2014 on the lecture 'Claude and The Art of Computer Programming'"
+    },
+    "https://yalereview.org/article/charlie-tyson-new-autodidacts": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "The New Autodidacts (Yale Review)"
+    },
+    "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "title": "AI made me quit my developer career"
+    },
     "https://www.int08h.com/post/p-256-obituary": {
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",

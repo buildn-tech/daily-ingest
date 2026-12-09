@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest — Proofs Move Into the Build</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+              --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+              --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      a { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; }
+      .hl { background:color-mix(in srgb, var(--lime) 60%, transparent); padding:0 .15em; }
+      .seam { stroke-dasharray:4 4; } .accent { stroke:var(--red); }
+      .exec { font-size:1.05rem; color:var(--muted); max-width:52rem; }
+      .matrix { width:100%; border-collapse:collapse; font-size:.85rem; margin-top:1rem; }
+      .matrix th, .matrix td { border:1px solid var(--line); padding:.5rem .6rem; text-align:left; vertical-align:top; }
+      .matrix th { background:#f8fafc; font-weight:600; color:var(--deep); }
+      .bars rect { }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Proofs Move Into the Build</h1>
+        <p class="exec">The coding-agent story this week is not a new model; it is governance moving into the toolchain. Google open-sourced Anneal, which verifies ordinary Rust programs in Lean 4. GitHub made Copilot Fusion generally available: a routing policy, versioned as data, that beats frontier models on Terminal-Bench at a third of the cost. A practitioner bake-off added real numbers on local Qwen4 versus a frontier model. And Node.js ships HIGH-severity security releases today — the unglamorous end of the same trust discipline.</p>
+      </header>
+      <section id="cards">
+
+        <article class="card">
+          <h2>google/anneal: formal verification for Rust, in Lean 4</h2>
+          <div class="badges"><span class="badge good">Primary signal</span><span class="badge">repo</span><span class="badge">1.2k stars</span></div>
+          <ul class="facts">
+            <li>url: https://github.com/google/anneal</li>
+            <li>license: Apache-2.0 · languages: Lean 44.8% / Rust 41.7%</li>
+            <li>origin: extracted from google/zerocopy</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 150" role="img" aria-label="Rust crate flows through spec extraction into Lean, with anti-vacuity audit before proof">
+              <defs><marker id="m2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="10" y="55" width="130" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="75" y="72" text-anchor="middle" class="label">rust crate</text>
+              <text x="75" y="86" text-anchor="middle" class="label">+ specs</text>
+              <line x1="140" y1="75" x2="210" y2="75" stroke="#94a3b8" marker-end="url(#m2)"/>
+              <rect x="210" y="55" width="120" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="270" y="99" text-anchor="middle" class="label">cargo anneal</text>
+              <line x1="330" y1="75" x2="400" y2="75" stroke="#94a3b8" marker-end="url(#m2)"/>
+              <rect x="400" y="55" width="110" height="40" rx="6" fill="#f0fdf4" stroke="var(--brand)"/>
+              <text x="455" y="72" text-anchor="middle" class="label">lean 4</text>
+              <text x="455" y="86" text-anchor="middle" class="label">proof</text>
+              <line x1="510" y1="75" x2="560" y2="75" stroke="var(--red)" class="seam" marker-end="url(#m2)"/>
+              <text x="536" y="66" text-anchor="middle" class="label" fill="var(--red)">anti-vacuity</text>
+              <rect x="560" y="55" width="70" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="595" y="79" text-anchor="middle" class="label">CI gate</text>
+            </svg>
+          </div>
+          <p><strong>What it is.</strong> A Google open-source toolchain that translates Rust programs and their specifications into Lean 4 and machine-checks the proofs in CI — including <span class="hl">anti-vacuity checks</span> that catch specs that are trivially true, plus Tree Borrows (Profile v3) semantics for dyn Trait vtables. Commit messages show agent-authored PRs maintaining the verification infrastructure itself.</p>
+          <p><strong>Why it matters.</strong> November's formal-proof lane covered math preprints and one-off ports. Anneal is different: verification as a recurring CI step for a production systems crate, maintained like any other build dependency. The pattern to copy is not Lean itself but <em>proof as a build artifact</em> with its own test budget and review flow.</p>
+          <ul class="wins"><li>Proofs as CI artifacts, not papers</li><li>Anti-vacuity catches fake specs</li><li>Agent-maintained verification infra</li><li>Apache-2.0, immediately usable</li></ul>
+          <div class="callout">Currently focused on Google's own crate patterns; expect rough edges applying it to arbitrary codebases.</div>
+        </article>
+
+        <article class="card">
+          <h2>Copilot Fusion GA: routing policy as versioned data</h2>
+          <div class="badges"><span class="badge good">Primary signal</span><span class="badge">release</span><span class="badge">GA</span></div>
+          <ul class="facts">
+            <li>url: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</li>
+            <li>benchmark: #1 Artificial Analysis Coding Agent Index</li>
+            <li>Terminal-Bench 4.1: 71.2% · cost: −88% vs Fable 5.2, −57% vs Opus 5.5</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 170" role="img" aria-label="Effort level picks a plan; single, cascade, or critique per turn; cache kept by one root model">
+              <defs><marker id="m3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="10" y="65" width="110" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="65" y="82" text-anchor="middle" class="label">turn</text>
+              <text x="65" y="96" text-anchor="middle" class="label">+ effort level</text>
+              <line x1="120" y1="85" x2="170" y2="85" stroke="#94a3b8" marker-end="url(#m3)"/>
+              <rect x="170" y="55" width="130" height="60" rx="8" fill="#f0fdf4" stroke="var(--brand)"/>
+              <text x="235" y="80" text-anchor="middle" class="label">routing decision</text>
+              <text x="235" y="98" text-anchor="middle" class="label">table (versioned)</text>
+              <line x1="300" y1="70" x2="360" y2="40" stroke="#94a3b8" marker-end="url(#m3)"/>
+              <line x1="300" y1="85" x2="360" y2="85" stroke="#94a3b8" marker-end="url(#m3)"/>
+              <line x1="300" y1="100" x2="360" y2="130" stroke="#94a3b8" marker-end="url(#m3)"/>
+              <rect x="360" y="20" width="120" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="420" y="41" text-anchor="middle" class="label">single</text>
+              <rect x="360" y="68" width="120" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="420" y="83" text-anchor="middle" class="label">cascade</text>
+              <text x="420" y="97" text-anchor="middle" class="label">worker + judge</text>
+              <rect x="360" y="116" width="120" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="420" y="131" text-anchor="middle" class="label">critique</text>
+              <text x="420" y="145" text-anchor="middle" class="label">3 critics + revise</text>
+              <line x1="480" y1="85" x2="530" y2="85" stroke="var(--red)" class="seam" marker-end="url(#m3)"/>
+              <text x="506" y="76" text-anchor="middle" class="label" fill="var(--red)">cache cost</text>
+              <rect x="530" y="65" width="100" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="580" y="82" text-anchor="middle" class="label">one root</text>
+              <text x="580" y="96" text-anchor="middle" class="label">model keeps cache</text>
+            </svg>
+          </div>
+          <p><strong>What it is.</strong> Fusion picks a workflow (single / cascade / critique), models, and per-role reasoning effort for every turn, inside an effort level you choose. The load-bearing detail: <span class="hl">only ~1 in 10 same-model turns got a full cache hit in early multi-model tests</span>, so they made cache stability a design constraint — one root model owns the conversation, judges never take it over, switching pays its re-read bill only when the task actually changed. Routing tables are versioned, validated files with rollback.</p>
+          <p><strong>Why it matters.</strong> This is the first production-grade proof that "routing policy as data" beats hand-picking a model — and its cache economics explain why Buildn's workflow layer should own routing, with versioned decision tables and labeled decisions, not prompts.</p>
+          <ul class="wins"><li>Routing policy ships as data</li><li>Cache stability beats cleverness</li><li>Every decision labeled, rollback-able</li><li>Effort levels tame plan explosion</li></ul>
+          <div class="callout">Benchmarks are vendor-adjacent (Artificial Analysis index) and the reviewer-judge scores its own family's output — independent replication is still pending.</div>
+        </article>
+
+        <article class="card">
+          <h2>Local Qwen4 vs frontier: the correction tax, measured</h2>
+          <div class="badges"><span class="badge warn">Worth exploring</span><span class="badge">practitioner data</span></div>
+          <ul class="facts">
+            <li>url: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</li>
+            <li>task: real frontend+backend feature · est. 6–8h human</li>
+            <li>Qwen4 35B A3B (local) vs GPT Terra 6.1 (~$2)</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 170" role="img" aria-label="Paired bars: GPT 58 minutes 4 corrections versus Qwen 89 minutes 10 corrections">
+              <text x="200" y="20" text-anchor="middle" class="label">GPT Terra 6.1 · 58 min · 4 corrections</text>
+              <rect x="60" y="30" width="290" height="24" fill="var(--brand)" opacity="0.85"/>
+              <text x="360" y="47" class="label">implementation time</text>
+              <rect x="60" y="60" width="60" height="24" fill="#94a3b8"/>
+              <text x="130" y="77" class="label">corrections ×4</text>
+              <text x="440" y="105" text-anchor="middle" class="label">Qwen4 35B A3B · 89 min · 10 corrections</text>
+              <rect x="60" y="115" width="445" height="24" fill="#cbd5e1"/>
+              <text x="515" y="132" class="label">implementation time</text>
+              <rect x="60" y="145" width="150" height="24" fill="#94a3b8"/>
+              <text x="220" y="162" class="label">corrections ×10</text>
+            </svg>
+          </div>
+          <p><strong>What it is.</strong> A same-task bake-off: local Qwen4 planned as well as the frontier model but needed <span class="hl">10 correction rounds vs 4</span>, and missed security checks the frontier model inferred from unstated requirements. The conclusion is a division of labor: frontier for planning, local for implementation — an estimated 80% token-spend cut.</p>
+          <p><strong>Why it matters.</strong> The failure mode is not code quality, it is <em>requirement inference</em>. For Buildn: agents on cheap local models need requirements spelled out in structured task records — which is exactly what a task/PRD layer provides. The hybrid pattern is directly sellable to cost-sensitive clients.</p>
+          <ul class="wins"><li>Same-task, real deadline data</li><li>Planning vs execution split works</li><li>Security gaps = unstated requirements</li><li>~80% spend reduction claimed</li></ul>
+          <div class="callout">Single task, single author; the reviewer (Copilot Review) shares a family with the winning model, so quality scores carry that bias.</div>
+        </article>
+
+        <article class="card">
+          <h2>Node.js HIGH-severity security releases land today</h2>
+          <div class="badges"><span class="badge warn">Patch today</span><span class="badge">release</span></div>
+          <ul class="facts">
+            <li>url: https://nodejs.org/en/blog/vulnerability/december-2026-security-releases</li>
+            <li>lines: 26.x · 24.x · 22.x · highest severity: HIGH</li>
+          </ul>
+          <p><strong>What it is.</strong> Coordinated security releases for all supported lines on or shortly after Dec 9, highest severity HIGH. Details are embargoed until release; EOL versions are affected by definition.</p>
+          <p><strong>Use case.</strong> Standard practice applies with urgency: patch managed nodes this week, and check client deployments where upgrades are frozen — especially anything touching HashiCorp-adjacent CI given this week's other supply-chain news.</p>
+          <ul class="wins"><li>All three LTS lines affected</li><li>Patch before the weekend</li></ul>
+        </article>
+
+        <article class="card">
+          <h2>Use-case matrix</h2>
+          <table class="matrix">
+            <tr><th>Item</th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+            <tr><td>Google Anneal</td><td>Proof-gated task class</td><td>Verified-components offers</td><td>Agent-maintained proof CI</td><td>Rust spec literacy</td></tr>
+            <tr><td>Copilot Fusion</td><td>Decision tables as data</td><td>Cost governance pitches</td><td>Cache-aware routing design</td><td>CLI effort-level habit</td></tr>
+            <tr><td>Qwen4 bake-off</td><td>Structured tasks feed cheap models</td><td>Hybrid cost stacks</td><td>Plan/execute model split</td><td>Local dev setup</td></tr>
+            <tr><td>Node releases</td><td>Patch runner nodes</td><td>Frozen-deploy audits</td><td>—</td><td>—</td></tr>
+          </table>
+        </article>
+
+        <article class="card">
+          <h2>Top actions</h2>
+          <ol class="wins">
+            <li>Star and clone google/anneal; run the zerocopy-style demo end to end.</li>
+            <li>Read Fusion's cache-stability section before designing any multi-model workflow.</li>
+            <li>Try one real task as GPT-plan → Qwen4-implement and measure corrections.</li>
+            <li>Patch Node 26/24/22 nodes today; check client frozen deployments.</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h2>Source trail</h2>
+          <ul class="wins">
+            <li><a href="https://github.com/google/anneal">github.com/google/anneal</a></li>
+            <li><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">blog.github.com — Copilot Fusion</a></li>
+            <li><a href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/">blog.klabbet.com — local LLM bake-off</a></li>
+            <li><a href="https://nodejs.org/en/blog/vulnerability/december-2026-security-releases">nodejs.org — December security releases</a></li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

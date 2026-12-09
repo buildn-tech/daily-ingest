@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-08T09:12:43.282902+00:00",
+  "updated_at": "2026-12-09T09:05:59.717582+00:00",
   "days": [
+    {
+      "date": "2026-12-09",
+      "path": "2026-12-09",
+      "reports": [
+        {
+          "lane": "policy-controls-cryptanalysis",
+          "title": "The Permission Layer: Cryptanalysis Meets Usage Policy",
+          "url": "2026-12-09/policy-controls-cryptanalysis.html"
+        },
+        {
+          "lane": "verified-code-anneal",
+          "title": "Proofs Move Into the Build",
+          "url": "2026-12-09/verified-code-anneal.html"
+        },
+        {
+          "lane": "usage-intelligence",
+          "title": "The Year in Operating Data",
+          "url": "2026-12-09/usage-intelligence.html"
+        },
+        {
+          "lane": "spatial-creative-assets",
+          "title": "Assets Gain Dimensions",
+          "url": "2026-12-09/spatial-creative-assets.html"
+        },
+        {
+          "lane": "learning-worth-asking",
+          "title": "Learning in the Age of the Clone",
+          "url": "2026-12-09/learning-worth-asking.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "path": "2026-12-08",

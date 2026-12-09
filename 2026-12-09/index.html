@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest Overview — 2026-12-09</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+              --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+              --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      a { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .hl { background:color-mix(in srgb, var(--lime) 60%, transparent); padding:0 .15em; }
+      .exec { font-size:1.05rem; color:var(--muted); max-width:52rem; }
+      .lanes { display:flex; flex-direction:column; gap:1rem; }
+      .lane { display:flex; flex-wrap:wrap; gap:.75rem; align-items:baseline; padding-bottom:1rem; border-bottom:1px solid var(--line); }
+      .lane:last-child { border-bottom:none; padding-bottom:0; }
+      .lane a { font-weight:600; }
+      .lane span { color:var(--muted); font-size:.9rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Overview — Wednesday, 2026-12-09</h1>
+        <p class="exec">Yesterday the question was what broke; today it is who is allowed to touch it. Anthropic turned the cryptography emergency into a usage-policy category, and an academic cryptographer published the counter-case the same day. Meanwhile the positive side of governance advanced too: Google's Anneal pulls machine-checked proofs into ordinary Rust CI, Copilot Fusion makes model routing a versioned policy that beats frontier models at a third of the cost, two annual data reports quantify the agent takeover of traffic and spend, and visual assets learned to carry layers and dimensions. Five lanes, all first-seen in the archive.</p>
+      </header>
+      <section id="cards">
+
+        <article class="card">
+          <h2>Lane selection rationale</h2>
+          <div class="badges"><span class="badge spec">editorial</span></div>
+          <ul class="wins">
+            <li>Permission layer: material same-week update to yesterday's PQC lane — policy, not migration; privacy/policy lanes dark since October.</li>
+            <li>Proofs in the build: extends Nov 23's formal-proof lane from math into production CI; coding-agent economics last ran Nov 14.</li>
+            <li>Usage intelligence: two annual data reports in 24 hours — fills the data-backed lane gap with fresh, citable numbers.</li>
+            <li>Spatial/creative assets: uncovered since early November; directly usable in client marketing and fitout work.</li>
+            <li>Learning: last ran Nov 22; today's 985-point thread plus the Knuth lecture make this a genuine cultural moment, not a quota lane.</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 170" role="img" aria-label="Five lanes converging on governance: policy at the model boundary, proofs and routing in the build, measured traffic reality, and human judgment">
+              <defs><marker id="e9" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="10" y="10" width="200" height="30" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="110" y="29" text-anchor="middle" class="label">cryptanalysis policy fight</text>
+              <rect x="10" y="49" width="200" height="30" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="110" y="68" text-anchor="middle" class="label">proofs + routing in CI</text>
+              <rect x="10" y="88" width="200" height="30" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="110" y="107" text-anchor="middle" class="label">traffic + spend data</text>
+              <rect x="10" y="127" width="200" height="30" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="110" y="146" text-anchor="middle" class="label">layered 3D assets</text>
+              <line x1="210" y1="25" x2="330" y2="78" stroke="#94a3b8" marker-end="url(#e9)"/>
+              <line x1="210" y1="64" x2="330" y2="83" stroke="#94a3b8" marker-end="url(#e9)"/>
+              <line x1="210" y1="103" x2="330" y2="90" stroke="#94a3b8" marker-end="url(#e9)"/>
+              <line x1="210" y1="142" x2="330" y2="97" stroke="#94a3b8" marker-end="url(#e9)"/>
+              <rect x="330" y="60" width="180" height="56" rx="8" fill="#f0fdf4" stroke="var(--brand)"/>
+              <text x="420" y="83" text-anchor="middle" class="label">governance is becoming</text>
+              <text x="420" y="100" text-anchor="middle" class="label">a product surface</text>
+              <line x1="510" y1="88" x2="560" y2="88" stroke="var(--red)" class="seam" marker-end="url(#e9)"/>
+              <text x="537" y="78" text-anchor="middle" class="label" fill="var(--red)">who?</text>
+              <rect x="560" y="68" width="70" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="595" y="85" text-anchor="middle" class="label">human</text>
+              <text x="595" y="99" text-anchor="middle" class="label">judgment</text>
+            </svg>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Today's lanes</h2>
+          <div class="lanes">
+            <div class="lane"><a href="policy-controls-cryptanalysis.html">The Permission Layer: Cryptanalysis Meets Usage Policy</a><span>Anthropic's policy change + the academic counter-essay + Chrome's hybrid signing. 4 sources.</span></div>
+            <div class="lane"><a href="verified-code-anneal.html">Proofs Move Into the Build</a><span>google/anneal, Copilot Fusion GA, a Qwen4-vs-frontier bake-off, Node.js HIGH patches today. 4 sources.</span></div>
+            <div class="lane"><a href="usage-intelligence.html">The Year in Operating Data</a><span>OpenRouter's 3.13Q-token year, IPinfo's internet in 2026, Cloudflare CLI 1.0 GA. 3 sources.</span></div>
+            <div class="lane"><a href="spatial-creative-assets.html">Assets Gain Dimensions</a><span>Niantic Vega, Nano Banana 3, consumer gaussian splats, learned cloth physics. 4 sources.</span></div>
+            <div class="lane"><a href="learning-worth-asking.html">Learning in the Age of the Clone</a><span>The 985-point learning thread, Knuth's Claude lecture, autodidact framing, human cost. 4 sources.</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Top 3 across all lanes</h2>
+          <ol class="wins">
+            <li><a href="verified-code-anneal.html">Copilot Fusion's routing-policy-as-data pattern</a> — versioned decision tables with cache stability are directly transferable to Buildn's workflow layer; read the cache section before designing any multi-model workflow.</li>
+            <li><a href="usage-intelligence.html">OpenRouter's operating numbers</a> — agents at 79% of tokens, open weights at 78% of tokens but a quarter of spend, cached-vs-fresh price ratios of 8×/28×: the concrete anchors for client pricing and guardrail conversations.</li>
+            <li><a href="policy-controls-cryptanalysis.html">The cryptanalysis policy boundary</a> — a major lab now polices a field of mathematics at the model boundary; any client work near security research needs the new AUP clauses in scope and contract.</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h2>Editorial note</h2>
+          <p style="color:var(--muted); font-size:.95rem; margin:.25rem 0;">All five lanes are first-seen for their specific sources. The permission lane deliberately builds on yesterday's PQC dossier as a material update — same crisis, different question (migration → restriction). Sources ledger: <a href="ledger.json">daily-ingest-20261209.json</a>.</p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

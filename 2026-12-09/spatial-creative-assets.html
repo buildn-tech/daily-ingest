@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest — Assets Gain Dimensions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+              --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+              --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      a { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; }
+      .hl { background:color-mix(in srgb, var(--lime) 60%, transparent); padding:0 .15em; }
+      .seam { stroke-dasharray:4 4; } .accent { stroke:var(--red); }
+      .exec { font-size:1.05rem; color:var(--muted); max-width:52rem; }
+      .matrix { width:100%; border-collapse:collapse; font-size:.85rem; margin-top:1rem; }
+      .matrix th, .matrix td { border:1px solid var(--line); padding:.5rem .6rem; text-align:left; vertical-align:top; }
+      .matrix th { background:#f8fafc; font-weight:600; color:var(--deep); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Assets Gain Dimensions</h1>
+        <p class="exec">Visual tooling crossed from flat generation to structured, queryable dimensions this week: Niantic Spatial's Vega turns real places into metric-scale splats and meshes that answer questions at every 3D point, Google's Nano Banana 3 makes image editing layer-aware with durable multi-turn consistency, and a Show HN gaussian splat shows the capture-to-share pipeline now needs no special hardware. The common thread: assets are becoming objects with structure, not pictures.</p>
+      </header>
+      <section id="cards">
+
+        <article class="card">
+          <h2>Niantic Vega: scan once, query forever</h2>
+          <div class="badges"><span class="badge good">Primary signal</span><span class="badge">product</span><span class="badge">early access</span></div>
+          <ul class="facts">
+            <li>url: https://www.nianticspatial.com/blog/vega</li>
+            <li>GA: January 2027 · early access now via integrations</li>
+            <li>pillars: reconstruction · localization · understanding</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 160" role="img" aria-label="Many scans merge into one neural map that answers object, change, and point queries on demand">
+              <defs><marker id="m5" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="10" y="20" width="100" height="30" rx="5" fill="#fff" stroke="#cbd5e1"/>
+              <text x="60" y="39" text-anchor="middle" class="label">phone / 360</text>
+              <rect x="10" y="65" width="100" height="30" rx="5" fill="#fff" stroke="#cbd5e1"/>
+              <text x="60" y="84" text-anchor="middle" class="label">lidar / drone</text>
+              <rect x="10" y="110" width="100" height="30" rx="5" fill="#fff" stroke="#cbd5e1"/>
+              <text x="60" y="129" text-anchor="middle" class="label">satellite</text>
+              <line x1="110" y1="35" x2="190" y2="75" stroke="#94a3b8" marker-end="url(#m5)"/>
+              <line x1="110" y1="80" x2="190" y2="80" stroke="#94a3b8" marker-end="url(#m5)"/>
+              <line x1="110" y1="125" x2="190" y2="88" stroke="#94a3b8" marker-end="url(#m5)"/>
+              <rect x="190" y="55" width="160" height="50" rx="8" fill="#f0fdf4" stroke="var(--brand)"/>
+              <text x="270" y="76" text-anchor="middle" class="label">vega neural map</text>
+              <text x="270" y="93" text-anchor="middle" class="label">metric splats + meshes</text>
+              <line x1="350" y1="80" x2="420" y2="80" stroke="#94a3b8" marker-end="url(#m5)"/>
+              <text x="385" y="70" text-anchor="middle" class="label">on demand</text>
+              <rect x="420" y="20" width="210" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="525" y="41" text-anchor="middle" class="label">objects + change over time</text>
+              <rect x="420" y="63" width="210" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="525" y="84" text-anchor="middle" class="label">answers at every 3D point</text>
+              <rect x="420" y="106" width="210" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="525" y="127" text-anchor="middle" class="label">GPS-denied localization</text>
+            </svg>
+          </div>
+          <p><strong>What it is.</strong> A foundation model trained on real-world captures that produces metric-scale gaussian splats and aligned meshes — room to city scale — with the twist that <span class="hl">answers come on demand from the neural map itself</span>: object identity, change over time, and per-point queries without re-running a vision encoder over every new image. One scan becomes a durable, queryable asset.</p>
+          <p><strong>Why it matters.</strong> The "scan once, query forever" economic model changes the cost structure of physical-world client work: fitout and facility walkthroughs, field-ops documentation, and real-to-sim robot training all become capture-plus-subscription rather than per-question rescans. GPS-denied localization opens indoor and industrial deployments.</p>
+          <ul class="wins"><li>Query cost decoupled from scan cost</li><li>Metric scale, not just visual</li><li>Change-over-time is built in</li><li>Early access now, GA January</li></ul>
+          <div class="callout">Custom-integration access only until GA; pricing unknown — qualify real client demand before investing in a pilot.</div>
+        </article>
+
+        <article class="card">
+          <h2>Nano Banana 3: images become layered documents</h2>
+          <div class="badges"><span class="badge good">Primary signal</span><span class="badge">release</span><span class="badge">rolling out</span></div>
+          <ul class="facts">
+            <li>url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</li>
+            <li>surfaces: Gemini app · AI Studio · Flow · Gemini API · Adobe · Figma</li>
+            <li>upscaling: to 8K</li>
+          </ul>
+          <p><strong>What it is.</strong> Google's most precise image model: object-level isolation, <span class="hl">splitting an image into editable layers</span>, transparent backgrounds, color adjustment, and text swaps — with character, lighting, and layout consistency held across many editing turns. It ships inside tools clients already live in (Adobe, Figma), not just a standalone app.</p>
+          <p><strong>Why it matters.</strong> Layer-aware editing turns generative images into something a designer can actually maintain: the asset keeps structure across revisions instead of regenerating from scratch. For client marketing material — the Egypt fitout pipeline included — this removes the usual "AI image as one-off" limitation. Figma integration means it enters existing design handoff rather than replacing it.</p>
+          <ul class="wins"><li>Layer structure survives edits</li><li>Multi-turn character consistency</li><li>Inside Figma + Adobe, not beside them</li><li>8K output for print-adjacent work</li></ul>
+          <div class="callout">Layer exports and API limits vary by surface; test the Figma path before promising it in client workflows.</div>
+        </article>
+
+        <article class="card">
+          <h2>Gaussian splats go consumer: Blue Morpho on Show HN</h2>
+          <div class="badges"><span class="badge spec">Pipeline signal</span><span class="badge">show hn</span></div>
+          <ul class="facts">
+            <li>url: https://superspl.at/scene/5a0f9818</li>
+            <li>pipeline: phone capture → web-shareable splat</li>
+          </ul>
+          <p><strong>What it is.</strong> A photorealistic gaussian splat of a butterfly specimen, captured and shared entirely through consumer tooling — the kind of asset that required LiDAR rigs two years ago. It sits on the front page the same week Vega productizes industrial-grade capture.</p>
+          <p><strong>Use case.</strong> The cheapest possible way to prototype 3D marketing assets this month: photograph a product or space, splat it, embed it in a client page. Before pitching a Vega-scale engagement, a one-afternoon splat prototype answers most feasibility questions.</p>
+          <ul class="wins"><li>Zero special hardware</li><li>Web-native sharing</li><li>Feasibility probe for bigger work</li></ul>
+        </article>
+
+        <article class="card">
+          <h2>Nedo: learned physics solvers enter interactive range</h2>
+          <div class="badges"><span class="badge spec">Research watch</span><span class="badge">paper</span></div>
+          <ul class="facts">
+            <li>url: https://zhoujingyu.com/nedo/</li>
+            <li>domain: cloth simulation · learned iterative solver</li>
+          </ul>
+          <p><strong>What it is.</strong> A neural deformable optimizer that replaces hand-tuned iterative physics solving for cloth with a learned solver — fast enough for interactive use, trained as a component rather than a full simulator.</p>
+          <p><strong>Why it matters.</strong> Part of the same dimensional shift: simulation becoming a composable component (for product visualization, garment/fitout rendering, robot training) rather than a specialist pipeline. Watch, don't build — but note it as the direction for real-to-sim work.</p>
+          <ul class="wins"><li>Physics as a component</li><li>Interactive framerates</li><li>Adjacent to robot sim needs</li></ul>
+        </article>
+
+        <article class="card">
+          <h2>Use-case matrix</h2>
+          <table class="matrix">
+            <tr><th>Item</th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+            <tr><td>Vega</td><td>—</td><td>Fitout walkthroughs, field ops</td><td>Real-to-sim data capture</td><td>3D asset literacy</td></tr>
+            <tr><td>Nano Banana 3</td><td>Report + deck visuals</td><td>Layered marketing assets</td><td>Image-editing agent skills</td><td>Faster creative iterations</td></tr>
+            <tr><td>Splat pipeline</td><td>—</td><td>Feasibility prototypes</td><td>—</td><td>Weekend experiments</td></tr>
+            <tr><td>Nedo</td><td>—</td><td>Interactive product viz (later)</td><td>Sim components for robots</td><td>—</td></tr>
+          </table>
+        </article>
+
+        <article class="card">
+          <h2>Top actions</h2>
+          <ol class="wins">
+            <li>Open the Blue Morpho splat; capture one real product/space splat this week.</li>
+            <li>Test Nano Banana 3's layer export inside Figma on a live client asset.</li>
+            <li>Join Vega's early-access list if any client has indoor-location needs.</li>
+            <li>Skim Nedo for the learned-solver pattern; file under robot sim watch.</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h2>Source trail</h2>
+          <ul class="wins">
+            <li><a href="https://www.nianticspatial.com/blog/vega">nianticspatial.com — Introducing Vega</a></li>
+            <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">blog.google — Nano Banana 3</a></li>
+            <li><a href="https://superspl.at/scene/5a0f9818">superspl.at — Blue Morpho splat</a></li>
+            <li><a href="https://zhoujingyu.com/nedo/">zhoujingyu.com — Neural Deformable Optimizer</a></li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T09:05:00+00:00",
+  "editorial_thesis": "The week's thread tightened from what broke to who is allowed to touch it: Anthropic's new cryptanalysis policy and a public counter-essay moved the crypto story into permissions, while Anneal and Copilot Fusion pulled formal proof and governed routing into the everyday build, two annual measurement reports put hard numbers on the agent takeover, and visual assets learned to carry dimensions and layers.",
+  "topic_groups": [
+    {
+      "slug": "policy-controls-cryptanalysis",
+      "title": "The Permission Layer: Cryptanalysis Meets Usage Policy",
+      "selection_rationale": "Material same-week update to yesterday's PQC lane: the story moved from migration to restriction, with Anthropic's usage-policy change and a public academic counter-essay landing the same day. Privacy/policy lanes have been uncovered since October.",
+      "sources": [
+        {
+          "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "source_type": "release",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "A major lab formally prohibited cryptanalysis assistance in its usage policy, with live classifiers and a named category.",
+          "usefulness": "Defines the exact compliance boundary for any client work touching security research or crypto migration."
+        },
+        {
+          "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "First substantive academic rebuttal, with a full timeline of the NSA/lab negotiations and a sovereign-compute fallback.",
+          "usefulness": "Frames the policy fight and prescribes a local open-weight research stack as the hedge."
+        },
+        {
+          "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+          "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+          "source_type": "news",
+          "published_or_updated": "2026-12-05",
+          "why_selected": "Shows the PQC migration continuing in production binaries, not just in advisories.",
+          "usefulness": "Concrete example of hybrid signing shipping at browser scale."
+        },
+        {
+          "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+          "url": "https://www.anthropic.com/legal/aup",
+          "source_type": "docs",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "The primary policy text behind the changelog, for exact wording.",
+          "usefulness": "Reference for drafting client AI-usage policies."
+        }
+      ]
+    },
+    {
+      "slug": "verified-code-anneal",
+      "title": "Proofs Move Into the Build",
+      "selection_rationale": "Google's Anneal extends November's formal-proof lane from math into everyday Rust with a public repo; Copilot Fusion GA makes governed model routing a product; a practitioner local-model bake-off supplies real price-performance data. Coding-agent economics last covered Nov 14 — this is a step change, not a repeat.",
+      "sources": [
+        {
+          "title": "google/anneal: Formal verification for Rust programs in Lean 4",
+          "url": "https://github.com/google/anneal",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "A Google repo bringing Lean-backed spec verification, anti-vacuity checks, and Tree Borrows semantics to ordinary Rust crates.",
+          "usefulness": "The strongest signal yet that machine-checked proofs are becoming a normal build step for production code."
+        },
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "source_type": "release",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "GA of multi-model orchestration with versioned routing policies, cache-aware design, and published benchmark economics.",
+          "usefulness": "The routing-policy-as-data pattern maps directly onto Buildn's workflow decision tables."
+        },
+        {
+          "title": "Local LLM development is here? (Qwen4 35B vs GPT Terra 6.1 bake-off)",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-07",
+          "why_selected": "A measured same-task comparison: comparable planning, more correction rounds, security gaps, and an 80% spend-reduction conclusion.",
+          "usefulness": "Concrete data for hybrid frontier-plans / local-implements stacks."
+        },
+        {
+          "title": "Wednesday, December 9, 2026 Security Releases (Node.js)",
+          "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+          "source_type": "release",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "HIGH severity patches for all supported lines land today.",
+          "usefulness": "Same-day patching action for every Node deployment Buildn touches."
+        }
+      ]
+    },
+    {
+      "slug": "usage-intelligence",
+      "title": "The Year in Operating Data",
+      "selection_rationale": "Two annual measurement reports landed within a day of each other and agree on the meta-finding: machine traffic now dominates internet economics and identity is the scarce layer. Cloudflare's agent-first CLI 1.0 GA shows vendors building for that reality. Data-backed lanes fill a gap; no overlap with yesterday's trust/craft essay lane.",
+      "sources": [
+        {
+          "title": "State of AI, 2026 (OpenRouter)",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "3.13 quadrillion tokens of routing data: agents at 79% of tokens, open weights at 73-78% of tokens but a quarter of spend, ZDR at 22% of spend.",
+          "usefulness": "The numbers to anchor client pricing, caching strategy, and guardrail design."
+        },
+        {
+          "title": "The Internet in 2026 Is Changing Hands (IPinfo State of the Internet)",
+          "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "Cloud passed the Pentagon in IPv4; one in eight AI-agent-attributed requests comes from unlisted addresses.",
+          "usefulness": "Hard data on agent identity opacity — the measurement problem behind every bot-policy decision."
+        },
+        {
+          "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+          "source_type": "release",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "2,900 schema-generated commands, JSON-first output, dry-run everywhere, typed TS config, and native coding-agent detection.",
+          "usefulness": "The reference pattern for agent-first infrastructure CLIs — directly applicable to Buildn's CLI/MCP surface."
+        }
+      ]
+    },
+    {
+      "slug": "spatial-creative-assets",
+      "title": "Assets Gain Dimensions",
+      "selection_rationale": "Visual tooling crossed from flat generation to layered, queryable 3D in one week: a physical-world foundation model, a layer-aware image editor, and a consumer gaussian-splat pipeline. Creative/3D lanes uncovered since early November; directly usable in client marketing and fitout work.",
+      "sources": [
+        {
+          "title": "Introducing Vega (Niantic Spatial)",
+          "url": "https://www.nianticspatial.com/blog/vega",
+          "source_type": "product",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "A foundation model turning real places into metric-scale splats and meshes that answer questions at every 3D point — scan once, query forever.",
+          "usefulness": "Template for location-anchored AR, field ops, and real-to-sim client work."
+        },
+        {
+          "title": "Introducing Nano Banana 3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "source_type": "release",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "Object isolation, layer splitting, transparent backgrounds, and character consistency across multi-turn edits, up to 8K.",
+          "usefulness": "Production-grade layered image editing inside tools clients already use (Adobe, Figma)."
+        },
+        {
+          "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+          "url": "https://superspl.at/scene/5a0f9818",
+          "source_type": "product",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "A consumer-grade capture-to-share splat on the HN front page shows the pipeline needs no special hardware.",
+          "usefulness": "Cheapest way to prototype 3D marketing assets this month."
+        },
+        {
+          "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+          "url": "https://zhoujingyu.com/nedo/",
+          "source_type": "paper",
+          "published_or_updated": "2026-12-07",
+          "why_selected": "Physics simulation components becoming learned and fast enough for interactive use.",
+          "usefulness": "Points at simulation-as-component patterns for product and robot work."
+        }
+      ]
+    },
+    {
+      "slug": "learning-worth-asking",
+      "title": "Learning in the Age of the Clone",
+      "selection_rationale": "The learning lane last ran Nov 22 and today carries the year's sharpest version of its core question: a 25-minute AI clone of a 3-year project, 985 points of HN soul-searching, Knuth's 'Claude and TAOCP' lecture, and the human-cost essays. Earns inclusion as a genuine cultural moment, not a quota.",
+      "sources": [
+        {
+          "title": "Ask HN: Is learning a waste of time?",
+          "url": "https://news.ycombinator.com/item?id=50797973",
+          "source_type": "news",
+          "published_or_updated": "2026-12-07",
+          "why_selected": "985 points and 865 comments on the clearest articulation yet of the learning-ROI anxiety, with strong first-person answers.",
+          "usefulness": "The consensus repositioning: learning shifts from marketable skill to judgment and personal leverage."
+        },
+        {
+          "title": "Donald Knuth, Near The End — on the lecture 'Claude and The Art of Computer Programming'",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-03",
+          "why_selected": "837 points: the field's greatest craftsman accounting, with handwritten overheads, for how LLMs entered his fifty-year workflow.",
+          "usefulness": "A model for absorbing AI without giving up craft or standards."
+        },
+        {
+          "title": "The New Autodidacts (Yale Review)",
+          "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+          "source_type": "blog",
+          "published_or_updated": "2026-11-20",
+          "why_selected": "The literary frame for the MasterClass-era self-learner — the same audience Buildn's educational content serves.",
+          "usefulness": "Positioning insight for selling expertise to autodidacts."
+        },
+        {
+          "title": "AI made me quit my developer career",
+          "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "The human-cost counterweight, published the same week as the Carmack 'anti-AI motivations' thread.",
+          "usefulness": "Grounds the hype cycle in the actual attrition happening around us."
+        }
+      ]
+    }
+  ]
+}
