@@ -2125,6 +2125,36 @@
       "times_covered": 1,
       "last_covered": "2026-12-08",
       "last_selection_rationale": "Software moats were trust not formats; federated moderation; field vibecoding; LLM UI smells as a lint list."
+    },
+    "policy-controls-cryptanalysis": {
+      "title": "The Permission Layer: Cryptanalysis Meets Usage Policy",
+      "times_covered": 1,
+      "last_covered": "2026-12-09",
+      "last_selection_rationale": "Followed the crypto story as a material same-week update (migration to restriction), extended November's formal-proof lane into production CI (Anneal, Fusion GA), filled the data-report gap with two annual measurements, revived creative/3D after a month dark, and included learning because a 985-point thread plus Knuth's lecture is a genuine cultural moment. All lanes first-seen for their sources."
+    },
+    "verified-code-anneal": {
+      "title": "Proofs Move Into the Build",
+      "times_covered": 1,
+      "last_covered": "2026-12-09",
+      "last_selection_rationale": "Followed the crypto story as a material same-week update (migration to restriction), extended November's formal-proof lane into production CI (Anneal, Fusion GA), filled the data-report gap with two annual measurements, revived creative/3D after a month dark, and included learning because a 985-point thread plus Knuth's lecture is a genuine cultural moment. All lanes first-seen for their sources."
+    },
+    "usage-intelligence": {
+      "title": "The Year in Operating Data",
+      "times_covered": 1,
+      "last_covered": "2026-12-09",
+      "last_selection_rationale": "Followed the crypto story as a material same-week update (migration to restriction), extended November's formal-proof lane into production CI (Anneal, Fusion GA), filled the data-report gap with two annual measurements, revived creative/3D after a month dark, and included learning because a 985-point thread plus Knuth's lecture is a genuine cultural moment. All lanes first-seen for their sources."
+    },
+    "spatial-creative-assets": {
+      "title": "Assets Gain Dimensions",
+      "times_covered": 1,
+      "last_covered": "2026-12-09",
+      "last_selection_rationale": "Followed the crypto story as a material same-week update (migration to restriction), extended November's formal-proof lane into production CI (Anneal, Fusion GA), filled the data-report gap with two annual measurements, revived creative/3D after a month dark, and included learning because a 985-point thread plus Knuth's lecture is a genuine cultural moment. All lanes first-seen for their sources."
+    },
+    "learning-worth-asking": {
+      "title": "Learning in the Age of the Clone",
+      "times_covered": 1,
+      "last_covered": "2026-12-09",
+      "last_selection_rationale": "Followed the crypto story as a material same-week update (migration to restriction), extended November's formal-proof lane into production CI (Anneal, Fusion GA), filled the data-report gap with two annual measurements, revived creative/3D after a month dark, and included learning because a 985-point thread plus Knuth's lecture is a genuine cultural moment. All lanes first-seen for their sources."
     }
   },
   "item_history": [
@@ -4847,6 +4877,158 @@
       "url": "https://selfh.st/weekly/2026-12-04/",
       "source_type": "blog",
       "published_or_updated": "2026-12-04"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "policy-controls-cryptanalysis",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "source_type": "release",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "policy-controls-cryptanalysis",
+      "title": "Un cri de c\u0153ur chiffr\u00e9: why restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source_type": "blog",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "policy-controls-cryptanalysis",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "source_type": "news",
+      "published_or_updated": "2026-12-05"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "policy-controls-cryptanalysis",
+      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+      "url": "https://www.anthropic.com/legal/aup",
+      "source_type": "docs",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "verified-code-anneal",
+      "title": "google/anneal: Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "source_type": "repo",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "verified-code-anneal",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source_type": "release",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "verified-code-anneal",
+      "title": "Local LLM development is here? (Qwen4 35B vs GPT Terra 6.1 bake-off)",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source_type": "blog",
+      "published_or_updated": "2026-12-07"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "verified-code-anneal",
+      "title": "Wednesday, December 9, 2026 Security Releases (Node.js)",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "source_type": "release",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "usage-intelligence",
+      "title": "State of AI, 2026 (OpenRouter)",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source_type": "blog",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "usage-intelligence",
+      "title": "The Internet in 2026 Is Changing Hands (IPinfo State of the Internet)",
+      "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+      "source_type": "blog",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "usage-intelligence",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "source_type": "release",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "spatial-creative-assets",
+      "title": "Introducing Vega (Niantic Spatial)",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "source_type": "product",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "spatial-creative-assets",
+      "title": "Introducing Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source_type": "release",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "spatial-creative-assets",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "source_type": "product",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "spatial-creative-assets",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "source_type": "paper",
+      "published_or_updated": "2026-12-07"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "learning-worth-asking",
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "source_type": "news",
+      "published_or_updated": "2026-12-07"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "learning-worth-asking",
+      "title": "Donald Knuth, Near The End \u2014 on the lecture 'Claude and The Art of Computer Programming'",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source_type": "blog",
+      "published_or_updated": "2026-12-03"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "learning-worth-asking",
+      "title": "The New Autodidacts (Yale Review)",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "source_type": "blog",
+      "published_or_updated": "2026-11-20"
+    },
+    {
+      "date": "2026-12-09",
+      "lane": "learning-worth-asking",
+      "title": "AI made me quit my developer career",
+      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+      "source_type": "blog",
+      "published_or_updated": "2026-12-08"
     }
   ],
   "runs": [
@@ -6637,120 +6819,175 @@
       "selection_rationale": "All four lanes first-seen in the archive: crypto escalated from rumor to policy after a 3-month gap; a brand-new consortium event; a material memory-design update with public benchmarks; a deliberate rotation into the human/culture layer."
     }
   ],
-  "updated_at": "2026-12-08T09:15:00+00:00",
+  "updated_at": "2026-12-09T09:07:21.503044+00:00",
   "last_run": {
-    "date": "2026-12-08",
-    "generated_at": "2026-12-08T09:15:00+00:00",
-    "editorial_thesis": "This weekend the easy assumptions snapped: a 29-year-old elliptic curve, the belief that agent memory needs engineering, the moats that made closed software defensible, and the assumption that agents from different vendors stay strangers.",
+    "date": "2026-12-09",
+    "generated_at": "2026-12-09T09:05:00+00:00",
+    "editorial_thesis": "The week's thread tightened from what broke to who is allowed to touch it: Anthropic's new cryptanalysis policy and a public counter-essay moved the crypto story into permissions, while Anneal and Copilot Fusion pulled formal proof and governed routing into the everyday build, two annual measurement reports put hard numbers on the agent takeover, and visual assets learned to carry dimensions and layers.",
     "selected_lanes": [
-      "cryptography-pqc-cliff",
-      "agent-context-portability",
-      "agent-memory-raw-logs",
-      "open-source-trust-craft"
+      "policy-controls-cryptanalysis",
+      "verified-code-anneal",
+      "usage-intelligence",
+      "spatial-creative-assets",
+      "learning-worth-asking"
     ],
     "items": [
       {
-        "lane": "cryptography-pqc-cliff",
-        "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-        "url": "https://www.int08h.com/post/p-256-obituary/",
-        "source_type": "blog",
-        "rationale": "Clearest status report on the P-256 collapse with a dated Chrome CA deadline."
-      },
-      {
-        "lane": "cryptography-pqc-cliff",
-        "title": "What to Make of the NSA Advisory",
-        "url": "https://words.filippo.io/nsa-advisory/",
-        "source_type": "blog",
-        "rationale": "Frames migration urgency: 256-bit curves likely weakened, P-384 fallback."
-      },
-      {
-        "lane": "cryptography-pqc-cliff",
-        "title": "OpenSSH composite ML-DSA 87 / ECDSA p384",
-        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-        "source_type": "repo",
-        "rationale": "Concrete PQC exit ramp for SSH keys, not yet default."
-      },
-      {
-        "lane": "cryptography-pqc-cliff",
-        "title": "ecdlp.live",
-        "url": "https://ecdlp.live/",
-        "source_type": "product",
-        "rationale": "Verifiable canary for ECDLP solving speed."
-      },
-      {
-        "lane": "agent-context-portability",
-        "title": "Interoperable Context letter",
-        "url": "https://interoperable-context.org/letter",
-        "source_type": "product",
-        "rationale": "Primary document: portable context vs private state split, names MCP/AGENTS.md/Skills/Plugins."
-      },
-      {
-        "lane": "agent-context-portability",
-        "title": "Reuters: agent interoperability consortium",
-        "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
-        "source_type": "news",
-        "rationale": "Confirms consortium formation and open membership."
-      },
-      {
-        "lane": "agent-memory-raw-logs",
-        "title": "The bitter lesson for agent memory",
-        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "source_type": "blog",
-        "rationale": "SQL/FTS5 over immutable event log beats engineered memory on major benchmarks."
-      },
-      {
-        "lane": "agent-memory-raw-logs",
-        "title": "agent-memory-benchmarks (code)",
-        "url": "https://github.com/clavia-labs/agent-memory-benchmarks",
-        "source_type": "repo",
-        "rationale": "Reproducible harness with trajectories, grades, cost logs."
-      },
-      {
-        "lane": "agent-memory-raw-logs",
-        "title": "HN discussion: bitter lesson for agent memory",
-        "url": "https://news.ycombinator.com/item?id=50779419",
-        "source_type": "news",
-        "rationale": "Practitioner counterpoint: stale memory harms long-running work."
-      },
-      {
-        "lane": "open-source-trust-craft",
-        "title": "So all software is free as in money now?",
-        "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-        "source_type": "blog",
-        "rationale": "Adobe clones near parity; the real moat was goodwill and muscle memory."
-      },
-      {
-        "lane": "open-source-trust-craft",
-        "title": "GitHub needs collective moderation primitives",
-        "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-        "source_type": "blog",
-        "rationale": "Federated blocklists as the missing trust primitive."
-      },
-      {
-        "lane": "open-source-trust-craft",
-        "title": "They are vibecoding in the field",
-        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-        "source_type": "blog",
-        "rationale": "Non-programmers ship real software with agents; system-of-record thesis confirmed."
-      },
-      {
-        "lane": "open-source-trust-craft",
-        "title": "LLM UI Smells and How to Avoid Them",
-        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "source_type": "blog",
-        "rationale": "Shared lint list for agent-generated UIs; cheap delivery gate."
-      },
-      {
-        "lane": "open-source-trust-craft",
-        "title": "FreeCAD 26.3 released",
-        "url": "https://www.freecad.org/news/freecad-26-3-is-out/",
+        "date": "2026-12-09",
+        "lane": "policy-controls-cryptanalysis",
+        "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
         "source_type": "release",
-        "rationale": "CalVer + faster cadence as commons structural adaptation."
+        "published_or_updated": "2026-12-08"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "policy-controls-cryptanalysis",
+        "title": "Un cri de c\u0153ur chiffr\u00e9: why restricting LLM usage for cryptography research is bad",
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+        "source_type": "blog",
+        "published_or_updated": "2026-12-08"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "policy-controls-cryptanalysis",
+        "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+        "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+        "source_type": "news",
+        "published_or_updated": "2026-12-05"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "policy-controls-cryptanalysis",
+        "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+        "url": "https://www.anthropic.com/legal/aup",
+        "source_type": "docs",
+        "published_or_updated": "2026-12-08"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "verified-code-anneal",
+        "title": "google/anneal: Formal verification for Rust programs in Lean 4",
+        "url": "https://github.com/google/anneal",
+        "source_type": "repo",
+        "published_or_updated": "2026-12-09"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "verified-code-anneal",
+        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "source_type": "release",
+        "published_or_updated": "2026-12-08"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "verified-code-anneal",
+        "title": "Local LLM development is here? (Qwen4 35B vs GPT Terra 6.1 bake-off)",
+        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+        "source_type": "blog",
+        "published_or_updated": "2026-12-07"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "verified-code-anneal",
+        "title": "Wednesday, December 9, 2026 Security Releases (Node.js)",
+        "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+        "source_type": "release",
+        "published_or_updated": "2026-12-09"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "usage-intelligence",
+        "title": "State of AI, 2026 (OpenRouter)",
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "source_type": "blog",
+        "published_or_updated": "2026-12-08"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "usage-intelligence",
+        "title": "The Internet in 2026 Is Changing Hands (IPinfo State of the Internet)",
+        "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+        "source_type": "blog",
+        "published_or_updated": "2026-12-08"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "usage-intelligence",
+        "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+        "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+        "source_type": "release",
+        "published_or_updated": "2026-12-08"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "spatial-creative-assets",
+        "title": "Introducing Vega (Niantic Spatial)",
+        "url": "https://www.nianticspatial.com/blog/vega",
+        "source_type": "product",
+        "published_or_updated": "2026-12-08"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "spatial-creative-assets",
+        "title": "Introducing Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "source_type": "release",
+        "published_or_updated": "2026-12-08"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "spatial-creative-assets",
+        "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+        "url": "https://superspl.at/scene/5a0f9818",
+        "source_type": "product",
+        "published_or_updated": "2026-12-08"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "spatial-creative-assets",
+        "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+        "url": "https://zhoujingyu.com/nedo/",
+        "source_type": "paper",
+        "published_or_updated": "2026-12-07"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "learning-worth-asking",
+        "title": "Ask HN: Is learning a waste of time?",
+        "url": "https://news.ycombinator.com/item?id=50797973",
+        "source_type": "news",
+        "published_or_updated": "2026-12-07"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "learning-worth-asking",
+        "title": "Donald Knuth, Near The End \u2014 on the lecture 'Claude and The Art of Computer Programming'",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "source_type": "blog",
+        "published_or_updated": "2026-12-03"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "learning-worth-asking",
+        "title": "The New Autodidacts (Yale Review)",
+        "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+        "source_type": "blog",
+        "published_or_updated": "2026-11-20"
+      },
+      {
+        "date": "2026-12-09",
+        "lane": "learning-worth-asking",
+        "title": "AI made me quit my developer career",
+        "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+        "source_type": "blog",
+        "published_or_updated": "2026-12-08"
       }
     ],
-    "selection_rationale": "All four lanes first-seen in the archive: crypto escalated from rumor to policy after a 3-month gap; a brand-new consortium event; a material memory-design update with public benchmarks; a deliberate rotation into the human/culture layer."
+    "rationale": "Followed the crypto story as a material same-week update (migration to restriction), extended November's formal-proof lane into production CI (Anneal, Fusion GA), filled the data-report gap with two annual measurements, revived creative/3D after a month dark, and included learning because a 985-point thread plus Knuth's lecture is a genuine cultural moment. All lanes first-seen for their sources."
   },
-  "last_editorial_thesis": "This weekend the easy assumptions snapped: a 29-year-old elliptic curve, the belief that agent memory needs engineering, the moats that made closed software defensible, and the assumption that agents from different vendors stay strangers.",
+  "last_editorial_thesis": "The week's thread tightened from what broke to who is allowed to touch it: Anthropic's new cryptanalysis policy and a public counter-essay moved the crypto story into permissions, while Anneal and Copilot Fusion pulled formal proof and governed routing into the everyday build, two annual measurement reports put hard numbers on the agent takeover, and visual assets learned to carry dimensions and layers.",
   "coverage_history": [
     {
       "date": "2026-09-13",
@@ -10497,6 +10734,16 @@
         }
       ],
       "selection_rationale": "All four lanes first-seen in the archive: crypto escalated from rumor to policy after a 3-month gap; a brand-new consortium event; a material memory-design update with public benchmarks; a deliberate rotation into the human/culture layer."
+    },
+    {
+      "date": "2026-12-09",
+      "lanes": [
+        "policy-controls-cryptanalysis",
+        "verified-code-anneal",
+        "usage-intelligence",
+        "spatial-creative-assets",
+        "learning-worth-asking"
+      ]
     }
   ],
   "run_history": [
@@ -12947,7 +13194,7 @@
       "last_covered": "2026-11-09"
     }
   },
-  "last_successful_run": "2026-12-08T09:15:00+00:00",
+  "last_successful_run": "2026-12-09",
   "history": [
     {
       "date": "2026-09-07",
@@ -15574,7 +15821,7 @@
       "editorial_thesis": "Useful agent autonomy is bounded by task shape, runtime controls, and independent verification."
     }
   ],
-  "last_updated": "2026-11-29T09:04:35.158961+00:00",
+  "last_updated": "2026-12-09T09:07:21.503044+00:00",
   "successful_runs": "2026-11-24",
   "last_selection_rationale": "agent-fleet-ops: Nov 28 covered the agent skill/tooling wave; today the frontier moved up a layer to controlling whole fleets of agents across machines. Flee; platform-email-mailbox: Gmail's Send-as removal (Jan 2027) and PocketBase's completed GitHub exit are both fresh this weekend with no prior archive coverage; the un; compilers-fp-numerics: Fills a deliberate gap: no compiler/numerics lane since Nov 26's formal-math coverage, and that was about proof verification, not runtime pe; local-serving-engineering: Extends Nov 28's local-inference lane from models to the serving layer with entirely new sources; the PHP EOL census adds a neglected runtim",
   "last_generated_at": "2026-11-29T09:04:35.158961+00:00",
