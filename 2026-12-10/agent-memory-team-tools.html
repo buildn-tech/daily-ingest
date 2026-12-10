@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest Dossier — Agent Memory + Team Knowledge Infrastructure</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+              --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+              --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      h3 { font-size:.95rem; margin:.9rem 0 .25rem; color:var(--deep); }
+      a { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; }
+      .hl { background:color-mix(in srgb, var(--lime) 60%, transparent); padding:0 .15em; }
+      .seam { stroke-dasharray:4 4; } .accent { stroke:var(--red); }
+      .exec { font-size:1.05rem; color:var(--muted); max-width:52rem; }
+      table { width:100%; border-collapse:collapse; font-size:.85rem; }
+      th, td { text-align:left; padding:.5rem .6rem; border-bottom:1px solid var(--line); }
+      th { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Agent Memory + Team Knowledge Infrastructure</h1>
+        <p class="exec">Thursday, 2026-12-10. Three launches in one week converge on the same bet: durable agent memory wants to be human-readable files in Git, not a vector database. shmem ships a Go binary with an MCP server and team-shared stores; Engram maintains a Markdown knowledge graph in Git; FolioWiki is a self-hosted wiki agents read and write over MCP with real-time editing. Around them: Meta makes multi-repo workspaces monorepo-simple with an agent guard hook, and Minimail opens Gmail to agents across accounts.</p>
+      </header>
+      <section id="cards">
+
+        <article class="card">
+          <h2>shmem: portable, human-readable memory for agents</h2>
+          <div class="badges"><span class="badge good">strong fit</span><span class="badge">memory · mcp · oss</span></div>
+          <ul class="facts">
+            <li>github.com/second-moment-ai/shmem · Show HN Dec 9</li>
+            <li>Go + SQLite (FTS5) · Apache 2.0 · 37 releases</li>
+            <li>AGENTS.md-first; Claude Code and Codex configs kept in sync by CI</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 130" role="img" aria-label="One memory store, many harnesses: Claude Code, Codex and MCP clients read and write human-readable facts in a shared store">
+              <defs><marker id="mm1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="20" y="16" width="150" height="30" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="95" y="35" text-anchor="middle" class="label">Claude Code</text>
+              <rect x="20" y="54" width="150" height="30" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="95" y="73" text-anchor="middle" class="label">Codex</text>
+              <rect x="20" y="92" width="150" height="30" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="95" y="111" text-anchor="middle" class="label">any MCP client</text>
+              <line x1="170" y1="31" x2="255" y2="62" marker-end="url(#mm1)"/>
+              <line x1="170" y1="69" x2="255" y2="69" marker-end="url(#mm1)"/>
+              <line x1="170" y1="107" x2="255" y2="76" marker-end="url(#mm1)"/>
+              <rect x="255" y="46" width="180" height="46" rx="6" fill="#fff" stroke="var(--brand)"/>
+              <text x="345" y="65" text-anchor="middle" class="label">shmem MCP server</text>
+              <text x="345" y="83" text-anchor="middle" class="label">ranked, idle-backfilled index</text>
+              <line x1="435" y1="69" x2="500" y2="69" marker-end="url(#mm1)"/>
+              <rect x="500" y="46" width="120" height="46" rx="6" fill="#fff" stroke="var(--brand)"/>
+              <text x="560" y="65" text-anchor="middle" class="label">human-readable</text>
+              <text x="560" y="83" text-anchor="middle" class="label">files, git-diffable</text>
+            </svg>
+          </div>
+          <p>Memory as facts in a store a human can read and a team can share; the ranking index backfills while the store is idle so large stores don't slow every ask. Its own development discipline is notable: CI checks benchmark numbers in the README and fails when Claude Code and Codex configs disagree.</p>
+          <h3>Why it matters</h3>
+          <ul class="wins">
+            <li>Memory that survives harness changes</li>
+            <li>Team-shared, not per-developer</li>
+            <li>Ops-grade: idle backfill, budgets</li>
+          </ul>
+          <h3>Buildn/client use cases</h3>
+          <ul class="wins">
+            <li>Hermes/Buildn agent memory layer</li>
+            <li>Client repos: durable project context</li>
+            <li>Config-sync CI pattern to copy</li>
+          </ul>
+          <div class="callout">cgo dependency (SQLite C library); 17 stars — evaluate maturity for anything beyond personal use.</div>
+          <p><strong>Follow-up:</strong> Install the binary, run it against one project, and compare its fact format with Buildn OS context docs.</p>
+        </article>
+
+        <article class="card">
+          <h2>Engram: a knowledge graph that is just Markdown in Git</h2>
+          <div class="badges"><span class="badge spec">minimal</span><span class="badge">memory · git</span></div>
+          <ul class="facts">
+            <li>github.com/kasimlohar/engram · Show HN Dec 10</li>
+            <li>Agent-maintained graph in plain Markdown</li>
+            <li>Zero infrastructure beyond Git</li>
+          </ul>
+          <p>The minimal version of the same thesis: agents keep a linked knowledge graph as Markdown files committed to the repo. Nothing to host, everything reviewable in diffs, and any agent (or human) can read it without a server.</p>
+          <h3>Why it matters</h3>
+          <ul class="wins">
+            <li>Zero-dependency agent memory</li>
+            <li>Every change reviewable in a diff</li>
+          </ul>
+          <h3>Buildn/client use cases</h3>
+          <ul class="wins">
+            <li>Fallback memory for client repos</li>
+            <li>Compare against shmem's store format</li>
+          </ul>
+          <div class="callout">Brand-new, 1-comment HN thread; graph quality depends entirely on agent maintenance discipline.</div>
+          <p><strong>Follow-up:</strong> Read the README; decide whether graph linkage beats Buildn OS's flat-docs-plus-links model.</p>
+        </article>
+
+        <article class="card">
+          <h2>FolioWiki: a self-hosted wiki agents write over MCP</h2>
+          <div class="badges"><span class="badge good">strong fit</span><span class="badge">knowledge · self-hosted</span></div>
+          <ul class="facts">
+            <li>github.com/evergreen-it-dev/folio · v0.4.8 Dec 5</li>
+            <li>MIT · TypeScript · 52 MCP tools</li>
+            <li>Notion/Confluence alternative; demo online</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 110" role="img" aria-label="FolioWiki: humans edit in real time, agents read and write over MCP, everything stored in Git">
+              <defs><marker id="mm2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="20" y="20" width="160" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="100" y="41" text-anchor="middle" class="label">humans: real-time editor</text>
+              <rect x="20" y="66" width="160" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="100" y="87" text-anchor="middle" class="label">agents: 52 MCP tools</text>
+              <line x1="180" y1="37" x2="270" y2="55" marker-end="url(#mm2)"/>
+              <line x1="180" y1="83" x2="270" y2="65" marker-end="url(#mm2)"/>
+              <rect x="270" y="40" width="170" height="40" rx="6" fill="#fff" stroke="var(--brand)"/>
+              <text x="355" y="64" text-anchor="middle" class="label">FolioWiki server</text>
+              <line x1="440" y1="60" x2="505" y2="60" marker-end="url(#mm2)"/>
+              <rect x="505" y="40" width="115" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="562" y="58" text-anchor="middle" class="label">Git storage</text>
+              <text x="562" y="74" text-anchor="middle" class="label">offline mode</text>
+            </svg>
+          </div>
+          <p>Self-hosted wiki with real-time co-editing, data tables, whiteboards, offline mode, and — the interesting bit for Buildn — access requests for restricted pages. Agents operate over MCP; v0.4.8 added Folio AI on any OpenAI-compatible model with a hardened agent mode.</p>
+          <h3>Why it matters</h3>
+          <ul class="wins">
+            <li>Docs-as-canonical, agent-writable</li>
+            <li>Restricted-page access requests built in</li>
+            <li>Genuinely self-hosted, MIT licensed</li>
+          </ul>
+          <h3>Buildn/client use cases</h3>
+          <ul class="wins">
+            <li>Closest OSS analog to Buildn OS docs</li>
+            <li>Client knowledge bases agents can use</li>
+            <li>Access-request flow mirrors Env Vault shares</li>
+          </ul>
+          <div class="callout">Small contributor base; test multi-user editing and permission edge cases before client deployment.</div>
+          <p><strong>Follow-up:</strong> Run the demo; specifically test the restricted-page access-request flow against Buildn's explicit-shares model.</p>
+        </article>
+
+        <article class="card">
+          <h2>Meta: multi-repo workspaces without monorepo pain</h2>
+          <div class="badges"><span class="badge good">strong signal</span><span class="badge">git · rust · 2.3k stars</span></div>
+          <ul class="facts">
+            <li>github.com/gitkb/meta · v0.4.1 Dec 3 · MIT</li>
+            <li>Parallel worktree sets across repos; MCP docs</li>
+            <li>Agent guard hook: fail-closed, tested</li>
+          </ul>
+          <p>Makes multi-repo architectures feel like monorepos: parallel worktree sets across repositories, project-scoped commands, and skills distributed as claude-plugin skills built from one compiled, tested example plugin. The guard hook runs before agent Bash commands and blocks (exit 2) when the guard crashes — the safe default.</p>
+          <div class="diagram">
+            <svg viewBox="0 0 640 100" role="img" aria-label="Meta maps many repos onto one workspace: web, cli, packages share one command surface and parallel worktrees">
+              <defs><marker id="mm3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="20" y="14" width="150" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="95" y="32" text-anchor="middle" class="label">repo: web</text>
+              <rect x="20" y="48" width="150" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="95" y="66" text-anchor="middle" class="label">repo: cli</text>
+              <rect x="20" y="82" width="150" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="95" y="100" text-anchor="middle" class="label">repo: packages</text>
+              <line x1="170" y1="28" x2="260" y2="55" marker-end="url(#mm3)"/>
+              <line x1="170" y1="62" x2="260" y2="62" marker-end="url(#mm3)"/>
+              <line x1="170" y1="96" x2="260" y2="70" marker-end="url(#mm3)"/>
+              <rect x="260" y="42" width="170" height="42" rx="6" fill="#fff" stroke="var(--brand)"/>
+              <text x="345" y="60" text-anchor="middle" class="label">meta workspace</text>
+              <text x="345" y="76" text-anchor="middle" class="label">parallel worktree sets</text>
+              <line x1="430" y1="63" x2="495" y2="63" marker-end="url(#mm3)"/>
+              <rect x="495" y="42" width="125" height="42" rx="6" fill="#fff" stroke="var(--brand)"/>
+              <text x="557" y="60" text-anchor="middle" class="label">agent guard</text>
+              <text x="557" y="76" text-anchor="middle" class="label">fail-closed hook</text>
+            </svg>
+          </div>
+          <h3>Why it matters</h3>
+          <ul class="wins">
+            <li>Monorepo ergonomics, polyrepo autonomy</li>
+            <li>Guard hook: a copyable safety pattern</li>
+            <li>Skills ship as tested plugins</li>
+          </ul>
+          <h3>Buildn/client use cases</h3>
+          <ul class="wins">
+            <li>Fits buildn monorepo conventions</li>
+            <li>Cross-repo agent tasks in client estates</li>
+          </ul>
+          <div class="callout">Rust-heavy, fast-moving; the CI test that verifies every documented command exists is a doc-rot lesson for any repo.</div>
+          <p><strong>Follow-up:</strong> Try <code>meta</code> on a two-repo slice of a client project; check the guard hook's interaction with Claude Code hooks.</p>
+        </article>
+
+        <article class="card">
+          <h2>Minimail: Gmail for multiple accounts and AI agents</h2>
+          <div class="badges"><span class="badge warn">worth exploring</span><span class="badge">email · oss</span></div>
+          <ul class="facts">
+            <li>github.com/riseandignite/minimail · Show HN Dec 9</li>
+            <li>52 points, 33 comments in a day</li>
+            <li>Multi-account Gmail with agent access</li>
+          </ul>
+          <p>An open-source Gmail client designed so agents can read and act on mail across accounts — a long-standing gap in personal agent infrastructure, and directly relevant to Buildn's Himalaya-based email stack.</p>
+          <h3>Why it matters</h3>
+          <ul class="wins">
+            <li>Agent-capable mail surface, OSS</li>
+            <li>Multi-account by design</li>
+          </ul>
+          <h3>Buildn/client use cases</h3>
+          <ul class="wins">
+            <li>Compare with Himalaya for agent mail</li>
+            <li>Client inbox-automation prototypes</li>
+          </ul>
+          <div class="callout">Granting agents mail access is a trust decision; scope accounts and review the permission model first.</div>
+          <p><strong>Follow-up:</strong> Read the security model before connecting any real mailbox.</p>
+        </article>
+
+        <article class="card">
+          <h2>Use-case matrix</h2>
+          <table>
+            <tr><th>Item</th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+            <tr><td>shmem</td><td>Memory format study</td><td>Durable repo context</td><td>Direct (MCP memory)</td><td>Hermes memory</td></tr>
+            <tr><td>Engram</td><td>Minimal fallback</td><td>Zero-infra memory</td><td>Direct</td><td>—</td></tr>
+            <tr><td>FolioWiki</td><td>Docs canonical analog</td><td>Client knowledge base</td><td>MCP read/write</td><td>—</td></tr>
+            <tr><td>Meta</td><td>Repo conventions</td><td>Multi-repo estates</td><td>Guard hook, worktrees</td><td>Daily driver</td></tr>
+            <tr><td>Minimail</td><td>—</td><td>Inbox automation</td><td>Mail access</td><td>Email stack</td></tr>
+          </table>
+        </article>
+
+        <article class="card">
+          <h2>Top actions</h2>
+          <ul class="wins">
+            <li>Trial shmem against one Buildn project this week</li>
+            <li>Test FolioWiki's access-request flow on the demo</li>
+            <li>Adopt Meta's fail-closed guard-hook pattern</li>
+            <li>Review Minimail's security model before any mailbox</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Source trail</h2>
+          <ul class="wins">
+            <li><a href="https://github.com/second-moment-ai/shmem">https://github.com/second-moment-ai/shmem</a></li>
+            <li><a href="https://github.com/kasimlohar/engram">https://github.com/kasimlohar/engram</a></li>
+            <li><a href="https://github.com/evergreen-it-dev/folio">https://github.com/evergreen-it-dev/folio</a></li>
+            <li><a href="https://github.com/gitkb/meta">https://github.com/gitkb/meta</a></li>
+            <li><a href="https://github.com/riseandignite/minimail">https://github.com/riseandignite/minimail</a></li>
+          </ul>
+        </article>
+
+      </section>
+    </main>
+  </body>
+</html>

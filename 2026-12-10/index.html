@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest Overview — 2026-12-10</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+              --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+              --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      a { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .hl { background:color-mix(in srgb, var(--lime) 60%, transparent); padding:0 .15em; }
+      .exec { font-size:1.05rem; color:var(--muted); max-width:52rem; }
+      .lanes { display:flex; flex-direction:column; gap:1rem; }
+      .lane { display:flex; flex-wrap:wrap; gap:.75rem; align-items:baseline; padding-bottom:1rem; border-bottom:1px solid var(--line); }
+      .lane:last-child { border-bottom:none; padding-bottom:0; }
+      .lane a { font-weight:600; }
+      .lane span { color:var(--muted); font-size:.9rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Overview — Thursday, 2026-12-10</h1>
+        <p class="exec">Yesterday the theme was permission and policy; today it is what agents can actually run on. The desktop became an agent harness (Olo, GPUI standalone), sandboxing shipped as cross-platform defaults (gVisor v0.38, GVX, Heavy), a foundation model of neural network weights opened a new research category, three same-week launches converged on git-native agent memory, and the open-source ecosystem showed both its demand surge (LibreOffice, +45% QoQ) and its capacity strain (SQLite, OpenWrt, Ubuntu patch lag). Five lanes, all first-seen in the archive.</p>
+      </header>
+      <section id="cards">
+
+        <article class="card">
+          <h2>Lane selection rationale</h2>
+          <div class="badges"><span class="badge spec">editorial</span></div>
+          <ul class="wins">
+            <li>Agent desktop harness: two same-day high-signal releases (Olo 400 pts, GPUI 232); desktop/OS surfaces dark since October; neither source ever covered.</li>
+            <li>Sandbox execution infrastructure: dense 48-hour cluster (gVisor v0.38, GVX, Heavy) hits a lane last covered Oct 23, paired with live exploited CVEs for urgency.</li>
+            <li>Weights as data: Theta is category-opening research with public weights/code; model-research lanes last ran Nov 23 — a new paradigm, not a benchmark shuffle.</li>
+            <li>Agent memory + team tools: three same-week launches on one thesis (shmem, Engram, FolioWiki); a material new sub-lane distinct from prior memory-research angles.</li>
+            <li>Open ecosystem shifts: same-day LibreOffice surge + SQLite handover data points; culture/OS lanes last ran Nov 26; sustainability strain is a fresh through-line.</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 180" role="img" aria-label="Five lanes converge on agents gaining a runnable, governed stack: desktop harness, sandboxing, weight-space research, shared memory, and the open-source base beneath">
+              <defs><marker id="ov1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="10" y="10" width="210" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="115" y="28" text-anchor="middle" class="label">desktop as agent harness</text>
+              <rect x="10" y="46" width="210" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="115" y="64" text-anchor="middle" class="label">sandboxing as default</text>
+              <rect x="10" y="82" width="210" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="115" y="100" text-anchor="middle" class="label">weights as data modality</text>
+              <rect x="10" y="118" width="210" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="115" y="136" text-anchor="middle" class="label">git-native agent memory</text>
+              <rect x="10" y="154" width="210" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="115" y="172" text-anchor="middle" class="label">open ecosystem strain + surge</text>
+              <line x1="220" y1="24" x2="360" y2="75" stroke="#94a3b8" marker-end="url(#ov1)"/>
+              <line x1="220" y1="60" x2="360" y2="85" stroke="#94a3b8" marker-end="url(#ov1)"/>
+              <line x1="220" y1="96" x2="360" y2="96" stroke="#94a3b8" marker-end="url(#ov1)"/>
+              <line x1="220" y1="132" x2="360" y2="107" stroke="#94a3b8" marker-end="url(#ov1)"/>
+              <line x1="220" y1="168" x2="360" y2="117" stroke="#94a3b8" marker-end="url(#ov1)"/>
+              <rect x="360" y="70" width="150" height="50" rx="8" fill="#fff" stroke="var(--brand)"/>
+              <text x="435" y="91" text-anchor="middle" class="label">agents get a runnable,</text>
+              <text x="435" y="107" text-anchor="middle" class="label">governed stack</text>
+              <line x1="510" y1="95" x2="560" y2="95" stroke="#94a3b8" marker-end="url(#ov1)"/>
+              <rect x="560" y="70" width="70" height="50" rx="8" fill="#fff" stroke="#cbd5e1"/>
+              <text x="595" y="91" text-anchor="middle" class="label">Buildn</text>
+              <text x="595" y="107" text-anchor="middle" class="label">OS</text>
+            </svg>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Today's lanes</h2>
+          <div class="lanes">
+            <div class="lane"><a href="daily-ingest-agent-desktop-harness-20261210.html">The Desktop Becomes an Agent Harness</a><span>Olo's named control trees, GPUI standalone, SwiftCrossUI, Toaster, Frostbyte</span></div>
+            <div class="lane"><a href="daily-ingest-sandbox-execution-infrastructure-20261210.html">Sandboxing Becomes the Default Execution Layer</a><span>GVX, gVisor v0.38, Heavy, Fortinet + .NET/IIS exploited CVEs</span></div>
+            <div class="lane"><a href="daily-ingest-weights-as-data-20261210.html">Frontier + Research: Weights Become a Data Modality</a><span>Theta, Universal Brain, 1.7× timelines, Proofs for Free, LSM trees</span></div>
+            <div class="lane"><a href="daily-ingest-agent-memory-team-tools-20261210.html">Agent Memory + Team Knowledge Infrastructure</a><span>shmem, Engram, FolioWiki, Meta, Minimail</span></div>
+            <div class="lane"><a href="daily-ingest-open-ecosystem-shifts-20261210.html">Open Ecosystem Shifts: Sovereignty Meets Sustainability</a><span>LibreOffice surge, SQLite 3.55, AI policy split, OpenWrt/Ubuntu, SAFE AI Act</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>All-lanes top three</h2>
+          <ul class="wins">
+            <li><strong>Olo Desktop</strong> — every window is a named, agent-readable control tree with dedicated agent screens and fleet management; the reference model for agent-first desktop UX (400 pts on HN, released this week).</li>
+            <li><strong>Theta</strong> — the first foundation model trained on weights directly: a smooth latent space of models where you embed lineage, reconstruct at 2× compression, and optimize networks 2.8× faster than Adam; weights and code are public.</li>
+            <li><strong>GVX + gVisor v0.38</strong> — sandboxed agent execution went cross-platform (macOS/Windows/Android, no root) the same week managed sandboxed Autopilot hit GA with streaming checkpoints for long-lived workloads.</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 110" role="img" aria-label="Top three signals ranked: Olo, Theta, GVX plus gVisor">
+              <defs><marker id="ov2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <text x="60" y="30" text-anchor="middle" class="label">#1</text>
+              <rect x="90" y="12" width="420" height="28" rx="6" fill="var(--brand)" opacity="0.9"/>
+              <text x="300" y="30" text-anchor="middle" class="label">Olo: desktop = agent harness</text>
+              <text x="60" y="64" text-anchor="middle" class="label">#2</text>
+              <rect x="90" y="46" width="360" height="28" rx="6" fill="var(--brand)" opacity="0.65"/>
+              <text x="270" y="64" text-anchor="middle" class="label">Theta: weights as a data modality</text>
+              <text x="60" y="98" text-anchor="middle" class="label">#3</text>
+              <rect x="90" y="80" width="300" height="28" rx="6" fill="var(--brand)" opacity="0.45"/>
+              <text x="240" y="98" text-anchor="middle" class="label">GVX + gVisor: sandbox everywhere</text>
+            </svg>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Archive</h2>
+          <ul class="wins">
+            <li><a href="/">All ingests</a></li>
+            <li><a href="../2026-12-09/">Yesterday (2026-12-09)</a></li>
+            <li><a href="../2026-12-08/">2026-12-08</a></li>
+          </ul>
+        </article>
+
+      </section>
+    </main>
+  </body>
+</html>

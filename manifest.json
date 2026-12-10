@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-09T09:05:59.717582+00:00",
+  "updated_at": "2026-12-10T09:05:43.566873+00:00",
   "days": [
+    {
+      "date": "2026-12-10",
+      "path": "2026-12-10",
+      "reports": [
+        {
+          "lane": "agent-desktop-harness",
+          "title": "The Desktop Becomes an Agent Harness",
+          "url": "2026-12-10/agent-desktop-harness.html"
+        },
+        {
+          "lane": "sandbox-execution-infrastructure",
+          "title": "Sandboxing Becomes the Default Execution Layer",
+          "url": "2026-12-10/sandbox-execution-infrastructure.html"
+        },
+        {
+          "lane": "weights-as-data",
+          "title": "Frontier + Research: Weights Become a Data Modality",
+          "url": "2026-12-10/weights-as-data.html"
+        },
+        {
+          "lane": "agent-memory-team-tools",
+          "title": "Agent Memory + Team Knowledge Infrastructure",
+          "url": "2026-12-10/agent-memory-team-tools.html"
+        },
+        {
+          "lane": "open-ecosystem-shifts",
+          "title": "Open Ecosystem Shifts: Sovereignty Meets Sustainabi",
+          "url": "2026-12-10/open-ecosystem-shifts.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "path": "2026-12-09",

@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T09:30:00+01:00",
+  "editorial_thesis": "The frontier moved to what agents can run: today's strongest fresh signals are the desktop as agent harness (Olo, GPUI), new sandbox primitives (GVX, Heavy, gVisor itself), a weight-space foundation model that can train networks without training them, and the consequences of coding agents building everything from SQLite commits to government AI bills.",
+  "topic_groups": [
+    {
+      "slug": "agent-desktop-harness",
+      "title": "The Desktop Becomes an Agent Harness",
+      "selection_rationale": "Two same-day, high-signal releases (Olo Desktop at 400 points and GPUI's standalone repo at 232) make agent-first desktop software today's biggest story; desktop/OS surfaces have not been a primary lane since October's computer-use coverage, and neither source was ever covered.",
+      "sources": [
+        {
+          "title": "Olo — a Linux desktop in the spirit of BeOS, with agents as first-class users",
+          "url": "https://olo-desktop.com/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "A 400-point HN release the same day: every window exposes a named control tree so agents inspect and drive UI by name instead of pixels, with dedicated Agent Screens and an Agent Armada for multi-agent fleets.",
+          "usefulness": "Direct reference for Buildn OS's HITL/AFK design: structured screen trees, verified resume, token pooling, and per-agent approval surfaces are exactly the primitives agent delivery needs on the desktop."
+        },
+        {
+          "title": "GPUI has its own repository (Zed)",
+          "url": "https://zed.dev/blog/gpui-own-repository",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "Zed's core argument: agents got good enough at Rust that native desktop development lost its learning-curve excuse; GPUI now ships standalone (Apache 2.0, crates.io, AGENTS.md and skills included).",
+          "usefulness": "A concrete native-app stack for Buildn tooling (Env Vault desktop, CLI portals) without Electron, with agent context (AGENTS.md, skills) shipped as a first-class part of the framework."
+        },
+        {
+          "title": "SwiftCrossUI — SwiftUI-style native apps for every platform",
+          "url": "https://swiftcrossui.dev/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "Now used in production and covering macOS, Linux, Windows, iOS and Android with native widgets; HN traction this week after a v0.11 release cycle.",
+          "usefulness": "Alternative path to small native utilities (fitout quote tools, Env Vault companions) from a single SwiftUI-shaped codebase; familiar model, low learn cost."
+        },
+        {
+          "title": "Toaster — turns whatever's playing into live Strudel code",
+          "url": "https://toaster.locust.lol/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "A genuinely new creative-AI surface: local audio listening reconstructed as live editable code, everything on-device, no account, no upload.",
+          "usefulness": "Pattern worth stealing: real-time media-to-code reconstruction with privacy by construction; a demo-friendly creative lane for client work and content."
+        },
+        {
+          "title": "Frostbyte — project tracker for coding agents",
+          "url": "https://getfrostbyte.dev/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "A lightweight Linear alternative whose primary interface is agents reading and updating the plan over MCP, with human review states and a feedback portal; direct competitor signal to Buildn OS task design.",
+          "usefulness": "Comparable decisions to Buildn OS prefs (tasks first-class, review gates before done, agent guidance levels); check what their free tier gets right before the next OS iteration."
+        }
+      ]
+    },
+    {
+      "slug": "sandbox-execution-infrastructure",
+      "title": "Sandboxing Becomes the Default Execution Layer",
+      "selection_rationale": "An unusually dense cluster of sandbox isolation releases in 48 hours (gVisor's own v0.38, GVX porting it off Linux, Heavy routing CI to homelab machines) hits a lane last covered October 23; none of these sources appear in the coverage ledger.",
+      "sources": [
+        {
+          "title": "GVX — unprivileged gVisor containers on macOS, Windows and Android",
+          "url": "https://github.com/gfire-sigs/gvx",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "Brings Google's gVisor sandbox to non-Linux desktops without root or VMs, releasing daily (v0.38) with a VitePress docs site; sandboxed agent execution is no longer Linux-only.",
+          "usefulness": "Practical default for running untrusted agent-generated code on any dev machine; also a candidate isolation layer for Buildn local trusted MCP processes."
+        },
+        {
+          "title": "gVisor v0.38 — sandboxed GKE Autopilot GA, streaming checkpoints, FLAME GPU support",
+          "url": "https://github.com/google/gvisor",
+          "source_type": "release",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "The upstream project shipped its own major release the same week: sandboxed GKE Autopilot reaches GA, long-lived workloads gain streaming checkpointing, and Naptime/BigSleep AI-driven vulnerability research scales faster with FLAME GPU analysis.",
+          "usefulness": "Streaming checkpoints for long-lived sandboxed work is exactly what day-scale AFK agent runs need; state can survive node eviction."
+        },
+        {
+          "title": "Heavy — local-first CI/CD router and merge manager for homelabs",
+          "url": "https://github.com/pnkfluffy/heavy",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "Fresh Show HN: routes development jobs to your own machines with a live dashboard, bisection-and-revert guard flow, and optional paid outside-runners behind a Unix-socket plug contract.",
+          "usefulness": "A self-hosted execution-plane pattern for agent fleets; the outside-runner plug contract (free offers only by default) is an interesting consent-and-capacity model."
+        },
+        {
+          "title": "FortiManager/FortiAnalyzer auth bypass exploited in the wild (CVSS 9.6)",
+          "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+          "source_type": "news",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "Management-plane compromise confirmed exploited with published IOCs, one week after the Check Point intrusion campaign; patch and check indicators now.",
+          "usefulness": "Client hygiene checklist item: management planes of security appliances are the crown jewels; verify exposure and patch levels before year-end."
+        },
+        {
+          "title": "Microsoft NemesIIS bug under widespread attack hours after disclosure",
+          "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "Paired with the .NET CVE-2026-142748 (9.8, unauthenticated RCE via ASP.NET runtime compilation, patched Dec 8): AI-shortened attack timelines are now the norm, and Cloudflare shipped WAF rules within a day.",
+          "usefulness": "The operational takeaway: disclosure-to-exploitation is measured in hours; patch SLAs and WAF compensating controls need to assume it."
+        }
+      ]
+    },
+    {
+      "slug": "weights-as-data",
+      "title": "Frontier + Research: Weights Become a Data Modality",
+      "selection_rationale": "Theta (541 points, HN #12) is a category-opening research release with weights and code on Hugging Face; model-research lanes last touched November 23, and this is a genuinely new paradigm rather than a benchmark shuffle.",
+      "sources": [
+        {
+          "title": "Theta — the first foundation model trained on neural network weights directly",
+          "url": "https://weightspacelabs.ai/theta/",
+          "source_type": "paper",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "A 3B model trained on 50,000 curated Hugging Face networks builds a smooth latent space of models: embed model lineage, reconstruct at 2x compression, and train a CIFAR CNN 2.8x faster than Adam by optimizing in latent space.",
+          "usefulness": "If it scales, 'sampling functional networks' reframes fine-tuning as retrieval-plus-refinement; watch for tooling that lets agents search and refine models in latent space instead of training from scratch."
+        },
+        {
+          "title": "Meta Universal Brain Model — one foundation model for five brain-imaging modalities",
+          "url": "https://github.com/facebookresearch/universal-brain",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "Released with MIT code, paper, Colab tutorials and public weights (CC BY-NC); 206 points and 122 comments on day one, unifying EEG/MEG/iEEG/fMRI/fNIRS in one architecture.",
+          "usefulness": "Pattern transfer: one encoder across heterogeneous sensing modalities is the same abstraction as Buildn's agent-context problem; also plain interesting adjacent-domain signal."
+        },
+        {
+          "title": "Q3.5 Timelines Update: 1.7x AI-driven acceleration of research progress",
+          "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+          "source_type": "blog",
+          "published_or_updated": "2026-11-10",
+          "why_selected": "Resurfaced to the HN front page (185 points, 270 comments) this week; METR-derived 1.7x acceleration in overall AI research progress is a materially different planning assumption than 2025 models.",
+          "usefulness": "Use as a scenario anchor for Buildn's 2027 positioning: what does a services studio sell when its clients' internal tooling progress runs 1.7x faster?"
+        },
+        {
+          "title": "Proofs for Free (Elm)",
+          "url": "https://elm-lang.org/news/proofs-for-free",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "Evan Czaplicki's fresh essay reframes language design as choosing which proofs you get free (no crashes, no nulls, no aliasing, no surprise effects) — a readable counterpoint to last week's Anneal/Lean formal-verification lane.",
+          "usefulness": "Vocabulary for Buildn OS design reviews: decide what the platform proves for free (types, permissions, event sourcing) versus what needs tests; pairs directly with the Dec 7 equivalence-validated rewrites lane."
+        },
+        {
+          "title": "A better description of LSM trees",
+          "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-06",
+          "why_selected": "The clearest recent treatment of why deletion and MVCC break naive LSM implementations, with animated workloads and Lean-checked examples; relevant to every storage engine behind agent memory and event logs.",
+          "usefulness": "Direct reference for Buildn OS's append-only event store: lag, space amplification, and how merge timing decides whether deleted data actually disappears."
+        }
+      ]
+    },
+    {
+      "slug": "agent-memory-team-tools",
+      "title": "Agent Memory + Team Knowledge Infrastructure",
+      "selection_rationale": "Three fresh same-week launches (shmem, Engram, FolioWiki) all target the same niche — durable, shareable, git-native memory for coding agents — a material new sub-lane distinct from the memory-research angle covered October–November; none previously recorded.",
+      "sources": [
+        {
+          "title": "shmem — portable, human-readable long-term memory for LLM agents",
+          "url": "https://github.com/second-moment-ai/shmem",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "Show HN the same day; a Go binary + MCP server storing agent memory as human-readable files with a ranking index, designed to be shared across a team and shipped via 37 rapid releases.",
+          "usefulness": "Candidate for Hermes/Buildn agent setups: cross-harness memory (AGENTS.md-first, Claude Code/Codex configs) with user-level MCP registration; examine its store format against Buildn OS docs-as-canonical principle."
+        },
+        {
+          "title": "Engram — agent-maintained Markdown knowledge graph in Git",
+          "url": "https://github.com/kasimlohar/engram",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "Fresh Show HN with the same thesis as shmem from a different angle: a knowledge graph as plain Markdown files in Git that agents keep updated; smallest possible dependency footprint.",
+          "usefulness": "A zero-infrastructure fallback for agent memory in client repos; compare its graph linkage against Buildn OS context docs before picking a default."
+        },
+        {
+          "title": "FolioWiki — LLM wiki in Git with real-time editing and MCP for agents",
+          "url": "https://github.com/evergreen-it-dev/folio",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-05",
+          "why_selected": "v0.4.8 this week: self-hosted Notion/Confluence alternative where agents read and write docs over MCP (52 tools), with data tables, whiteboards, offline mode and access requests for restricted pages.",
+          "usefulness": "Strongest match to Buildn OS's 'docs/artifacts canonical' preference; study its restricted-page access-request flow — it mirrors Buildn's explicit-shares model for Env Vault."
+        },
+        {
+          "title": "Meta — multi-repo workspaces and parallel Git worktree sets in Rust",
+          "url": "https://github.com/gitkb/meta",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "2.3k stars and climbing with an agent-skill distribution story: makes multi-repo architectures feel like monorepos, with an agent guard hook and built, tested example plugins.",
+          "usefulness": "Direct fit for the buildn monorepo-plus-worktrees convention (projects/*/apps, packages/*); the agent guard hook (fail-closed by default) is a small, copyable safety pattern."
+        },
+        {
+          "title": "Minimail — a Gmail client for multiple accounts and AI agents",
+          "url": "https://github.com/riseandignite/minimail",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "Open-source Gmail client designed so agents can read and act on mail across accounts, with 52 points and 33 comments on Show HN within a day.",
+          "usefulness": "Directly relevant to the Himalaya/team@buildn.tech email stack; an agent-capable mail surface is a long-standing personal-leverage gap."
+        }
+      ]
+    },
+    {
+      "slug": "open-ecosystem-shifts",
+      "title": "Open Ecosystem Shifts: Sovereignty Meets Sustainabi",
+      "selection_rationale": "LibreOffice's 45% quarterly download surge and SQLite's first AI-assisted release are the same-day data points behind a real fault line: demand for open software is spiking while its maintainers adopt the very agents reshaping the demand; culture lanes last ran November 26.",
+      "sources": [
+        {
+          "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+          "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "Concrete numbers behind the sovereignty wave: 4M to 6M monthly downloads in one quarter (+45% QoQ), driven by EU policy shifts, with LibreOffice adopted by the Austrian military and German state governments.",
+          "usefulness": "Market signal for European client work: sovereign/open-source migrations are budgeted demand now, not sentiment; migration and integration services are the opportunity."
+        },
+        {
+          "title": "SQLite 3.55.0 ends the database's entirely human-written run",
+          "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "A cultural milestone with operational context: AI-generated bug reports were swamping the small team, and the creator turned to coding assistants — the most conservative codebase in OSS adapting.",
+          "usefulness": "Expect the same review-flood pattern in Buildn's open-source engagements; triage automation for AI-generated reports is a real client need."
+        },
+        {
+          "title": "Alpine Linux gives the all clear for AI-assisted code",
+          "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "Policy counterpoint published the same day: Alpine permits AI-assisted contributions but bans chatbot credits in commits, while downstream Nura keeps a total ban — policy is fragmenting project by project.",
+          "usefulness": "Template for contribution-policy language in Buildn's repos and client open-source work; decide credit and disclosure rules before they decide you."
+        },
+        {
+          "title": "OpenWrt shrinks security support window, citing its small and part-time team",
+          "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "The sustainability bill arrives: widely commercialized open-source router OS cutting support windows because maintainer capacity, not demand, is the binding constraint.",
+          "usefulness": "Due-diligence question for every self-hosted/client deployment: what is the real security-support horizon of each dependency, and who pays for it?"
+        },
+        {
+          "title": "Slow Ubuntu security response times",
+          "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
+          "source_type": "blog",
+          "published_or_updated": "2026-11-25",
+          "why_selected": "Resurfaced on HN this week with concrete instances: a remote kernel TCP corruption and a KVM host escape unpatched on Ubuntu for 9+ days while other distros shipped at disclosure, traced to its bespoke backported 7.0 kernel.",
+          "usefulness": "Practical for self-hosted infrastructure: on Ubuntu, track kernel CVEs manually and prefer longterm kernel.org-based distros for security-critical hosts."
+        },
+        {
+          "title": "SAFE AI Act — a bill for federal oversight of frontier AI",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "source_type": "news",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "318 points and 201 comments within hours: US federal frontier-AI oversight legislation enters the conversation the same week NSA moved on cryptography and California's Rogue Agent Act took effect — the regulatory stack is consolidating fast.",
+          "usefulness": "Watch item for Buildn's governed-agent positioning: agent-identity and oversight requirements in draft law map closely to the governance controls the OS already encodes."
+        }
+      ]
+    }
+  ]
+}

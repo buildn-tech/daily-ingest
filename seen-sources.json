@@ -1,6 +1,136 @@
 {
-  "updated_at": "2026-12-09T09:05:59.717582+00:00",
+  "updated_at": "2026-12-10T09:05:43.566873+00:00",
   "sources": {
+    "https://olo-desktop.com/": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "Olo \u2014 a Linux desktop in the spirit of BeOS, with agents as first-class users"
+    },
+    "https://zed.dev/blog/gpui-own-repository": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "GPUI has its own repository (Zed)"
+    },
+    "https://swiftcrossui.dev/": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "SwiftCrossUI \u2014 SwiftUI-style native apps for every platform"
+    },
+    "https://toaster.locust.lol/": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "Toaster \u2014 turns whatever's playing into live Strudel code"
+    },
+    "https://getfrostbyte.dev/": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "Frostbyte \u2014 project tracker for coding agents"
+    },
+    "https://github.com/gfire-sigs/gvx": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "GVX \u2014 unprivileged gVisor containers on macOS, Windows and Android"
+    },
+    "https://github.com/google/gvisor": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "gVisor v0.38 \u2014 sandboxed GKE Autopilot GA, streaming checkpoints, FLAME GPU support"
+    },
+    "https://github.com/pnkfluffy/heavy": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "Heavy \u2014 local-first CI/CD router and merge manager for homelabs"
+    },
+    "https://www.fortiguard.com/psirt/FG-IR-26-290": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "FortiManager/FortiAnalyzer auth bypass exploited in the wild (CVSS 9.6)"
+    },
+    "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "Microsoft NemesIIS bug under widespread attack hours after disclosure"
+    },
+    "https://weightspacelabs.ai/theta": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "Theta \u2014 the first foundation model trained on neural network weights directly"
+    },
+    "https://github.com/facebookresearch/universal-brain": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "Meta Universal Brain Model \u2014 one foundation model for five brain-imaging modalities"
+    },
+    "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "Q3.5 Timelines Update: 1.7x AI-driven acceleration of research progress"
+    },
+    "https://elm-lang.org/news/proofs-for-free": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "Proofs for Free (Elm)"
+    },
+    "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "A better description of LSM trees"
+    },
+    "https://github.com/second-moment-ai/shmem": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "shmem \u2014 portable, human-readable long-term memory for LLM agents"
+    },
+    "https://github.com/kasimlohar/engram": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "Engram \u2014 agent-maintained Markdown knowledge graph in Git"
+    },
+    "https://github.com/evergreen-it-dev/folio": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "FolioWiki \u2014 LLM wiki in Git with real-time editing and MCP for agents"
+    },
+    "https://github.com/gitkb/meta": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "Meta \u2014 multi-repo workspaces and parallel Git worktree sets in Rust"
+    },
+    "https://github.com/riseandignite/minimail": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "Minimail \u2014 a Gmail client for multiple accounts and AI agents"
+    },
+    "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech"
+    },
+    "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "SQLite 3.55.0 ends the database's entirely human-written run"
+    },
+    "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "Alpine Linux gives the all clear for AI-assisted code"
+    },
+    "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "OpenWrt shrinks security support window, citing its small and part-time team"
+    },
+    "https://www.openwall.com/lists/oss-security/2026/11/25/9": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-11-26",
+      "title": "Slow Ubuntu security response times (oss-security)"
+    },
+    "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "title": "SAFE AI Act \u2014 a bill for federal oversight of frontier AI"
+    },
     "https://claude.com/changelog/cyber-safeguards-cryptanalysis": {
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
@@ -540,11 +670,6 @@
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-26",
       "title": "NFS2ROOT: CVE-2026-99362 pre-auth remote root in Linux nfsd"
-    },
-    "https://www.openwall.com/lists/oss-security/2026/11/25/9": {
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "title": "Slow Ubuntu security response times (oss-security)"
     },
     "https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each": {
       "first_seen": "2026-11-26",
