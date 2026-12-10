@@ -114,7 +114,7 @@
       "last_covered": "2026-07-20"
     },
     "design-production-loop": {
-      "title": "Design \u2192 Production Loop",
+      "title": "Design → Production Loop",
       "times_covered": 1,
       "last_covered": "2026-07-20"
     },
@@ -777,7 +777,7 @@
       "last_covered": "2026-09-03"
     },
     "simulation-to-real-robotics": {
-      "title": "Simulation \u2192 Real Robotics",
+      "title": "Simulation → Real Robotics",
       "times_covered": 1,
       "last_covered": "2026-09-03"
     },
@@ -1041,7 +1041,7 @@
       "last_covered": "2026-09-24"
     },
     "human-agent-boundaries": {
-      "title": "Human\u2013Agent Boundaries",
+      "title": "Human–Agent Boundaries",
       "times_covered": 5,
       "last_covered": "2026-09-24"
     },
@@ -1343,7 +1343,7 @@
       "last_covered": "2026-10-13"
     },
     "model-and-agent-runtime": {
-      "title": "Frontier Models \u2192 Agent Runtimes",
+      "title": "Frontier Models → Agent Runtimes",
       "times_covered": 1,
       "last_covered": "2026-10-14"
     },
@@ -1507,19 +1507,19 @@
       "title": "Agent Memory: Forgetting, Drift, and Worth",
       "times_covered": 1,
       "last_covered": "2026-10-24",
-      "last_selection_rationale": "Followed fresh October 23 signals while rotating away from yesterday\u2019s design/browser emphasis; memory is included as a material update focused on deletion, drift, and economics."
+      "last_selection_rationale": "Followed fresh October 23 signals while rotating away from yesterday’s design/browser emphasis; memory is included as a material update focused on deletion, drift, and economics."
     },
     "evidence-and-agent-assurance": {
       "title": "Evidence + Agent Assurance",
       "times_covered": 1,
       "last_covered": "2026-10-24",
-      "last_selection_rationale": "Followed fresh October 23 signals while rotating away from yesterday\u2019s design/browser emphasis; memory is included as a material update focused on deletion, drift, and economics."
+      "last_selection_rationale": "Followed fresh October 23 signals while rotating away from yesterday’s design/browser emphasis; memory is included as a material update focused on deletion, drift, and economics."
     },
     "agent-ready-data-infrastructure": {
       "title": "Agent-Ready Data Infrastructure",
       "times_covered": 1,
       "last_covered": "2026-10-24",
-      "last_selection_rationale": "Followed fresh October 23 signals while rotating away from yesterday\u2019s design/browser emphasis; memory is included as a material update focused on deletion, drift, and economics."
+      "last_selection_rationale": "Followed fresh October 23 signals while rotating away from yesterday’s design/browser emphasis; memory is included as a material update focused on deletion, drift, and economics."
     },
     "governed-developer-surfaces": {
       "title": "Governed Developer Surfaces",
@@ -1616,7 +1616,7 @@
       "title": "Governed Agentic Development",
       "times_covered": 1,
       "last_covered": "2026-11-04",
-      "last_selection_rationale": "GitHub\u2019s October 28 GA and AI-specific scanning move agentic software from experiments into a reviewable delivery surface."
+      "last_selection_rationale": "GitHub’s October 28 GA and AI-specific scanning move agentic software from experiments into a reviewable delivery surface."
     },
     "agent-runtime-infrastructure": {
       "title": "Agent Runtime Infrastructure",
@@ -1640,7 +1640,7 @@
       "title": "Agent Runtime + Data Plane",
       "times_covered": 1,
       "last_covered": "2026-11-05",
-      "last_selection_rationale": "This lane earns inclusion because the newest practical releases connect agent execution to isolated desktops and disposable, policy-bound databases\u2014two missing pieces in many prototypes."
+      "last_selection_rationale": "This lane earns inclusion because the newest practical releases connect agent execution to isolated desktops and disposable, policy-bound databases—two missing pieces in many prototypes."
     },
     "evidence-bearing-science-and-evaluation": {
       "title": "Evidence-Bearing Science + Evaluation",
@@ -1658,7 +1658,7 @@
       "title": "Open Agent Infrastructure",
       "times_covered": 2,
       "last_covered": "2026-11-14",
-      "last_selection_rationale": "NVIDIA\u2019s new CNCF contributions materially change the open-infrastructure landscape: runtime governance, long-lived agent workloads, GPU scheduling, and fast recovery are being composed as shared layers."
+      "last_selection_rationale": "NVIDIA’s new CNCF contributions materially change the open-infrastructure landscape: runtime governance, long-lived agent workloads, GPU scheduling, and fast recovery are being composed as shared layers."
     },
     "cybersecurity-agents": {
       "title": "Cybersecurity Agents + Defensive Scope",
@@ -1694,7 +1694,7 @@
       "title": "Agentic Measurement + Delivery",
       "times_covered": 1,
       "last_covered": "2026-11-08",
-      "last_selection_rationale": "Fresh November 6\u20138 developer-surface updates make agent work more schedulable and measurable; this lane converts product changes into a small operating loop rather than another IDE roundup."
+      "last_selection_rationale": "Fresh November 6–8 developer-surface updates make agent work more schedulable and measurable; this lane converts product changes into a small operating loop rather than another IDE roundup."
     },
     "agent-identity-and-intent": {
       "title": "Agent Identity + Intent",
@@ -1777,7 +1777,7 @@
       "title": "Agent Execution Economics",
       "times_covered": 2,
       "last_covered": "2026-11-14",
-      "last_selection_rationale": "A fresh model release turns worker/verifier routing into a measurable cost-and-latency experiment, extending yesterday\u2019s model-choice coverage with a new fast execution tier."
+      "last_selection_rationale": "A fresh model release turns worker/verifier routing into a measurable cost-and-latency experiment, extending yesterday’s model-choice coverage with a new fast execution tier."
     },
     "physical-ai-safety": {
       "title": "Physical AI Safety",
@@ -1972,7 +1972,7 @@
       "title": "Agent Compartment Breach",
       "times_covered": 1,
       "last_covered": "2026-11-26",
-      "last_selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal \u2014 side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni"
+      "last_selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal — side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni"
     },
     "voice-agent-economics": {
       "title": "Voice Agents Get a Cheap Brain",
@@ -1984,7 +1984,7 @@
       "title": "Agents on the Store Shelf",
       "times_covered": 1,
       "last_covered": "2026-11-26",
-      "last_selection_rationale": "Yesterday's whose-agent-is-it lane was about policy ownership; today the store shelf itself made news: a live malicious-package incident in an agent framework, consumer agent checkout at Walmart for Black Friday, and Cloudflare's agent discoverability endpoint. Agentic commerce last covered Nov 16 \u2014"
+      "last_selection_rationale": "Yesterday's whose-agent-is-it lane was about policy ownership; today the store shelf itself made news: a live malicious-package incident in an agent framework, consumer agent checkout at Walmart for Black Friday, and Cloudflare's agent discoverability endpoint. Agentic commerce last covered Nov 16 —"
     },
     "craft-care-web": {
       "title": "Craft, Care, and the Web",
@@ -2002,7 +2002,7 @@
       "title": "Inference Supply Chain Audit",
       "times_covered": 1,
       "last_covered": "2026-11-27",
-      "last_selection_rationale": "Yesterday's store-shelf lane covered package supply chain; today's HN front page delivered the inference-side counterpart \u2014 a forensic trace tying Novita/StreamLake/Ant Digital to ByteDance Ark, days after MiniMax admitted its security system read URLs in forwarded (including ZDR) requests. Material"
+      "last_selection_rationale": "Yesterday's store-shelf lane covered package supply chain; today's HN front page delivered the inference-side counterpart — a forensic trace tying Novita/StreamLake/Ant Digital to ByteDance Ark, days after MiniMax admitted its security system read URLs in forwarded (including ZDR) requests. Material"
     },
     "ai-native-services": {
       "title": "AI-Native Services Playbook",
@@ -2014,7 +2014,7 @@
       "title": "Verification Culture",
       "times_covered": 1,
       "last_covered": "2026-11-27",
-      "last_selection_rationale": "Steps back from Nov 23/26 formal-math headlines to the underlying question \u2014 who verifies agent-written software \u2014 with a front-page manifesto, a craft counterpoint, and a hardware-economics datapoint affecting local-first storage plans."
+      "last_selection_rationale": "Steps back from Nov 23/26 formal-math headlines to the underlying question — who verifies agent-written software — with a front-page manifesto, a craft counterpoint, and a hardware-economics datapoint affecting local-first storage plans."
     },
     "sandboxed-execution": {
       "title": "Sandboxed Execution Comes to Node",
@@ -2155,6 +2155,36 @@
       "times_covered": 1,
       "last_covered": "2026-12-09",
       "last_selection_rationale": "Followed the crypto story as a material same-week update (migration to restriction), extended November's formal-proof lane into production CI (Anneal, Fusion GA), filled the data-report gap with two annual measurements, revived creative/3D after a month dark, and included learning because a 985-point thread plus Knuth's lecture is a genuine cultural moment. All lanes first-seen for their sources."
+    },
+    "agent-desktop-harness": {
+      "title": "The Desktop Becomes an Agent Harness",
+      "times_covered": 1,
+      "last_covered": "2026-12-10",
+      "last_selection_rationale": "Two same-day, high-signal releases (Olo Desktop at 400 points and GPUI's standalone repo at 232) make agent-first desktop software today's biggest story; desktop/OS surfaces have not been a primary lane since October's computer-use coverage, and neither source was ever covered."
+    },
+    "sandbox-execution-infrastructure": {
+      "title": "Sandboxing Becomes the Default Execution Layer",
+      "times_covered": 1,
+      "last_covered": "2026-12-10",
+      "last_selection_rationale": "An unusually dense cluster of sandbox isolation releases in 48 hours (gVisor's own v0.38, GVX porting it off Linux, Heavy routing CI to homelab machines) hits a lane last covered October 23; none of these sources appear in the coverage ledger."
+    },
+    "weights-as-data": {
+      "title": "Frontier + Research: Weights Become a Data Modality",
+      "times_covered": 1,
+      "last_covered": "2026-12-10",
+      "last_selection_rationale": "Theta (541 points, HN #12) is a category-opening research release with weights and code on Hugging Face; model-research lanes last touched November 23, and this is a genuinely new paradigm rather than a benchmark shuffle."
+    },
+    "agent-memory-team-tools": {
+      "title": "Agent Memory + Team Knowledge Infrastructure",
+      "times_covered": 1,
+      "last_covered": "2026-12-10",
+      "last_selection_rationale": "Three fresh same-week launches (shmem, Engram, FolioWiki) all target the same niche — durable, shareable, git-native memory for coding agents — a material new sub-lane distinct from the memory-research angle covered October–November; none previously recorded."
+    },
+    "open-ecosystem-shifts": {
+      "title": "Open Ecosystem Shifts: Sovereignty Meets Sustainabi",
+      "times_covered": 1,
+      "last_covered": "2026-12-10",
+      "last_selection_rationale": "LibreOffice's 45% quarterly download surge and SQLite's first AI-assisted release are the same-day data points behind a real fault line: demand for open software is spiking while its maintainers adopt the very agents reshaping the demand; culture lanes last ran November 26."
     }
   },
   "item_history": [
@@ -2166,18 +2196,18 @@
       "url": "https://github.blog/changelog/2026-11-06-copilot-impact-dashboard-adds-chat-and-vs-code-agent-usage/",
       "source_type": "release",
       "published_or_updated": "2026-11-06",
-      "selection_rationale": "Fresh November 6\u20138 developer-surface updates make agent work more schedulable and measurable; this lane converts product changes into a small operating loop rather than another IDE roundup.",
+      "selection_rationale": "Fresh November 6–8 developer-surface updates make agent work more schedulable and measurable; this lane converts product changes into a small operating loop rather than another IDE roundup.",
       "usefulness": "Treat engagement, adoption phase, and outcome as separate metrics in Buildn client pilots; do not call chat activity productivity."
     },
     {
       "date": "2026-11-08",
       "topic": "agentic-measurement-and-delivery",
       "topic_title": "Agentic Measurement + Delivery",
-      "title": "Copilot weekly releases \u2014 November 2",
+      "title": "Copilot weekly releases — November 2",
       "url": "https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2",
       "source_type": "release",
       "published_or_updated": "2026-11-06",
-      "selection_rationale": "Fresh November 6\u20138 developer-surface updates make agent work more schedulable and measurable; this lane converts product changes into a small operating loop rather than another IDE roundup.",
+      "selection_rationale": "Fresh November 6–8 developer-surface updates make agent work more schedulable and measurable; this lane converts product changes into a small operating loop rather than another IDE roundup.",
       "usefulness": "Prototype a recurring Buildn check with a typed input, artifact output, reviewer gate, and an explicit recovery path."
     },
     {
@@ -2188,7 +2218,7 @@
       "url": "https://github.blog/changelog/2026-11-03-dependabot-version-updates-support-agent-package-manager/",
       "source_type": "supply-chain",
       "published_or_updated": "2026-11-08",
-      "selection_rationale": "Fresh November 6\u20138 developer-surface updates make agent work more schedulable and measurable; this lane converts product changes into a small operating loop rather than another IDE roundup.",
+      "selection_rationale": "Fresh November 6–8 developer-surface updates make agent work more schedulable and measurable; this lane converts product changes into a small operating loop rather than another IDE roundup.",
       "usefulness": "Put skills, prompts, and tool adapters under dependency review with provenance and lockfiles."
     },
     {
@@ -2199,7 +2229,7 @@
       "url": "https://github.blog/changelog/2026-10-28-github-agentic-workflows-generally-available/",
       "source_type": "workflow",
       "published_or_updated": "2026-11-08",
-      "selection_rationale": "Fresh November 6\u20138 developer-surface updates make agent work more schedulable and measurable; this lane converts product changes into a small operating loop rather than another IDE roundup.",
+      "selection_rationale": "Fresh November 6–8 developer-surface updates make agent work more schedulable and measurable; this lane converts product changes into a small operating loop rather than another IDE roundup.",
       "usefulness": "Use checked-in workflow files as portable job contracts for client delivery and Buildn operations."
     },
     {
@@ -2210,7 +2240,7 @@
       "url": "https://github.blog/changelog/2026-10-28-code-scanning-for-ai-applications-in-public-preview/",
       "source_type": "security",
       "published_or_updated": "2026-11-08",
-      "selection_rationale": "Fresh November 6\u20138 developer-surface updates make agent work more schedulable and measurable; this lane converts product changes into a small operating loop rather than another IDE roundup.",
+      "selection_rationale": "Fresh November 6–8 developer-surface updates make agent work more schedulable and measurable; this lane converts product changes into a small operating loop rather than another IDE roundup.",
       "usefulness": "Add prompt/tool boundaries, secret handling, dependency risk, and data-flow review to the same PR evidence packet."
     },
     {
@@ -2398,7 +2428,7 @@
     {
       "date": "2026-11-09",
       "lane": "local-first-open-tools",
-      "title": "Omnara \u2014 open-source alternative to Claude Managed Agents",
+      "title": "Omnara — open-source alternative to Claude Managed Agents",
       "url": "https://news.ycombinator.com/item?id=50183892",
       "source_type": "news",
       "rationale": "A current open-source agent harness lead centered on self-hosted execution and model choice."
@@ -2639,7 +2669,7 @@
     {
       "date": "2026-11-13",
       "lane": "agent-execution-economics",
-      "title": "How Agent Anomaly Detection scores on benchmarks we didn\u2019t write",
+      "title": "How Agent Anomaly Detection scores on benchmarks we didn’t write",
       "url": "https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/",
       "source_type": "blog",
       "selection_rationale": "A fresh model release makes multi-model routing and worker/verifier role separation concrete, while a new evaluation highlights the limits of monitoring alone."
@@ -2663,7 +2693,7 @@
     {
       "date": "2026-11-13",
       "lane": "physical-ai-safety",
-      "title": "National Robotics Week \u2014 Latest Physical AI Research",
+      "title": "National Robotics Week — Latest Physical AI Research",
       "url": "https://blogs.nvidia.com/blog/national-robotics-week-2026/",
       "source_type": "blog",
       "selection_rationale": "Robotics is a deliberate coverage-gap rotation, selected for a transferable systems lesson: safety, runtime, and certification evidence must be designed as one stack."
@@ -2698,7 +2728,7 @@
       "title": "Agent Anomaly Detection on independent benchmarks",
       "url": "https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write",
       "source_type": "blog",
-      "rationale": "Private-preview detector flagged 87% of harmful instructions agents carried out; false alarms were 2\u201316%."
+      "rationale": "Private-preview detector flagged 87% of harmful instructions agents carried out; false alarms were 2–16%."
     },
     {
       "date": "2026-11-14",
@@ -2847,7 +2877,7 @@
     {
       "date": "2026-11-15",
       "topic": "evidence-linked-agent-memory",
-      "title": "Don\u2019t Just Trust Your Memory",
+      "title": "Don’t Just Trust Your Memory",
       "url": "https://arxiv.org/html/2611.14320v1",
       "source_type": "paper",
       "rationale": "WikiTrace links each lesson to a compilation and the unchanged raw trajectory; reported results reduce memory-induced regressions."
@@ -2914,7 +2944,7 @@
       "title": "RLE-Bench: Can Your AI Engineer a Robot?",
       "url": "https://seas.harvard.edu/news/can-your-ai-engineer-robot",
       "source_type": "news",
-      "rationale": "Harvard and Georgia Tech\u2019s open benchmark covers 48 tasks across control, policy, perception, and mechanical design."
+      "rationale": "Harvard and Georgia Tech’s open benchmark covers 48 tasks across control, policy, perception, and mechanical design."
     },
     {
       "date": "2026-11-15",
@@ -3331,7 +3361,7 @@
     {
       "date": "2026-11-22",
       "topic": "open-web-selfhosting",
-      "title": "Self-Host Weekly \u2014 20 November 2026",
+      "title": "Self-Host Weekly — 20 November 2026",
       "url": "https://selfh.st/weekly/2026-11-20/",
       "source_type": "blog",
       "rationale": "Primary weekly source for self-hosting signal, not covered since July."
@@ -3459,7 +3489,7 @@
     {
       "date": "2026-11-22",
       "topic": "oss-showhn",
-      "title": "Ripcloc \u2014 cloc every agent edit",
+      "title": "Ripcloc — cloc every agent edit",
       "url": "https://github.com/alfredjeanlab/ripcloc",
       "source_type": "repo",
       "rationale": "Cheap per-edit accounting of agent churn."
@@ -3483,7 +3513,7 @@
     {
       "date": "2026-11-22",
       "topic": "marketing-analytics",
-      "title": "Marketing analytics 1\u201318 Nov 2026: ChatGPT starts keeping score",
+      "title": "Marketing analytics 1–18 Nov 2026: ChatGPT starts keeping score",
       "url": "https://www.getlooploop.com/news/marketing-analytics-first-half-of-november-2026-chatgpt-starts-keeping-score",
       "source_type": "news",
       "rationale": "Timely roundup on AI attribution scoring."
@@ -3539,7 +3569,7 @@
     {
       "date": "2026-11-23",
       "topic": "agentic-security-offense",
-      "title": "Attackers\u2019 AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
+      "title": "Attackers’ AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
       "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
       "source_type": "news",
       "rationale": "First widely-reported offensive-agent discovery loop; material update to prior agent-security coverage."
@@ -3571,7 +3601,7 @@
     {
       "date": "2026-11-23",
       "topic": "agentic-security-offense",
-      "title": "I Don\u2019t Trust Visual Recordings Anymore",
+      "title": "I Don’t Trust Visual Recordings Anymore",
       "url": "https://spectrum.ieee.org/fighting-back-against-deep-fakes",
       "source_type": "blog",
       "rationale": "Provenance and attestation framing for media trust."
@@ -3595,7 +3625,7 @@
     {
       "date": "2026-11-23",
       "topic": "local-open-models",
-      "title": "A beginner\u2019s guide to Local AI with Inkling, Qwen, and Unsloth",
+      "title": "A beginner’s guide to Local AI with Inkling, Qwen, and Unsloth",
       "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
       "source_type": "blog",
       "rationale": "Current consensus setup guide for private local AI."
@@ -3614,7 +3644,7 @@
       "title": "Introducing Inkling (Thinking Machines)",
       "url": "https://thinkingmachines.ai/news/introducing-inkling/",
       "source_type": "release",
-      "rationale": "Primary source for the model behind the week\u2019s local-AI wave."
+      "rationale": "Primary source for the model behind the week’s local-AI wave."
     },
     {
       "date": "2026-11-23",
@@ -3643,7 +3673,7 @@
     {
       "date": "2026-11-23",
       "topic": "multi-agent-orchestration",
-      "title": "Show HN: a game where you are an LLM\u2019s subagent",
+      "title": "Show HN: a game where you are an LLM’s subagent",
       "url": "https://github.com/gulivan/worker755",
       "source_type": "repo",
       "rationale": "Embodies delegation-specification problems Buildn OS designs for."
@@ -3982,7 +4012,7 @@
       "date": "2026-11-25",
       "topic": "whose-agent-is-it",
       "topic_title": "Whose Agent Is It?",
-      "title": "Launch HN: Versine (YC F26) \u2014 MCP to send and receive money",
+      "title": "Launch HN: Versine (YC F26) — MCP to send and receive money",
       "url": "https://news.ycombinator.com/item?id=50634426",
       "source_type": "product",
       "published_or_updated": "2026-11-24",
@@ -4026,7 +4056,7 @@
       "date": "2026-11-25",
       "topic": "platform-trust-events",
       "topic_title": "Platform Trust Events",
-      "title": "Cloudflare: Quad9's withdrawal from France \u2014 a canary in the coal mine",
+      "title": "Cloudflare: Quad9's withdrawal from France — a canary in the coal mine",
       "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france",
       "source_type": "blog",
       "published_or_updated": "2026-11-24",
@@ -4195,7 +4225,7 @@
       "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
       "source_type": "blog",
       "published_or_updated": "2026-11-19",
-      "selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal \u2014 side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni",
+      "selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal — side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni",
       "usefulness": "Drives cache-separation and compartment design in any multi-tenant agent serving plan."
     },
     {
@@ -4206,7 +4236,7 @@
       "url": "https://github.com/niranjan-deshpande/side-channel-communication",
       "source_type": "repo",
       "published_or_updated": "2026-11-19",
-      "selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal \u2014 side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni",
+      "selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal — side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni",
       "usefulness": "Hands-on study of serving-layer leakage."
     },
     {
@@ -4217,7 +4247,7 @@
       "url": "https://opensec.in/blog/nfs2root-cve-2026-99362",
       "source_type": "blog",
       "published_or_updated": "2026-11-20",
-      "selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal \u2014 side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni",
+      "selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal — side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni",
       "usefulness": "Immediate nfsd/2049 exposure audit on all managed Linux hosts."
     },
     {
@@ -4228,7 +4258,7 @@
       "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
       "source_type": "news",
       "published_or_updated": "2026-11-25",
-      "selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal \u2014 side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni",
+      "selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal — side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni",
       "usefulness": "Informs base-image kernel strategy for Buildn infra."
     },
     {
@@ -4239,7 +4269,7 @@
       "url": "https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each",
       "source_type": "blog",
       "published_or_updated": "2026-11",
-      "selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal \u2014 side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni",
+      "selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal — side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni",
       "usefulness": "One-hour dangling-record sweep deliverable for client AWS zones."
     },
     {
@@ -4250,7 +4280,7 @@
       "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
       "source_type": "blog",
       "published_or_updated": "2026-11-25",
-      "selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal \u2014 side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni",
+      "selection_rationale": "Yesterday's platform-trust lane was external; today's signal is internal — side channels inside shared inference servers hit the HN front page (#4, 458 pts) the same day a 12-year-old pre-auth kernel root and a live cloud-takeover study surfaced. Fresh lane name, no overlap with Nov 14 security-moni",
       "usefulness": "Push-rights and CI/CD secret policy updates for Buildn and clients."
     },
     {
@@ -4316,7 +4346,7 @@
       "url": "https://aiagentstore.ai/ai-agent-news/this-week",
       "source_type": "news",
       "published_or_updated": "2026-11-25",
-      "selection_rationale": "Yesterday's whose-agent-is-it lane was about policy ownership; today the store shelf itself made news: a live malicious-package incident in an agent framework, consumer agent checkout at Walmart for Black Friday, and Cloudflare's agent discoverability endpoint. Agentic commerce last covered Nov 16 \u2014",
+      "selection_rationale": "Yesterday's whose-agent-is-it lane was about policy ownership; today the store shelf itself made news: a live malicious-package incident in an agent framework, consumer agent checkout at Walmart for Black Friday, and Cloudflare's agent discoverability endpoint. Agentic commerce last covered Nov 16 —",
       "usefulness": "Immediate lockfile/CI audit; standing provenance + SBOM gates for anything agents install."
     },
     {
@@ -4327,7 +4357,7 @@
       "url": "https://aiagentstore.ai/ai-agent-news/this-week",
       "source_type": "news",
       "published_or_updated": "2026-11-24",
-      "selection_rationale": "Yesterday's whose-agent-is-it lane was about policy ownership; today the store shelf itself made news: a live malicious-package incident in an agent framework, consumer agent checkout at Walmart for Black Friday, and Cloudflare's agent discoverability endpoint. Agentic commerce last covered Nov 16 \u2014",
+      "selection_rationale": "Yesterday's whose-agent-is-it lane was about policy ownership; today the store shelf itself made news: a live malicious-package incident in an agent framework, consumer agent checkout at Walmart for Black Friday, and Cloudflare's agent discoverability endpoint. Agentic commerce last covered Nov 16 —",
       "usefulness": "Retail clients need an agent-profile spec (scoped payment, audit, no PII resale) now."
     },
     {
@@ -4338,7 +4368,7 @@
       "url": "https://aiagentstore.ai/ai-agent-news/this-week",
       "source_type": "release",
       "published_or_updated": "2026-11-25",
-      "selection_rationale": "Yesterday's whose-agent-is-it lane was about policy ownership; today the store shelf itself made news: a live malicious-package incident in an agent framework, consumer agent checkout at Walmart for Black Friday, and Cloudflare's agent discoverability endpoint. Agentic commerce last covered Nov 16 \u2014",
+      "selection_rationale": "Yesterday's whose-agent-is-it lane was about policy ownership; today the store shelf itself made news: a live malicious-package incident in an agent framework, consumer agent checkout at Walmart for Black Friday, and Cloudflare's agent discoverability endpoint. Agentic commerce last covered Nov 16 —",
       "usefulness": "Enable on a staging domain and point a coding agent at docs this week."
     },
     {
@@ -4426,7 +4456,7 @@
       "url": "https://kendell.dev/blog/arkwrapper/",
       "source_type": "blog",
       "published_or_updated": "2026-11-25",
-      "selection_rationale": "Yesterday's store-shelf lane covered package supply chain; today's HN front page delivered the inference-side counterpart \u2014 a forensic trace tying Novita/StreamLake/Ant Digital to ByteDance Ark, days after MiniMax admitted its security system read URLs in forwarded (including ZDR) requests. Material",
+      "selection_rationale": "Yesterday's store-shelf lane covered package supply chain; today's HN front page delivered the inference-side counterpart — a forensic trace tying Novita/StreamLake/Ant Digital to ByteDance Ark, days after MiniMax admitted its security system read URLs in forwarded (including ZDR) requests. Material",
       "usefulness": "Basis for a provider/processor audit across every API key; client data-residency pitch material."
     },
     {
@@ -4437,19 +4467,19 @@
       "url": "https://www.minimax.io/blog/update-on-url-access-in-forwarded-api-requests-20261124",
       "source_type": "blog",
       "published_or_updated": "2026-11-24",
-      "selection_rationale": "Yesterday's store-shelf lane covered package supply chain; today's HN front page delivered the inference-side counterpart \u2014 a forensic trace tying Novita/StreamLake/Ant Digital to ByteDance Ark, days after MiniMax admitted its security system read URLs in forwarded (including ZDR) requests. Material",
+      "selection_rationale": "Yesterday's store-shelf lane covered package supply chain; today's HN front page delivered the inference-side counterpart — a forensic trace tying Novita/StreamLake/Ant Digital to ByteDance Ark, days after MiniMax admitted its security system read URLs in forwarded (including ZDR) requests. Material",
       "usefulness": "Concrete proof that every inference hop is a data processor."
     },
     {
       "date": "2026-11-27",
       "topic": "inference-supply-audit",
       "topic_title": "Inference Supply Chain Audit",
-      "title": "Moat membership \u2014 wholesale model pricing",
+      "title": "Moat membership — wholesale model pricing",
       "url": "https://commandcode.ai/moat",
       "source_type": "product",
       "published_or_updated": "2026-11-26",
-      "selection_rationale": "Yesterday's store-shelf lane covered package supply chain; today's HN front page delivered the inference-side counterpart \u2014 a forensic trace tying Novita/StreamLake/Ant Digital to ByteDance Ark, days after MiniMax admitted its security system read URLs in forwarded (including ZDR) requests. Material",
-      "usefulness": "Real cost lever for GLM/DeepSeek-heavy agent workloads \u2014 after verifying its routing chain."
+      "selection_rationale": "Yesterday's store-shelf lane covered package supply chain; today's HN front page delivered the inference-side counterpart — a forensic trace tying Novita/StreamLake/Ant Digital to ByteDance Ark, days after MiniMax admitted its security system read URLs in forwarded (including ZDR) requests. Material",
+      "usefulness": "Real cost lever for GLM/DeepSeek-heavy agent workloads — after verifying its routing chain."
     },
     {
       "date": "2026-11-27",
@@ -4459,7 +4489,7 @@
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
       "source_type": "news",
       "published_or_updated": "2026-11-24",
-      "selection_rationale": "Yesterday's store-shelf lane covered package supply chain; today's HN front page delivered the inference-side counterpart \u2014 a forensic trace tying Novita/StreamLake/Ant Digital to ByteDance Ark, days after MiniMax admitted its security system read URLs in forwarded (including ZDR) requests. Material",
+      "selection_rationale": "Yesterday's store-shelf lane covered package supply chain; today's HN front page delivered the inference-side counterpart — a forensic trace tying Novita/StreamLake/Ant Digital to ByteDance Ark, days after MiniMax admitted its security system read URLs in forwarded (including ZDR) requests. Material",
       "usefulness": "Nine-week compliance clock for any Gmail/Calendar agent; kills the index-once memory pattern."
     },
     {
@@ -4488,7 +4518,7 @@
       "date": "2026-11-27",
       "topic": "ai-native-services",
       "topic_title": "AI-Native Services Playbook",
-      "title": "Company Culture = Slack Emoji \u00f7 \u221aHeadcount",
+      "title": "Company Culture = Slack Emoji ÷ √Headcount",
       "url": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji/",
       "source_type": "blog",
       "published_or_updated": "2026-11-27",
@@ -4514,7 +4544,7 @@
       "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
       "source_type": "blog",
       "published_or_updated": "2026-06-21",
-      "selection_rationale": "Steps back from Nov 23/26 formal-math headlines to the underlying question \u2014 who verifies agent-written software \u2014 with a front-page manifesto, a craft counterpoint, and a hardware-economics datapoint affecting local-first storage plans.",
+      "selection_rationale": "Steps back from Nov 23/26 formal-math headlines to the underlying question — who verifies agent-written software — with a front-page manifesto, a craft counterpoint, and a hardware-economics datapoint affecting local-first storage plans.",
       "usefulness": "Rationale for Buildn OS review gates; PR-review discipline."
     },
     {
@@ -4525,7 +4555,7 @@
       "url": "https://themouseless.dev/vim/",
       "source_type": "product",
       "published_or_updated": "2026-11",
-      "selection_rationale": "Steps back from Nov 23/26 formal-math headlines to the underlying question \u2014 who verifies agent-written software \u2014 with a front-page manifesto, a craft counterpoint, and a hardware-economics datapoint affecting local-first storage plans.",
+      "selection_rationale": "Steps back from Nov 23/26 formal-math headlines to the underlying question — who verifies agent-written software — with a front-page manifesto, a craft counterpoint, and a hardware-economics datapoint affecting local-first storage plans.",
       "usefulness": "Editor practice; skill-scaffold design pattern."
     },
     {
@@ -4536,7 +4566,7 @@
       "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
       "source_type": "blog",
       "published_or_updated": "2026-11-26",
-      "selection_rationale": "Steps back from Nov 23/26 formal-math headlines to the underlying question \u2014 who verifies agent-written software \u2014 with a front-page manifesto, a craft counterpoint, and a hardware-economics datapoint affecting local-first storage plans.",
+      "selection_rationale": "Steps back from Nov 23/26 formal-math headlines to the underlying question — who verifies agent-written software — with a front-page manifesto, a craft counterpoint, and a hardware-economics datapoint affecting local-first storage plans.",
       "usefulness": "Re-price Env Vault retention assumptions; consolidate disks."
     },
     {
@@ -4614,7 +4644,7 @@
       "source_type": "repo",
       "published_or_updated": "2026-11-26",
       "selection_rationale": "First creative-tools lane since Nov 22; the signal moved from design platforms to local-first media production. AutoClip is the day's fastest-growing repo (889 stars/day) and its MCP server makes media pipelines agent-callable.",
-      "usefulness": "Zero-subscription video\u2192shorts pipeline; productizable offer for client content."
+      "usefulness": "Zero-subscription video→shorts pipeline; productizable offer for client content."
     },
     {
       "date": "2026-11-27",
@@ -4665,7 +4695,7 @@
     {
       "date": "2026-11-29",
       "lane": "platform-email-mailbox",
-      "title": "Gmail kills \u201cSend as\u201d for third-party domains in January 2027",
+      "title": "Gmail kills “Send as” for third-party domains in January 2027",
       "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
       "source_type": "news",
       "published_or_updated": "2026-11-29"
@@ -4753,7 +4783,7 @@
     {
       "date": "2026-11-29",
       "lane": "local-serving-engineering",
-      "title": "45\u00b0C inlets just killed the chiller",
+      "title": "45°C inlets just killed the chiller",
       "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
       "source_type": "news",
       "published_or_updated": "2026-11-26"
@@ -4817,7 +4847,7 @@
     {
       "date": "2026-12-07",
       "lane": "fast-rewrites",
-      "title": "Weavon: 99.93% Pandoc in 9.3 MB of Rust, 15\u201350x faster",
+      "title": "Weavon: 99.93% Pandoc in 9.3 MB of Rust, 15–50x faster",
       "url": "https://github.com/weavon/weavon",
       "source_type": "repo",
       "published_or_updated": "2026-12-04"
@@ -4889,7 +4919,7 @@
     {
       "date": "2026-12-09",
       "lane": "policy-controls-cryptanalysis",
-      "title": "Un cri de c\u0153ur chiffr\u00e9: why restricting LLM usage for cryptography research is bad",
+      "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "source_type": "blog",
       "published_or_updated": "2026-12-08"
@@ -5009,7 +5039,7 @@
     {
       "date": "2026-12-09",
       "lane": "learning-worth-asking",
-      "title": "Donald Knuth, Near The End \u2014 on the lecture 'Claude and The Art of Computer Programming'",
+      "title": "Donald Knuth, Near The End — on the lecture 'Claude and The Art of Computer Programming'",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source_type": "blog",
       "published_or_updated": "2026-12-03"
@@ -5029,6 +5059,214 @@
       "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
       "source_type": "blog",
       "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "agent-desktop-harness",
+      "title": "Olo — a Linux desktop in the spirit of BeOS, with agents as first-class users",
+      "url": "https://olo-desktop.com/",
+      "source_type": "product",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "agent-desktop-harness",
+      "title": "GPUI has its own repository (Zed)",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "source_type": "blog",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "agent-desktop-harness",
+      "title": "SwiftCrossUI — SwiftUI-style native apps for every platform",
+      "url": "https://swiftcrossui.dev/",
+      "source_type": "product",
+      "published_or_updated": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "agent-desktop-harness",
+      "title": "Toaster — turns whatever's playing into live Strudel code",
+      "url": "https://toaster.locust.lol/",
+      "source_type": "product",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "agent-desktop-harness",
+      "title": "Frostbyte — project tracker for coding agents",
+      "url": "https://getfrostbyte.dev/",
+      "source_type": "product",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "sandbox-execution-infrastructure",
+      "title": "GVX — unprivileged gVisor containers on macOS, Windows and Android",
+      "url": "https://github.com/gfire-sigs/gvx",
+      "source_type": "repo",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "sandbox-execution-infrastructure",
+      "title": "gVisor v0.38 — sandboxed GKE Autopilot GA, streaming checkpoints, FLAME GPU support",
+      "url": "https://github.com/google/gvisor",
+      "source_type": "release",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "sandbox-execution-infrastructure",
+      "title": "Heavy — local-first CI/CD router and merge manager for homelabs",
+      "url": "https://github.com/pnkfluffy/heavy",
+      "source_type": "repo",
+      "published_or_updated": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "sandbox-execution-infrastructure",
+      "title": "FortiManager/FortiAnalyzer auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "source_type": "news",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "sandbox-execution-infrastructure",
+      "title": "Microsoft NemesIIS bug under widespread attack hours after disclosure",
+      "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704/",
+      "source_type": "news",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "weights-as-data",
+      "title": "Theta — the first foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "source_type": "paper",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "weights-as-data",
+      "title": "Meta Universal Brain Model — one foundation model for five brain-imaging modalities",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "source_type": "repo",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "weights-as-data",
+      "title": "Q3.5 Timelines Update: 1.7x AI-driven acceleration of research progress",
+      "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+      "source_type": "blog",
+      "published_or_updated": "2026-11-10"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "weights-as-data",
+      "title": "Proofs for Free (Elm)",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "source_type": "blog",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "weights-as-data",
+      "title": "A better description of LSM trees",
+      "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+      "source_type": "blog",
+      "published_or_updated": "2026-12-06"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "agent-memory-team-tools",
+      "title": "shmem — portable, human-readable long-term memory for LLM agents",
+      "url": "https://github.com/second-moment-ai/shmem",
+      "source_type": "repo",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "agent-memory-team-tools",
+      "title": "Engram — agent-maintained Markdown knowledge graph in Git",
+      "url": "https://github.com/kasimlohar/engram",
+      "source_type": "repo",
+      "published_or_updated": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "agent-memory-team-tools",
+      "title": "FolioWiki — LLM wiki in Git with real-time editing and MCP for agents",
+      "url": "https://github.com/evergreen-it-dev/folio",
+      "source_type": "repo",
+      "published_or_updated": "2026-12-05"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "agent-memory-team-tools",
+      "title": "Meta — multi-repo workspaces and parallel Git worktree sets in Rust",
+      "url": "https://github.com/gitkb/meta",
+      "source_type": "repo",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "agent-memory-team-tools",
+      "title": "Minimail — a Gmail client for multiple accounts and AI agents",
+      "url": "https://github.com/riseandignite/minimail",
+      "source_type": "repo",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "open-ecosystem-shifts",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394/",
+      "source_type": "news",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "open-ecosystem-shifts",
+      "title": "SQLite 3.55.0 ends the database's entirely human-written run",
+      "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367/",
+      "source_type": "news",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "open-ecosystem-shifts",
+      "title": "Alpine Linux gives the all clear for AI-assisted code",
+      "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-gives-the-all-clear-for-ai-assisted-code/5315100/",
+      "source_type": "news",
+      "published_or_updated": "2026-12-08"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "open-ecosystem-shifts",
+      "title": "OpenWrt shrinks security support window, citing its small and part-time team",
+      "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472/",
+      "source_type": "news",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "open-ecosystem-shifts",
+      "title": "Slow Ubuntu security response times",
+      "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
+      "source_type": "blog",
+      "published_or_updated": "2026-11-25"
+    },
+    {
+      "date": "2026-12-10",
+      "lane": "open-ecosystem-shifts",
+      "title": "SAFE AI Act — a bill for federal oversight of frontier AI",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "source_type": "news",
+      "published_or_updated": "2026-12-09"
     }
   ],
   "runs": [
@@ -5043,7 +5281,7 @@
       "items": [
         {
           "lane": "agentic-developer-surfaces",
-          "title": "GitHub Copilot weekly releases \u2014 September 21",
+          "title": "GitHub Copilot weekly releases — September 21",
           "url": "https://github.blog/changelog/2026-09-25-github-copilot-weekly-releases-september-21/",
           "source_type": "release",
           "rationale": "The surface area for safe agent operation is moving into ordinary developer tooling."
@@ -5081,7 +5319,7 @@
           "title": "Towards a science of scaling agent systems",
           "url": "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
           "source_type": "research",
-          "rationale": "\u201cMore agents\u201d is not a design principle; task structure should choose the architecture."
+          "rationale": "“More agents” is not a design principle; task structure should choose the architecture."
         },
         {
           "lane": "agent-systems-evals",
@@ -5092,7 +5330,7 @@
         },
         {
           "lane": "agent-systems-evals",
-          "title": "AIRA\u2082: Overcoming Bottlenecks in AI Research Agents",
+          "title": "AIRA₂: Overcoming Bottlenecks in AI Research Agents",
           "url": "https://ai.meta.com/research/publications/aira-overcoming-bottlenecks-in-ai-research-agents/",
           "source_type": "research",
           "rationale": "Throughput, evaluation noise, and rigid operators are separate bottlenecks that compound over long searches."
@@ -5109,7 +5347,7 @@
           "title": "Google Cloud + Wiz: agentic defense",
           "url": "https://cloud.google.com/blog/products/identity-security/next26-redefining-security-for-the-ai-era-with-google-cloud-and-wiz",
           "source_type": "security platform",
-          "rationale": "Agent security is becoming an operating model spanning identity, runtime, code, and response\u2014not a prompt filter."
+          "rationale": "Agent security is becoming an operating model spanning identity, runtime, code, and response—not a prompt filter."
         },
         {
           "lane": "agentic-security-defense",
@@ -5144,7 +5382,7 @@
           "title": "How AI-native companies turn workflows into operating capability",
           "url": "https://openai.com/index/ai-native-company-workflows/",
           "source_type": "operator playbook",
-          "rationale": "The transferable pattern is not \u201cuse an agent\u201d; it is encode a repeatable job with context, permissions, checks, and an owner."
+          "rationale": "The transferable pattern is not “use an agent”; it is encode a repeatable job with context, permissions, checks, and an owner."
         },
         {
           "lane": "ai-native-operator-workflows",
@@ -5194,14 +5432,14 @@
         },
         {
           "lane": "multi-model-orchestration",
-          "title": "GitHub Copilot monthly enterprise roundup \u2014 September 2026",
+          "title": "GitHub Copilot monthly enterprise roundup — September 2026",
           "url": "https://github.com/resources/insights/enterprise-content-roundup-september-26",
           "source_type": "product roundup",
           "rationale": "It places multi-model orchestration alongside agent apps and workflow surfaces."
         },
         {
           "lane": "collaborative-agent-planning",
-          "title": "Chopin \u2014 a real-time multiplayer, agentic planning environment",
+          "title": "Chopin — a real-time multiplayer, agentic planning environment",
           "url": "https://githubnext.com/projects/chopin/",
           "source_type": "research prototype",
           "rationale": "It joins human presence, shared plans, chat, and MCP in one planning surface."
@@ -5273,12 +5511,12 @@
           "source_type": "release"
         },
         {
-          "title": "Google Cloud\u2019s partner security-agent layer",
+          "title": "Google Cloud’s partner security-agent layer",
           "url": "https://cloud.google.com/blog/products/identity-security/google-cloud-partners-deliver-new-security-agents-and-ai-defenses-with-gemini-enterprise",
           "source_type": "ecosystem"
         },
         {
-          "title": "ISACA\u2019s 11-category agent security baseline",
+          "title": "ISACA’s 11-category agent security baseline",
           "url": "https://www.isaca.org/resources/white-papers/2026/cybersecurity-recommendations-for-securing-ai-agents",
           "source_type": "white paper"
         },
@@ -5401,7 +5639,7 @@
         }
       ],
       "selection_rationale": "Followed fresh October 2 primary signals while rotating toward product surfaces, local AI, and durable infrastructure.",
-      "editorial_thesis": "Today\u2019s strongest signals move the agent conversation from model novelty to product surfaces, programmable review, local boundaries, and durable execution."
+      "editorial_thesis": "Today’s strongest signals move the agent conversation from model novelty to product surfaces, programmable review, local boundaries, and durable execution."
     },
     {
       "date": "2026-10-05",
@@ -5452,7 +5690,7 @@
           "rationale": "Role-based CRA readiness fills a coverage gap with an evidence workflow."
         },
         {
-          "title": "Googlebook\u2019s Built-In Intelligence",
+          "title": "Googlebook’s Built-In Intelligence",
           "url": "https://blog.google/products-and-platforms/devices/googlebook/googlebook-built-in-intelligence/",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -5473,7 +5711,7 @@
           "rationale": "Diversifies beyond software-only agents with local context, physical constraints, and bounded robotics challenges."
         },
         {
-          "title": "FIRST CANOPY 2026\u20132027",
+          "title": "FIRST CANOPY 2026–2027",
           "url": "https://www.firstinspires.org/first-canopy",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -5624,70 +5862,70 @@
           "title": "LegalOn halves Codex costs while maintaining development speed",
           "url": "https://openai.com/index/legalon-halves-codex-costs/",
           "source_type": "case study",
-          "selection_rationale": "Fresh enterprise case studies move the conversation from \u201ccan agents help?\u201d to operating design: model routing, ontologies, budgets, accountability, and repeatable deployment."
+          "selection_rationale": "Fresh enterprise case studies move the conversation from “can agents help?” to operating design: model routing, ontologies, budgets, accountability, and repeatable deployment."
         },
         {
           "lane": "enterprise-agent-operations",
           "title": "How Oracle turns days of work into minutes with ChatGPT and Codex",
           "url": "https://openai.com/index/oracle/",
           "source_type": "case study",
-          "selection_rationale": "Fresh enterprise case studies move the conversation from \u201ccan agents help?\u201d to operating design: model routing, ontologies, budgets, accountability, and repeatable deployment."
+          "selection_rationale": "Fresh enterprise case studies move the conversation from “can agents help?” to operating design: model routing, ontologies, budgets, accountability, and repeatable deployment."
         },
         {
           "lane": "enterprise-agent-operations",
           "title": "Google Cloud introduces the Gemini agent",
           "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work/",
           "source_type": "product",
-          "selection_rationale": "Fresh enterprise case studies move the conversation from \u201ccan agents help?\u201d to operating design: model routing, ontologies, budgets, accountability, and repeatable deployment."
+          "selection_rationale": "Fresh enterprise case studies move the conversation from “can agents help?” to operating design: model routing, ontologies, budgets, accountability, and repeatable deployment."
         },
         {
           "lane": "enterprise-agent-operations",
           "title": "Barclays scales Claude to upgrade operations",
           "url": "https://www.anthropic.com/news/barclays-scales-claude",
           "source_type": "case study",
-          "selection_rationale": "Fresh enterprise case studies move the conversation from \u201ccan agents help?\u201d to operating design: model routing, ontologies, budgets, accountability, and repeatable deployment."
+          "selection_rationale": "Fresh enterprise case studies move the conversation from “can agents help?” to operating design: model routing, ontologies, budgets, accountability, and repeatable deployment."
         },
         {
           "lane": "enterprise-agent-operations",
           "title": "Claude Frontier Academy",
           "url": "https://www.anthropic.com/news/claude-frontier-academy",
           "source_type": "program",
-          "selection_rationale": "Fresh enterprise case studies move the conversation from \u201ccan agents help?\u201d to operating design: model routing, ontologies, budgets, accountability, and repeatable deployment."
+          "selection_rationale": "Fresh enterprise case studies move the conversation from “can agents help?” to operating design: model routing, ontologies, budgets, accountability, and repeatable deployment."
         },
         {
           "lane": "creative-production-systems",
           "title": "Pollo AI turns creative ideas into campaigns with OpenAI",
           "url": "https://openai.com/index/pollo-ai/",
           "source_type": "case study",
-          "selection_rationale": "A neglected lane earns inclusion because current tools are making orchestration, templates, and distribution\u2014not raw generation\u2014the practical creative leverage point."
+          "selection_rationale": "A neglected lane earns inclusion because current tools are making orchestration, templates, and distribution—not raw generation—the practical creative leverage point."
         },
         {
           "lane": "creative-production-systems",
           "title": "Playground: Create and Play Custom Games",
           "url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/",
           "source_type": "product",
-          "selection_rationale": "A neglected lane earns inclusion because current tools are making orchestration, templates, and distribution\u2014not raw generation\u2014the practical creative leverage point."
+          "selection_rationale": "A neglected lane earns inclusion because current tools are making orchestration, templates, and distribution—not raw generation—the practical creative leverage point."
         },
         {
           "lane": "creative-production-systems",
           "title": "Autodesk advances AI for design and manufacturing",
           "url": "https://adsknews.autodesk.com/en/news/autodesk-ai-design-manufacturing-au-2026/",
           "source_type": "product",
-          "selection_rationale": "A neglected lane earns inclusion because current tools are making orchestration, templates, and distribution\u2014not raw generation\u2014the practical creative leverage point."
+          "selection_rationale": "A neglected lane earns inclusion because current tools are making orchestration, templates, and distribution—not raw generation—the practical creative leverage point."
         },
         {
           "lane": "creative-production-systems",
           "title": "AI in Design 2026: the inflection point is here",
           "url": "https://designerfund.com/blog/ai-in-design-2026",
           "source_type": "research",
-          "selection_rationale": "A neglected lane earns inclusion because current tools are making orchestration, templates, and distribution\u2014not raw generation\u2014the practical creative leverage point."
+          "selection_rationale": "A neglected lane earns inclusion because current tools are making orchestration, templates, and distribution—not raw generation—the practical creative leverage point."
         },
         {
           "lane": "creative-production-systems",
           "title": "Inside our 353,000-person vibe coding course",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-intensive-recap-2026/",
           "source_type": "program",
-          "selection_rationale": "A neglected lane earns inclusion because current tools are making orchestration, templates, and distribution\u2014not raw generation\u2014the practical creative leverage point."
+          "selection_rationale": "A neglected lane earns inclusion because current tools are making orchestration, templates, and distribution—not raw generation—the practical creative leverage point."
         },
         {
           "lane": "proof-carrying-ai-research",
@@ -5733,7 +5971,7 @@
         },
         {
           "lane": "identity-and-trust-interfaces",
-          "title": "We\u2019re making it easier to identify AI-generated content",
+          "title": "We’re making it easier to identify AI-generated content",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/",
           "source_type": "provenance",
           "selection_rationale": "Identity is a coverage gap and a practical prerequisite for agentic work: secure sign-in, content provenance, and tiered access determine whether automation can be trusted."
@@ -5846,7 +6084,7 @@
           "source_type": "research"
         },
         {
-          "title": "GitHub Copilot weekly releases \u2014 October 5",
+          "title": "GitHub Copilot weekly releases — October 5",
           "url": "https://github.blog/changelog/2026-10-09-github-copilot-weekly-releases-october-5/",
           "source_type": "release"
         },
@@ -6016,7 +6254,7 @@
         {
           "date": "2026-10-12",
           "lane": "persistent-agent-work",
-          "title": "OpenAI \u2014 Introducing dots",
+          "title": "OpenAI — Introducing dots",
           "url": "https://openai.com/index/introducing-dots/",
           "source_type": "product",
           "rationale": "always-on cloud agents with browser/app access and Activity View"
@@ -6024,7 +6262,7 @@
         {
           "date": "2026-10-12",
           "lane": "persistent-agent-work",
-          "title": "OpenAI \u2014 dots safety and controls",
+          "title": "OpenAI — dots safety and controls",
           "url": "https://openai.com/index/introducing-dots/#safety-privacy-and-user-control",
           "source_type": "product",
           "rationale": "explicit allow / require-approval / block rules around actions"
@@ -6032,7 +6270,7 @@
         {
           "date": "2026-10-12",
           "lane": "persistent-agent-work",
-          "title": "OpenAI \u2014 dots interaction model",
+          "title": "OpenAI — dots interaction model",
           "url": "https://openai.com/index/introducing-dots/#how-users-interact-with-dots",
           "source_type": "product",
           "rationale": "projects continue across web, desktop, Slack, and Teams"
@@ -6040,7 +6278,7 @@
         {
           "date": "2026-10-12",
           "lane": "persistent-agent-work",
-          "title": "OpenAI \u2014 dots proactive research",
+          "title": "OpenAI — dots proactive research",
           "url": "https://openai.com/index/introducing-dots/#safety-privacy-and-user-control",
           "source_type": "product",
           "rationale": "background research can use connected apps without mutating them"
@@ -6048,7 +6286,7 @@
         {
           "date": "2026-10-12",
           "lane": "persistent-agent-work",
-          "title": "OpenAI \u2014 dots overview",
+          "title": "OpenAI — dots overview",
           "url": "https://openai.com/index/introducing-dots/#what-dots-can-do",
           "source_type": "product",
           "rationale": "multiple concurrent agents are framed as a future operating pattern"
@@ -6056,7 +6294,7 @@
         {
           "date": "2026-10-12",
           "lane": "browser-agent-assurance",
-          "title": "Chrome for Developers \u2014 New in DevTools, October 2026",
+          "title": "Chrome for Developers — New in DevTools, October 2026",
           "url": "https://developer.chrome.com/blog/new-in-devtools-october-2026#devtools-for-agents",
           "source_type": "docs",
           "rationale": "--no-javascript-evaluation and disabled evaluation tools persist across navigations"
@@ -6064,7 +6302,7 @@
         {
           "date": "2026-10-12",
           "lane": "browser-agent-assurance",
-          "title": "Chrome for Developers \u2014 configurable filesystem roots",
+          "title": "Chrome for Developers — configurable filesystem roots",
           "url": "https://developer.chrome.com/blog/new-in-devtools-october-2026#devtools-for-agents",
           "source_type": "docs",
           "rationale": "configurable roots and CLI path permissions for agent access"
@@ -6072,7 +6310,7 @@
         {
           "date": "2026-10-12",
           "lane": "browser-agent-assurance",
-          "title": "Chrome for Developers \u2014 Agent Plugins 1.0",
+          "title": "Chrome for Developers — Agent Plugins 1.0",
           "url": "https://developer.chrome.com/blog/new-in-devtools-october-2026#devtools-for-agents",
           "source_type": "docs",
           "rationale": "modular plugins can load and execute in the agent toolchain"
@@ -6080,7 +6318,7 @@
         {
           "date": "2026-10-12",
           "lane": "browser-agent-assurance",
-          "title": "Chrome for Developers \u2014 heap snapshot inspection",
+          "title": "Chrome for Developers — heap snapshot inspection",
           "url": "https://developer.chrome.com/blog/new-in-devtools-october-2026#devtools-for-agents",
           "source_type": "docs",
           "rationale": "query objects by retained size/property and inspect V8 context retention"
@@ -6096,7 +6334,7 @@
         {
           "date": "2026-10-12",
           "lane": "contextual-ai-for-physical-work",
-          "title": "Google DeepMind \u2014 Gemini 4 Argon",
+          "title": "Google DeepMind — Gemini 4 Argon",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
           "source_type": "product",
           "rationale": "1M-token output limit and staged access for coding, enterprise work, and cyber defense"
@@ -6104,7 +6342,7 @@
         {
           "date": "2026-10-12",
           "lane": "contextual-ai-for-physical-work",
-          "title": "Autodesk News \u2014 AI in design and manufacturing",
+          "title": "Autodesk News — AI in design and manufacturing",
           "url": "https://adsknews.autodesk.com/en/news/autodesk-ai-design-manufacturing-au-2026/",
           "source_type": "product",
           "rationale": "AI connects design, product data, manufacturing, and lifecycle requirements"
@@ -6112,7 +6350,7 @@
         {
           "date": "2026-10-12",
           "lane": "contextual-ai-for-physical-work",
-          "title": "Autodesk News \u2014 Fusion AutoTimeline",
+          "title": "Autodesk News — Fusion AutoTimeline",
           "url": "https://adsknews.autodesk.com/en/news/autodesk-ai-design-manufacturing-au-2026/#fusion",
           "source_type": "product",
           "rationale": "imported geometry can become editable parametric parts"
@@ -6120,7 +6358,7 @@
         {
           "date": "2026-10-12",
           "lane": "contextual-ai-for-physical-work",
-          "title": "Autodesk News \u2014 Inventor Assistant",
+          "title": "Autodesk News — Inventor Assistant",
           "url": "https://adsknews.autodesk.com/en/news/autodesk-ai-design-manufacturing-au-2026/#inventor",
           "source_type": "product",
           "rationale": "assistant can analyze models and modify parameters through APIs/iLogic"
@@ -6128,7 +6366,7 @@
         {
           "date": "2026-10-12",
           "lane": "contextual-ai-for-physical-work",
-          "title": "Autodesk News \u2014 why physical-world AI needs context",
+          "title": "Autodesk News — why physical-world AI needs context",
           "url": "https://adsknews.autodesk.com/en/news/autodesk-ai-design-manufacturing-au-2026/#why-ai-for-the-physical-world-requires-a-higher-standard",
           "source_type": "product",
           "rationale": "precision, safety, and operating context become product requirements"
@@ -6279,22 +6517,22 @@
         {
           "title": "Kolab: benchmark the handoff, not just the task",
           "url": "https://arxiv.org/html/2610.21109",
-          "source_type": "research \u00b7 15 Oct"
+          "source_type": "research · 15 Oct"
         },
         {
           "title": "cxbench: outcome pass can still be unsafe",
           "url": "https://arxiv.org/html/2610.25954v1",
-          "source_type": "research \u00b7 19 Oct"
+          "source_type": "research · 19 Oct"
         },
         {
           "title": "SkillForgeBench: strict completion exposes the gap",
           "url": "https://arxiv.org/html/2610.14918v1",
-          "source_type": "research \u00b7 10 Oct"
+          "source_type": "research · 10 Oct"
         },
         {
-          "title": "AgentKit\u2019s lifecycle is becoming the product",
+          "title": "AgentKit’s lifecycle is becoming the product",
           "url": "https://openai.com/index/introducing-agentkit/",
-          "source_type": "platform update \u00b7 OpenAI"
+          "source_type": "platform update · OpenAI"
         },
         {
           "title": "Buildn pattern: a three-score run packet",
@@ -6304,22 +6542,22 @@
         {
           "title": "GitHub local sandboxing is generally available",
           "url": "https://github.blog/changelog/2026-10-07-local-sandboxing-for-github-copilot-now-generally-available/",
-          "source_type": "product \u00b7 7 Oct"
+          "source_type": "product · 7 Oct"
         },
         {
           "title": "Local models enter the same workflow surface",
           "url": "https://github.blog/changelog/2026-10-09-github-copilot-weekly-releases-october-5/",
-          "source_type": "product \u00b7 9 Oct"
+          "source_type": "product · 9 Oct"
         },
         {
           "title": "Parallel sessions need lifecycle hygiene",
           "url": "https://github.blog/changelog/2026-10-09-github-copilot-weekly-releases-october-5/",
-          "source_type": "product \u00b7 9 Oct"
+          "source_type": "product · 9 Oct"
         },
         {
           "title": "Telemetry gaps can corrupt adoption decisions",
           "url": "https://github.blog/changelog/2026-10-06-update-your-ide-to-restore-agent-activity-in-copilot-usage-metrics/",
-          "source_type": "incident \u00b7 6 Oct"
+          "source_type": "incident · 6 Oct"
         },
         {
           "title": "Buildn pattern: policy, evidence, cleanup",
@@ -6329,7 +6567,7 @@
         {
           "title": "Patch the Planet: agents in coordinated disclosure",
           "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/",
-          "source_type": "security \u00b7 21 Oct"
+          "source_type": "security · 21 Oct"
         },
         {
           "title": "The defensive loop needs evidence",
@@ -6444,7 +6682,7 @@
           "title": "Kitesurf points to browser access as infrastructure",
           "url": "https://blog.cloudflare.com/birthday-week-2026-wrap-up",
           "source_type": "tool",
-          "rationale": "Browser agents need a transport, rendering, and permission model\u2014not just a model that can click."
+          "rationale": "Browser agents need a transport, rendering, and permission model—not just a model that can click."
         },
         {
           "title": "Public real-user data can ground performance claims",
@@ -6537,7 +6775,7 @@
         {
           "date": "2026-11-09",
           "lane": "local-first-open-tools",
-          "title": "Omnara \u2014 open-source alternative to Claude Managed Agents",
+          "title": "Omnara — open-source alternative to Claude Managed Agents",
           "url": "https://news.ycombinator.com/item?id=50183892",
           "source_type": "news",
           "rationale": "A current open-source agent harness lead centered on self-hosted execution and model choice."
@@ -6598,7 +6836,7 @@
         "Northern Trust and Microsoft client onboarding agent",
         "Introducing the Agents API",
         "Gemini 4 Carbon is now available",
-        "Customer.io\u2019s biggest product release: AI Agent and more"
+        "Customer.io’s biggest product release: AI Agent and more"
       ],
       "urls": [
         "https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/",
@@ -6625,7 +6863,7 @@
         "Copilot automations",
         "The Sleep Framework: Continual Learning for LLMs",
         "ReasoningBank: Enabling agents to learn from experience",
-        "Don\u2019t Just Trust Your Memory",
+        "Don’t Just Trust Your Memory",
         "Continual Learning Exam",
         "AgentCL: Toward Rigorous Evaluation of Continual Learning",
         "SI Agent Standards Initiative",
@@ -6704,7 +6942,7 @@
         "https://arxiv.org/list/cs.AI/new",
         "https://arxiv.org/list/cs.AI/new"
       ],
-      "selection_rationale": "Today\u2019s strongest signal is a shift from agent capability to accountable substrate: event streams, open runtimes, typed extraction, multimodal retrieval, and auditable self-improvement."
+      "selection_rationale": "Today’s strongest signal is a shift from agent capability to accountable substrate: event streams, open runtimes, typed extraction, multimodal retrieval, and auditable self-improvement."
     },
     {
       "date": "2026-12-08",
@@ -6819,7 +7057,7 @@
       "selection_rationale": "All four lanes first-seen in the archive: crypto escalated from rumor to policy after a 3-month gap; a brand-new consortium event; a material memory-design update with public benchmarks; a deliberate rotation into the human/culture layer."
     }
   ],
-  "updated_at": "2026-12-09T09:07:21.503044+00:00",
+  "updated_at": "2026-12-10T09:08:12.772992+00:00",
   "last_run": {
     "date": "2026-12-09",
     "generated_at": "2026-12-09T09:05:00+00:00",
@@ -6843,7 +7081,7 @@
       {
         "date": "2026-12-09",
         "lane": "policy-controls-cryptanalysis",
-        "title": "Un cri de c\u0153ur chiffr\u00e9: why restricting LLM usage for cryptography research is bad",
+        "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
         "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
         "source_type": "blog",
         "published_or_updated": "2026-12-08"
@@ -6963,7 +7201,7 @@
       {
         "date": "2026-12-09",
         "lane": "learning-worth-asking",
-        "title": "Donald Knuth, Near The End \u2014 on the lecture 'Claude and The Art of Computer Programming'",
+        "title": "Donald Knuth, Near The End — on the lecture 'Claude and The Art of Computer Programming'",
         "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
         "source_type": "blog",
         "published_or_updated": "2026-12-03"
@@ -7075,7 +7313,7 @@
           "url": "https://arxiv.org/html/2609.11018v1",
           "source_type": "paper",
           "published_or_updated": "2026-09-10 to 2026-09-13",
-          "why_selected": "Use its vocabulary to separate \u201cagent\u201d marketing from an actual capability contract in Buildn specs.",
+          "why_selected": "Use its vocabulary to separate “agent” marketing from an actual capability contract in Buildn specs.",
           "usefulness": "Compendia are framing tools, not production validation."
         },
         {
@@ -7208,7 +7446,7 @@
       ],
       "items": [
         {
-          "title": "GPT\u2011Live\u20111 in the API",
+          "title": "GPT‑Live‑1 in the API",
           "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api/",
           "source_type": "product",
           "rationale": "Prototype a Buildn intake agent that captures a brief, reflects the structured summary, then opens a reviewable artifact."
@@ -7286,7 +7524,7 @@
           "rationale": "Add content-credential checks to Buildn media deliverables and client approval records."
         },
         {
-          "title": "AI Search\u2019s agentic direction",
+          "title": "AI Search’s agentic direction",
           "url": "https://blog.google/products-and-platforms/products/search/search-io-2026/",
           "source_type": "product_direction",
           "rationale": "Design research outputs that preserve direct sources, query scope, and uncertainty rather than only a synthesized answer."
@@ -7308,7 +7546,7 @@
       ],
       "items": [
         {
-          "title": "GPT\u2011Live\u20111 in the API",
+          "title": "GPT‑Live‑1 in the API",
           "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api/",
           "source_type": "product",
           "rationale": "Prototype a Buildn intake agent that captures a brief, reflects the structured summary, then opens a reviewable artifact."
@@ -7386,7 +7624,7 @@
           "rationale": "Add content-credential checks to Buildn media deliverables and client approval records."
         },
         {
-          "title": "AI Search\u2019s agentic direction",
+          "title": "AI Search’s agentic direction",
           "url": "https://blog.google/products-and-platforms/products/search/search-io-2026/",
           "source_type": "product_direction",
           "rationale": "Design research outputs that preserve direct sources, query scope, and uncertainty rather than only a synthesized answer."
@@ -7408,7 +7646,7 @@
       ],
       "items": [
         {
-          "title": "GPT\u2011Live\u20111 in the API",
+          "title": "GPT‑Live‑1 in the API",
           "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api/",
           "source_type": "product",
           "rationale": "Prototype a Buildn intake agent that captures a brief, reflects the structured summary, then opens a reviewable artifact."
@@ -7486,7 +7724,7 @@
           "rationale": "Add content-credential checks to Buildn media deliverables and client approval records."
         },
         {
-          "title": "AI Search\u2019s agentic direction",
+          "title": "AI Search’s agentic direction",
           "url": "https://blog.google/products-and-platforms/products/search/search-io-2026/",
           "source_type": "product_direction",
           "rationale": "Design research outputs that preserve direct sources, query scope, and uncertainty rather than only a synthesized answer."
@@ -7517,7 +7755,7 @@
           "title": "Cisco AI Defense release line",
           "url": "https://securitydocs.cisco.com/docs/ai-def/user/168305.dita",
           "source_type": "product",
-          "rationale": "Borrow the inventory \u2192 profile \u2192 runtime-event loop for client agent reviews."
+          "rationale": "Borrow the inventory → profile → runtime-event loop for client agent reviews."
         },
         {
           "title": "Muse Secure VM",
@@ -7688,7 +7926,7 @@
       "items": [
         {
           "lane": "agentic-developer-surfaces",
-          "title": "GitHub Copilot weekly releases \u2014 September 21",
+          "title": "GitHub Copilot weekly releases — September 21",
           "url": "https://github.blog/changelog/2026-09-25-github-copilot-weekly-releases-september-21/",
           "source_type": "release",
           "rationale": "The surface area for safe agent operation is moving into ordinary developer tooling."
@@ -7726,7 +7964,7 @@
           "title": "Towards a science of scaling agent systems",
           "url": "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
           "source_type": "research",
-          "rationale": "\u201cMore agents\u201d is not a design principle; task structure should choose the architecture."
+          "rationale": "“More agents” is not a design principle; task structure should choose the architecture."
         },
         {
           "lane": "agent-systems-evals",
@@ -7737,7 +7975,7 @@
         },
         {
           "lane": "agent-systems-evals",
-          "title": "AIRA\u2082: Overcoming Bottlenecks in AI Research Agents",
+          "title": "AIRA₂: Overcoming Bottlenecks in AI Research Agents",
           "url": "https://ai.meta.com/research/publications/aira-overcoming-bottlenecks-in-ai-research-agents/",
           "source_type": "research",
           "rationale": "Throughput, evaluation noise, and rigid operators are separate bottlenecks that compound over long searches."
@@ -7754,7 +7992,7 @@
           "title": "Google Cloud + Wiz: agentic defense",
           "url": "https://cloud.google.com/blog/products/identity-security/next26-redefining-security-for-the-ai-era-with-google-cloud-and-wiz",
           "source_type": "security platform",
-          "rationale": "Agent security is becoming an operating model spanning identity, runtime, code, and response\u2014not a prompt filter."
+          "rationale": "Agent security is becoming an operating model spanning identity, runtime, code, and response—not a prompt filter."
         },
         {
           "lane": "agentic-security-defense",
@@ -7789,7 +8027,7 @@
           "title": "How AI-native companies turn workflows into operating capability",
           "url": "https://openai.com/index/ai-native-company-workflows/",
           "source_type": "operator playbook",
-          "rationale": "The transferable pattern is not \u201cuse an agent\u201d; it is encode a repeatable job with context, permissions, checks, and an owner."
+          "rationale": "The transferable pattern is not “use an agent”; it is encode a repeatable job with context, permissions, checks, and an owner."
         },
         {
           "lane": "ai-native-operator-workflows",
@@ -7839,14 +8077,14 @@
         },
         {
           "lane": "multi-model-orchestration",
-          "title": "GitHub Copilot monthly enterprise roundup \u2014 September 2026",
+          "title": "GitHub Copilot monthly enterprise roundup — September 2026",
           "url": "https://github.com/resources/insights/enterprise-content-roundup-september-26",
           "source_type": "product roundup",
           "rationale": "It places multi-model orchestration alongside agent apps and workflow surfaces."
         },
         {
           "lane": "collaborative-agent-planning",
-          "title": "Chopin \u2014 a real-time multiplayer, agentic planning environment",
+          "title": "Chopin — a real-time multiplayer, agentic planning environment",
           "url": "https://githubnext.com/projects/chopin/",
           "source_type": "research prototype",
           "rationale": "It joins human presence, shared plans, chat, and MCP in one planning surface."
@@ -7975,7 +8213,7 @@
         }
       ],
       "selection_rationale": "Followed fresh October 2 primary signals while rotating toward product surfaces, local AI, and durable infrastructure.",
-      "editorial_thesis": "Today\u2019s strongest signals move the agent conversation from model novelty to product surfaces, programmable review, local boundaries, and durable execution."
+      "editorial_thesis": "Today’s strongest signals move the agent conversation from model novelty to product surfaces, programmable review, local boundaries, and durable execution."
     },
     {
       "date": "2026-10-04",
@@ -7984,7 +8222,7 @@
         "decision-models-edge-execution",
         "scientific-agent-workflows"
       ],
-      "editorial_thesis": "Today\u2019s strongest fresh signals make agent systems narrower and more governable: enforce runtime policy, use typed decisions and ephemeral execution, and package domain workflows with evidence and approval.",
+      "editorial_thesis": "Today’s strongest fresh signals make agent systems narrower and more governable: enforce runtime policy, use typed decisions and ephemeral execution, and package domain workflows with evidence and approval.",
       "selection_rationale": "Rotated away from the October 3 app-surface, code-review, local-AI, and durable-infrastructure lanes toward runtime safety, edge execution, and a time-sensitive scientific workflow opportunity."
     },
     {
@@ -8036,7 +8274,7 @@
           "rationale": "Role-based CRA readiness fills a coverage gap with an evidence workflow."
         },
         {
-          "title": "Googlebook\u2019s Built-In Intelligence",
+          "title": "Googlebook’s Built-In Intelligence",
           "url": "https://blog.google/products-and-platforms/devices/googlebook/googlebook-built-in-intelligence/",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -8057,7 +8295,7 @@
           "rationale": "Diversifies beyond software-only agents with local context, physical constraints, and bounded robotics challenges."
         },
         {
-          "title": "FIRST CANOPY 2026\u20132027",
+          "title": "FIRST CANOPY 2026–2027",
           "url": "https://www.firstinspires.org/first-canopy",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -8335,8 +8573,8 @@
       "items": [
         "Build by Design: New Workflows for New Ways of Building",
         "How to Lighten Design System Upkeep With the Figma Agent",
-        "Workflow Lab: Staying in the Flow with Figma\u2019s Agent",
-        "New in DevTools \u2014 October 2026",
+        "Workflow Lab: Staying in the Flow with Figma’s Agent",
+        "New in DevTools — October 2026",
         "Diagnosing Personalization Failures in Mobile GUI Agents",
         "ASPIRE: Agentic Safety & Prompt Injection Red-teaming Engine",
         "DSV-Mem: Evaluating Multimodal Memory in Professional Workflows",
@@ -8356,7 +8594,7 @@
         "Northern Trust and Microsoft client onboarding agent",
         "Introducing the Agents API",
         "Gemini 4 Carbon is now available",
-        "Customer.io\u2019s biggest product release: AI Agent and more"
+        "Customer.io’s biggest product release: AI Agent and more"
       ],
       "urls": [
         "https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/",
@@ -8383,7 +8621,7 @@
         "Copilot automations",
         "The Sleep Framework: Continual Learning for LLMs",
         "ReasoningBank: Enabling agents to learn from experience",
-        "Don\u2019t Just Trust Your Memory",
+        "Don’t Just Trust Your Memory",
         "Continual Learning Exam",
         "AgentCL: Toward Rigorous Evaluation of Continual Learning",
         "SI Agent Standards Initiative",
@@ -8462,7 +8700,7 @@
         "https://arxiv.org/list/cs.AI/new",
         "https://arxiv.org/list/cs.AI/new"
       ],
-      "selection_rationale": "Today\u2019s strongest signal is a shift from agent capability to accountable substrate: event streams, open runtimes, typed extraction, multimodal retrieval, and auditable self-improvement."
+      "selection_rationale": "Today’s strongest signal is a shift from agent capability to accountable substrate: event streams, open runtimes, typed extraction, multimodal retrieval, and auditable self-improvement."
     },
     {
       "date": "2026-12-08",
@@ -8656,7 +8894,7 @@
       "title": "Modern Web Guidance",
       "url": "https://developer.chrome.com/blog/chrome-at-io26",
       "source_type": "blog",
-      "rationale": "Agent output improves when the platform\u2019s constraints are supplied as maintained guidance."
+      "rationale": "Agent output improves when the platform’s constraints are supplied as maintained guidance."
     },
     {
       "date": "2026-10-03",
@@ -8672,7 +8910,7 @@
       "title": "Search agents",
       "url": "https://blog.google/products-and-platforms/products/search/search-io-2026/",
       "source_type": "blog",
-      "rationale": "The winning pattern is persistent criteria plus timely handoff\u2014not one-shot answers."
+      "rationale": "The winning pattern is persistent criteria plus timely handoff—not one-shot answers."
     },
     {
       "date": "2026-10-03",
@@ -8747,7 +8985,7 @@
           "rationale": "Role-based CRA readiness fills a coverage gap with an evidence workflow."
         },
         {
-          "title": "Googlebook\u2019s Built-In Intelligence",
+          "title": "Googlebook’s Built-In Intelligence",
           "url": "https://blog.google/products-and-platforms/devices/googlebook/googlebook-built-in-intelligence/",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -8768,7 +9006,7 @@
           "rationale": "Diversifies beyond software-only agents with local context, physical constraints, and bounded robotics challenges."
         },
         {
-          "title": "FIRST CANOPY 2026\u20132027",
+          "title": "FIRST CANOPY 2026–2027",
           "url": "https://www.firstinspires.org/first-canopy",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -8903,7 +9141,7 @@
       "title": "AI Scan for pull requests",
       "url": "https://github.blog/changelog/2026-10-15-ai-scan-for-pull-requests-generally-available/",
       "source_type": "release",
-      "selection_rationale": "GitHub\u2019s newest security loop is reviewable remediation, not autonomous merging."
+      "selection_rationale": "GitHub’s newest security loop is reviewable remediation, not autonomous merging."
     },
     {
       "date": "2026-10-16",
@@ -8911,7 +9149,7 @@
       "title": "Agentic autofix for code scanning alerts",
       "url": "https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability/",
       "source_type": "release",
-      "selection_rationale": "GitHub\u2019s newest security loop is reviewable remediation, not autonomous merging."
+      "selection_rationale": "GitHub’s newest security loop is reviewable remediation, not autonomous merging."
     },
     {
       "date": "2026-10-16",
@@ -8919,7 +9157,7 @@
       "title": "Code Quality usage as CSV",
       "url": "https://github.blog/changelog/2026-10-15-download-github-code-quality-license-usage-as-a-csv/",
       "source_type": "billing",
-      "selection_rationale": "GitHub\u2019s newest security loop is reviewable remediation, not autonomous merging."
+      "selection_rationale": "GitHub’s newest security loop is reviewable remediation, not autonomous merging."
     },
     {
       "date": "2026-10-16",
@@ -8927,7 +9165,7 @@
       "title": "AI Scan metrics in Security Overview",
       "url": "https://github.blog/changelog/2026-10-13-code-scanning-ai-scan-metrics-in-security-overview/",
       "source_type": "docs",
-      "selection_rationale": "GitHub\u2019s newest security loop is reviewable remediation, not autonomous merging."
+      "selection_rationale": "GitHub’s newest security loop is reviewable remediation, not autonomous merging."
     },
     {
       "date": "2026-10-16",
@@ -9068,7 +9306,7 @@
     {
       "date": "2026-11-09",
       "lane": "local-first-open-tools",
-      "title": "Omnara \u2014 open-source alternative to Claude Managed Agents",
+      "title": "Omnara — open-source alternative to Claude Managed Agents",
       "url": "https://news.ycombinator.com/item?id=50183892",
       "source_type": "news",
       "rationale": "A current open-source agent harness lead centered on self-hosted execution and model choice."
@@ -9140,7 +9378,7 @@
     {
       "date": "2026-11-12",
       "lane": "outcome-first-customer-workflows",
-      "title": "Customer.io\u2019s biggest product release: AI Agent and more",
+      "title": "Customer.io’s biggest product release: AI Agent and more",
       "url": "https://customer.io/learn/announcements/biggest-ai-marketing-release",
       "source_type": "product",
       "rationale": "Adds a workspace-aware AI Agent, LLM Actions inside journeys, and Goals for outcome measurement."
@@ -9196,7 +9434,7 @@
     {
       "date": "2026-11-13",
       "lane": "agent-execution-economics",
-      "title": "How Agent Anomaly Detection scores on benchmarks we didn\u2019t write",
+      "title": "How Agent Anomaly Detection scores on benchmarks we didn’t write",
       "url": "https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/",
       "source_type": "blog",
       "selection_rationale": "A fresh model release makes multi-model routing and worker/verifier role separation concrete, while a new evaluation highlights the limits of monitoring alone."
@@ -9220,7 +9458,7 @@
     {
       "date": "2026-11-13",
       "lane": "physical-ai-safety",
-      "title": "National Robotics Week \u2014 Latest Physical AI Research",
+      "title": "National Robotics Week — Latest Physical AI Research",
       "url": "https://blogs.nvidia.com/blog/national-robotics-week-2026/",
       "source_type": "blog",
       "selection_rationale": "Robotics is a deliberate coverage-gap rotation, selected for a transferable systems lesson: safety, runtime, and certification evidence must be designed as one stack."
@@ -9284,7 +9522,7 @@
     {
       "date": "2026-11-15",
       "topic": "evidence-linked-agent-memory",
-      "title": "Don\u2019t Just Trust Your Memory",
+      "title": "Don’t Just Trust Your Memory",
       "url": "https://arxiv.org/html/2611.14320v1",
       "source_type": "paper",
       "rationale": "WikiTrace links each lesson to a compilation and the unchanged raw trajectory; reported results reduce memory-induced regressions."
@@ -9351,7 +9589,7 @@
       "title": "RLE-Bench: Can Your AI Engineer a Robot?",
       "url": "https://seas.harvard.edu/news/can-your-ai-engineer-robot",
       "source_type": "news",
-      "rationale": "Harvard and Georgia Tech\u2019s open benchmark covers 48 tasks across control, policy, perception, and mechanical design."
+      "rationale": "Harvard and Georgia Tech’s open benchmark covers 48 tasks across control, policy, perception, and mechanical design."
     },
     {
       "date": "2026-11-15",
@@ -9867,7 +10105,7 @@
     "https://openai.com/index/introducing-gpt-live-1-in-the-api/": {
       "first_seen": "2026-09-23",
       "last_seen": "2026-09-23",
-      "title": "GPT\u2011Live\u20111 in the API"
+      "title": "GPT‑Live‑1 in the API"
     },
     "https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api/": {
       "first_seen": "2026-09-23",
@@ -9927,7 +10165,7 @@
     "https://blog.google/products-and-platforms/products/search/search-io-2026/": {
       "first_seen": "2026-09-23",
       "last_seen": "2026-09-23",
-      "title": "AI Search\u2019s agentic direction"
+      "title": "AI Search’s agentic direction"
     },
     "https://openai.com/index/parallel-cuts-time-and-cost-with-astra/": {
       "first_seen": "2026-09-23",
@@ -10146,7 +10384,7 @@
     "https://customer.io/learn/announcements/biggest-ai-marketing-release": {
       "date": "2026-11-12",
       "lane": "outcome-first-customer-workflows",
-      "title": "Customer.io\u2019s biggest product release: AI Agent and more",
+      "title": "Customer.io’s biggest product release: AI Agent and more",
       "source_type": "product"
     }
   },
@@ -10234,7 +10472,7 @@
         {
           "date": "2026-11-09",
           "lane": "local-first-open-tools",
-          "title": "Omnara \u2014 open-source alternative to Claude Managed Agents",
+          "title": "Omnara — open-source alternative to Claude Managed Agents",
           "url": "https://news.ycombinator.com/item?id=50183892",
           "source_type": "news",
           "rationale": "A current open-source agent harness lead centered on self-hosted execution and model choice."
@@ -10286,7 +10524,7 @@
         "Northern Trust and Microsoft client onboarding agent",
         "Introducing the Agents API",
         "Gemini 4 Carbon is now available",
-        "Customer.io\u2019s biggest product release: AI Agent and more"
+        "Customer.io’s biggest product release: AI Agent and more"
       ],
       "urls": [
         "https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/",
@@ -10338,7 +10576,7 @@
         "https://arxiv.org/list/cs.AI/new",
         "https://arxiv.org/list/cs.AI/new"
       ],
-      "selection_rationale": "Today\u2019s strongest signal is a shift from agent capability to accountable substrate: event streams, open runtimes, typed extraction, multimodal retrieval, and auditable self-improvement."
+      "selection_rationale": "Today’s strongest signal is a shift from agent capability to accountable substrate: event streams, open runtimes, typed extraction, multimodal retrieval, and auditable self-improvement."
     },
     {
       "date": "2026-11-24",
@@ -10538,7 +10776,7 @@
         },
         {
           "lane": "platform-email-mailbox",
-          "title": "Gmail kills \u201cSend as\u201d for third-party domains in January 2027",
+          "title": "Gmail kills “Send as” for third-party domains in January 2027",
           "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
           "source_type": "news",
           "rationale": "Fresh (412-pt HN thread); no prior archive mention; direct operational impact on Buildn email."
@@ -10615,7 +10853,7 @@
         },
         {
           "lane": "local-serving-engineering",
-          "title": "45\u00b0C inlets just killed the chiller",
+          "title": "45°C inlets just killed the chiller",
           "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
           "source_type": "news",
           "rationale": "Fresh infra trend piece; changes the cost floor for self-hosted inference racks."
@@ -10758,7 +10996,7 @@
       "items": [
         {
           "lane": "agentic-developer-surfaces",
-          "title": "GitHub Copilot weekly releases \u2014 September 21",
+          "title": "GitHub Copilot weekly releases — September 21",
           "url": "https://github.blog/changelog/2026-09-25-github-copilot-weekly-releases-september-21/",
           "source_type": "release",
           "rationale": "The surface area for safe agent operation is moving into ordinary developer tooling."
@@ -10796,7 +11034,7 @@
           "title": "Towards a science of scaling agent systems",
           "url": "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
           "source_type": "research",
-          "rationale": "\u201cMore agents\u201d is not a design principle; task structure should choose the architecture."
+          "rationale": "“More agents” is not a design principle; task structure should choose the architecture."
         },
         {
           "lane": "agent-systems-evals",
@@ -10807,7 +11045,7 @@
         },
         {
           "lane": "agent-systems-evals",
-          "title": "AIRA\u2082: Overcoming Bottlenecks in AI Research Agents",
+          "title": "AIRA₂: Overcoming Bottlenecks in AI Research Agents",
           "url": "https://ai.meta.com/research/publications/aira-overcoming-bottlenecks-in-ai-research-agents/",
           "source_type": "research",
           "rationale": "Throughput, evaluation noise, and rigid operators are separate bottlenecks that compound over long searches."
@@ -10824,7 +11062,7 @@
           "title": "Google Cloud + Wiz: agentic defense",
           "url": "https://cloud.google.com/blog/products/identity-security/next26-redefining-security-for-the-ai-era-with-google-cloud-and-wiz",
           "source_type": "security platform",
-          "rationale": "Agent security is becoming an operating model spanning identity, runtime, code, and response\u2014not a prompt filter."
+          "rationale": "Agent security is becoming an operating model spanning identity, runtime, code, and response—not a prompt filter."
         },
         {
           "lane": "agentic-security-defense",
@@ -10859,7 +11097,7 @@
           "title": "How AI-native companies turn workflows into operating capability",
           "url": "https://openai.com/index/ai-native-company-workflows/",
           "source_type": "operator playbook",
-          "rationale": "The transferable pattern is not \u201cuse an agent\u201d; it is encode a repeatable job with context, permissions, checks, and an owner."
+          "rationale": "The transferable pattern is not “use an agent”; it is encode a repeatable job with context, permissions, checks, and an owner."
         },
         {
           "lane": "ai-native-operator-workflows",
@@ -10909,14 +11147,14 @@
         },
         {
           "lane": "multi-model-orchestration",
-          "title": "GitHub Copilot monthly enterprise roundup \u2014 September 2026",
+          "title": "GitHub Copilot monthly enterprise roundup — September 2026",
           "url": "https://github.com/resources/insights/enterprise-content-roundup-september-26",
           "source_type": "product roundup",
           "rationale": "It places multi-model orchestration alongside agent apps and workflow surfaces."
         },
         {
           "lane": "collaborative-agent-planning",
-          "title": "Chopin \u2014 a real-time multiplayer, agentic planning environment",
+          "title": "Chopin — a real-time multiplayer, agentic planning environment",
           "url": "https://githubnext.com/projects/chopin/",
           "source_type": "research prototype",
           "rationale": "It joins human presence, shared plans, chat, and MCP in one planning surface."
@@ -11045,7 +11283,7 @@
         }
       ],
       "selection_rationale": "Followed fresh October 2 primary signals while rotating toward product surfaces, local AI, and durable infrastructure.",
-      "editorial_thesis": "Today\u2019s strongest signals move the agent conversation from model novelty to product surfaces, programmable review, local boundaries, and durable execution."
+      "editorial_thesis": "Today’s strongest signals move the agent conversation from model novelty to product surfaces, programmable review, local boundaries, and durable execution."
     },
     {
       "date": "2026-10-05",
@@ -11096,7 +11334,7 @@
           "rationale": "Role-based CRA readiness fills a coverage gap with an evidence workflow."
         },
         {
-          "title": "Googlebook\u2019s Built-In Intelligence",
+          "title": "Googlebook’s Built-In Intelligence",
           "url": "https://blog.google/products-and-platforms/devices/googlebook/googlebook-built-in-intelligence/",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -11117,7 +11355,7 @@
           "rationale": "Diversifies beyond software-only agents with local context, physical constraints, and bounded robotics challenges."
         },
         {
-          "title": "FIRST CANOPY 2026\u20132027",
+          "title": "FIRST CANOPY 2026–2027",
           "url": "https://www.firstinspires.org/first-canopy",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -11468,7 +11706,7 @@
         {
           "date": "2026-11-09",
           "lane": "local-first-open-tools",
-          "title": "Omnara \u2014 open-source alternative to Claude Managed Agents",
+          "title": "Omnara — open-source alternative to Claude Managed Agents",
           "url": "https://news.ycombinator.com/item?id=50183892",
           "source_type": "news",
           "rationale": "A current open-source agent harness lead centered on self-hosted execution and model choice."
@@ -11520,7 +11758,7 @@
         "Northern Trust and Microsoft client onboarding agent",
         "Introducing the Agents API",
         "Gemini 4 Carbon is now available",
-        "Customer.io\u2019s biggest product release: AI Agent and more"
+        "Customer.io’s biggest product release: AI Agent and more"
       ],
       "urls": [
         "https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/",
@@ -11663,14 +11901,14 @@
         },
         {
           "lane": "multi-model-orchestration",
-          "title": "GitHub Copilot monthly enterprise roundup \u2014 September 2026",
+          "title": "GitHub Copilot monthly enterprise roundup — September 2026",
           "url": "https://github.com/resources/insights/enterprise-content-roundup-september-26",
           "source_type": "product roundup",
           "rationale": "It places multi-model orchestration alongside agent apps and workflow surfaces."
         },
         {
           "lane": "collaborative-agent-planning",
-          "title": "Chopin \u2014 a real-time multiplayer, agentic planning environment",
+          "title": "Chopin — a real-time multiplayer, agentic planning environment",
           "url": "https://githubnext.com/projects/chopin/",
           "source_type": "research prototype",
           "rationale": "It joins human presence, shared plans, chat, and MCP in one planning surface."
@@ -11871,7 +12109,7 @@
         }
       ],
       "selection_rationale": "Followed fresh October 2 primary signals while rotating toward product surfaces, local AI, and durable infrastructure.",
-      "editorial_thesis": "Today\u2019s strongest signals move the agent conversation from model novelty to product surfaces, programmable review, local boundaries, and durable execution."
+      "editorial_thesis": "Today’s strongest signals move the agent conversation from model novelty to product surfaces, programmable review, local boundaries, and durable execution."
     },
     {
       "date": "2026-10-05",
@@ -11922,7 +12160,7 @@
           "rationale": "Role-based CRA readiness fills a coverage gap with an evidence workflow."
         },
         {
-          "title": "Googlebook\u2019s Built-In Intelligence",
+          "title": "Googlebook’s Built-In Intelligence",
           "url": "https://blog.google/products-and-platforms/devices/googlebook/googlebook-built-in-intelligence/",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -11943,7 +12181,7 @@
           "rationale": "Diversifies beyond software-only agents with local context, physical constraints, and bounded robotics challenges."
         },
         {
-          "title": "FIRST CANOPY 2026\u20132027",
+          "title": "FIRST CANOPY 2026–2027",
           "url": "https://www.firstinspires.org/first-canopy",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -12013,25 +12251,25 @@
           "title": "Advancing computer use with Ironclad",
           "url": "https://openai.com/index/advancing-computer-use-with-ironclad/",
           "source_type": "blog",
-          "selection_rationale": "OpenAI\u2019s October 6 Ironclad collaboration is a useful signal beyond generic computer-use demos: complex professional workflows require simulated tasks, reusable terms, approvals, and reliability measurement."
+          "selection_rationale": "OpenAI’s October 6 Ironclad collaboration is a useful signal beyond generic computer-use demos: complex professional workflows require simulated tasks, reusable terms, approvals, and reliability measurement."
         },
         {
           "title": "Agents API computer use",
           "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/computer-use",
           "source_type": "docs",
-          "selection_rationale": "OpenAI\u2019s October 6 Ironclad collaboration is a useful signal beyond generic computer-use demos: complex professional workflows require simulated tasks, reusable terms, approvals, and reliability measurement."
+          "selection_rationale": "OpenAI’s October 6 Ironclad collaboration is a useful signal beyond generic computer-use demos: complex professional workflows require simulated tasks, reusable terms, approvals, and reliability measurement."
         },
         {
           "title": "OpenAI Agents API",
           "url": "https://openai.com/index/introducing-the-agents-api/",
           "source_type": "product",
-          "selection_rationale": "OpenAI\u2019s October 6 Ironclad collaboration is a useful signal beyond generic computer-use demos: complex professional workflows require simulated tasks, reusable terms, approvals, and reliability measurement."
+          "selection_rationale": "OpenAI’s October 6 Ironclad collaboration is a useful signal beyond generic computer-use demos: complex professional workflows require simulated tasks, reusable terms, approvals, and reliability measurement."
         },
         {
           "title": "OpenAI evaluations",
           "url": "https://platform.openai.com/docs/guides/evals",
           "source_type": "docs",
-          "selection_rationale": "OpenAI\u2019s October 6 Ironclad collaboration is a useful signal beyond generic computer-use demos: complex professional workflows require simulated tasks, reusable terms, approvals, and reliability measurement."
+          "selection_rationale": "OpenAI’s October 6 Ironclad collaboration is a useful signal beyond generic computer-use demos: complex professional workflows require simulated tasks, reusable terms, approvals, and reliability measurement."
         },
         {
           "title": "X25519-only TLS ends for GHE.com",
@@ -12451,7 +12689,7 @@
           "source_type": "model-update"
         }
       ],
-      "selection_rationale": "Rotated toward identity governance, measurement, physical AI, and learning/operator leverage after the prior day\u2019s infrastructure, cyber, and private multimodal coverage."
+      "selection_rationale": "Rotated toward identity governance, measurement, physical AI, and learning/operator leverage after the prior day’s infrastructure, cyber, and private multimodal coverage."
     },
     {
       "date": "2026-11-09",
@@ -12536,7 +12774,7 @@
         {
           "date": "2026-11-09",
           "lane": "local-first-open-tools",
-          "title": "Omnara \u2014 open-source alternative to Claude Managed Agents",
+          "title": "Omnara — open-source alternative to Claude Managed Agents",
           "url": "https://news.ycombinator.com/item?id=50183892",
           "source_type": "news",
           "rationale": "A current open-source agent harness lead centered on self-hosted execution and model choice."
@@ -12588,7 +12826,7 @@
         "Northern Trust and Microsoft client onboarding agent",
         "Introducing the Agents API",
         "Gemini 4 Carbon is now available",
-        "Customer.io\u2019s biggest product release: AI Agent and more"
+        "Customer.io’s biggest product release: AI Agent and more"
       ],
       "urls": [
         "https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/",
@@ -12615,7 +12853,7 @@
         "Copilot automations",
         "The Sleep Framework: Continual Learning for LLMs",
         "ReasoningBank: Enabling agents to learn from experience",
-        "Don\u2019t Just Trust Your Memory",
+        "Don’t Just Trust Your Memory",
         "Continual Learning Exam",
         "AgentCL: Toward Rigorous Evaluation of Continual Learning",
         "SI Agent Standards Initiative",
@@ -12738,7 +12976,7 @@
           "source_type": "architecture"
         },
         {
-          "title": "Autodesk\u2019s digital-thread strategy",
+          "title": "Autodesk’s digital-thread strategy",
           "url": "https://adsknews.autodesk.com/en/news/autodesk-ai-design-manufacturing-au-2026/",
           "source_type": "product"
         },
@@ -12797,7 +13035,7 @@
         },
         {
           "lane": "platform-email-mailbox",
-          "title": "Gmail kills \u201cSend as\u201d for third-party domains in January 2027",
+          "title": "Gmail kills “Send as” for third-party domains in January 2027",
           "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
           "source_type": "news",
           "rationale": "Fresh (412-pt HN thread); no prior archive mention; direct operational impact on Buildn email."
@@ -12874,7 +13112,7 @@
         },
         {
           "lane": "local-serving-engineering",
-          "title": "45\u00b0C inlets just killed the chiller",
+          "title": "45°C inlets just killed the chiller",
           "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
           "source_type": "news",
           "rationale": "Fresh infra trend piece; changes the cost floor for self-hosted inference racks."
@@ -12935,7 +13173,7 @@
         },
         {
           "lane": "fast-rewrites",
-          "title": "Weavon: 99.93% Pandoc in 9.3 MB of Rust, 15\u201350x faster",
+          "title": "Weavon: 99.93% Pandoc in 9.3 MB of Rust, 15–50x faster",
           "url": "https://github.com/weavon/weavon",
           "source_type": "repo"
         },
@@ -13259,7 +13497,7 @@
           "rationale": "Offers a practical audit across discoverability, content, access control, and protocol discovery."
         },
         {
-          "title": "Sandboxing AI Agents, 100\u00d7 Faster",
+          "title": "Sandboxing AI Agents, 100× Faster",
           "url": "https://blog.cloudflare.com/dynamic-workers/",
           "source_type": "product",
           "rationale": "Shows isolate-per-request execution for generated code with explicit capabilities and egress control."
@@ -13304,7 +13542,7 @@
           "title": "Modern Web Guidance",
           "url": "https://developer.chrome.com/docs/modern-web-guidance",
           "source_type": "docs",
-          "rationale": "Google\u2019s preview packages accessibility, performance, security, and Baseline guidance as installable agent skills."
+          "rationale": "Google’s preview packages accessibility, performance, security, and Baseline guidance as installable agent skills."
         },
         {
           "title": "Chrome built-in AI APIs",
@@ -13370,7 +13608,7 @@
           "title": "NitroGen embodied agents",
           "url": "https://github.com/MineDojo/NitroGen",
           "source_type": "repo",
-          "rationale": "NVIDIA\u2019s gameplay-trained embodied-agent direction uses diverse virtual interaction to seek generalization."
+          "rationale": "NVIDIA’s gameplay-trained embodied-agent direction uses diverse virtual interaction to seek generalization."
         },
         {
           "title": "NVIDIA Isaac Sim",
@@ -13394,7 +13632,7 @@
           "title": "How agents are transforming work",
           "url": "https://openai.com/index/how-agents-are-transforming-work/",
           "source_type": "paper",
-          "rationale": "OpenAI\u2019s economic research frames agents as systems for longer, more complex tasks and measures frontier productivity potential."
+          "rationale": "OpenAI’s economic research frames agents as systems for longer, more complex tasks and measures frontier productivity potential."
         },
         {
           "title": "Path to Astra: critical capabilities and frontier safeguards",
@@ -13642,7 +13880,7 @@
           "source_type": "integration",
           "published_or_updated": "2026-09-16",
           "selection_rationale": "Fresh or materially updated primary-source signal with a bounded practical experiment.",
-          "usefulness": "Map campaign \u2192 conversation \u2192 consent \u2192 lead \u2192 follow-up as an auditable client workflow."
+          "usefulness": "Map campaign → conversation → consent → lead → follow-up as an auditable client workflow."
         },
         {
           "date": "2026-09-17",
@@ -13677,7 +13915,7 @@
           "title": "Copilot weekly releases",
           "url": "https://github.blog/changelog/2026-09-18-github-copilot-weekly-releases-september-14/",
           "source_type": "release",
-          "rationale": "The agent inherits a reproducible project boundary instead of improvising against a workstation\u2019s ambient state."
+          "rationale": "The agent inherits a reproducible project boundary instead of improvising against a workstation’s ambient state."
         },
         {
           "title": "Copilot weekly releases",
@@ -13689,7 +13927,7 @@
           "title": "Improved code review",
           "url": "https://github.blog/changelog/2026-09-18-copilot-code-review-an-improved-review-experience/",
           "source_type": "release",
-          "rationale": "Review automation becomes auditable over time instead of resetting on every commit. That makes \u201cwhat remains?\u201d a first-class state."
+          "rationale": "Review automation becomes auditable over time instead of resetting on every commit. That makes “what remains?” a first-class state."
         },
         {
           "title": "Private dependencies",
@@ -13810,7 +14048,7 @@
       ],
       "items": [
         {
-          "title": "GPT\u2011Live\u20111 in the API",
+          "title": "GPT‑Live‑1 in the API",
           "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api/",
           "source_type": "product",
           "rationale": "Prototype a Buildn intake agent that captures a brief, reflects the structured summary, then opens a reviewable artifact."
@@ -13888,7 +14126,7 @@
           "rationale": "Add content-credential checks to Buildn media deliverables and client approval records."
         },
         {
-          "title": "AI Search\u2019s agentic direction",
+          "title": "AI Search’s agentic direction",
           "url": "https://blog.google/products-and-platforms/products/search/search-io-2026/",
           "source_type": "product_direction",
           "rationale": "Design research outputs that preserve direct sources, query scope, and uncertainty rather than only a synthesized answer."
@@ -13910,7 +14148,7 @@
       ],
       "items": [
         {
-          "title": "GPT\u2011Live\u20111 in the API",
+          "title": "GPT‑Live‑1 in the API",
           "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api/",
           "source_type": "product",
           "rationale": "Prototype a Buildn intake agent that captures a brief, reflects the structured summary, then opens a reviewable artifact."
@@ -13988,7 +14226,7 @@
           "rationale": "Add content-credential checks to Buildn media deliverables and client approval records."
         },
         {
-          "title": "AI Search\u2019s agentic direction",
+          "title": "AI Search’s agentic direction",
           "url": "https://blog.google/products-and-platforms/products/search/search-io-2026/",
           "source_type": "product_direction",
           "rationale": "Design research outputs that preserve direct sources, query scope, and uncertainty rather than only a synthesized answer."
@@ -14010,7 +14248,7 @@
       ],
       "items": [
         {
-          "title": "GPT\u2011Live\u20111 in the API",
+          "title": "GPT‑Live‑1 in the API",
           "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api/",
           "source_type": "product",
           "rationale": "Prototype a Buildn intake agent that captures a brief, reflects the structured summary, then opens a reviewable artifact."
@@ -14088,7 +14326,7 @@
           "rationale": "Add content-credential checks to Buildn media deliverables and client approval records."
         },
         {
-          "title": "AI Search\u2019s agentic direction",
+          "title": "AI Search’s agentic direction",
           "url": "https://blog.google/products-and-platforms/products/search/search-io-2026/",
           "source_type": "product_direction",
           "rationale": "Design research outputs that preserve direct sources, query scope, and uncertainty rather than only a synthesized answer."
@@ -14119,7 +14357,7 @@
           "title": "Cisco AI Defense release line",
           "url": "https://securitydocs.cisco.com/docs/ai-def/user/168305.dita",
           "source_type": "product",
-          "rationale": "Borrow the inventory \u2192 profile \u2192 runtime-event loop for client agent reviews."
+          "rationale": "Borrow the inventory → profile → runtime-event loop for client agent reviews."
         },
         {
           "title": "Muse Secure VM",
@@ -14212,7 +14450,7 @@
       "items": [
         {
           "lane": "agentic-developer-surfaces",
-          "title": "GitHub Copilot weekly releases \u2014 September 21",
+          "title": "GitHub Copilot weekly releases — September 21",
           "url": "https://github.blog/changelog/2026-09-25-github-copilot-weekly-releases-september-21/",
           "source_type": "release",
           "rationale": "The surface area for safe agent operation is moving into ordinary developer tooling."
@@ -14250,7 +14488,7 @@
           "title": "Towards a science of scaling agent systems",
           "url": "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
           "source_type": "research",
-          "rationale": "\u201cMore agents\u201d is not a design principle; task structure should choose the architecture."
+          "rationale": "“More agents” is not a design principle; task structure should choose the architecture."
         },
         {
           "lane": "agent-systems-evals",
@@ -14261,7 +14499,7 @@
         },
         {
           "lane": "agent-systems-evals",
-          "title": "AIRA\u2082: Overcoming Bottlenecks in AI Research Agents",
+          "title": "AIRA₂: Overcoming Bottlenecks in AI Research Agents",
           "url": "https://ai.meta.com/research/publications/aira-overcoming-bottlenecks-in-ai-research-agents/",
           "source_type": "research",
           "rationale": "Throughput, evaluation noise, and rigid operators are separate bottlenecks that compound over long searches."
@@ -14278,7 +14516,7 @@
           "title": "Google Cloud + Wiz: agentic defense",
           "url": "https://cloud.google.com/blog/products/identity-security/next26-redefining-security-for-the-ai-era-with-google-cloud-and-wiz",
           "source_type": "security platform",
-          "rationale": "Agent security is becoming an operating model spanning identity, runtime, code, and response\u2014not a prompt filter."
+          "rationale": "Agent security is becoming an operating model spanning identity, runtime, code, and response—not a prompt filter."
         },
         {
           "lane": "agentic-security-defense",
@@ -14313,7 +14551,7 @@
           "title": "How AI-native companies turn workflows into operating capability",
           "url": "https://openai.com/index/ai-native-company-workflows/",
           "source_type": "operator playbook",
-          "rationale": "The transferable pattern is not \u201cuse an agent\u201d; it is encode a repeatable job with context, permissions, checks, and an owner."
+          "rationale": "The transferable pattern is not “use an agent”; it is encode a repeatable job with context, permissions, checks, and an owner."
         },
         {
           "lane": "ai-native-operator-workflows",
@@ -14363,14 +14601,14 @@
         },
         {
           "lane": "multi-model-orchestration",
-          "title": "GitHub Copilot monthly enterprise roundup \u2014 September 2026",
+          "title": "GitHub Copilot monthly enterprise roundup — September 2026",
           "url": "https://github.com/resources/insights/enterprise-content-roundup-september-26",
           "source_type": "product roundup",
           "rationale": "It places multi-model orchestration alongside agent apps and workflow surfaces."
         },
         {
           "lane": "collaborative-agent-planning",
-          "title": "Chopin \u2014 a real-time multiplayer, agentic planning environment",
+          "title": "Chopin — a real-time multiplayer, agentic planning environment",
           "url": "https://githubnext.com/projects/chopin/",
           "source_type": "research prototype",
           "rationale": "It joins human presence, shared plans, chat, and MCP in one planning surface."
@@ -14499,7 +14737,7 @@
         }
       ],
       "selection_rationale": "Followed fresh October 2 primary signals while rotating toward product surfaces, local AI, and durable infrastructure.",
-      "editorial_thesis": "Today\u2019s strongest signals move the agent conversation from model novelty to product surfaces, programmable review, local boundaries, and durable execution."
+      "editorial_thesis": "Today’s strongest signals move the agent conversation from model novelty to product surfaces, programmable review, local boundaries, and durable execution."
     },
     {
       "date": "2026-10-05",
@@ -14550,7 +14788,7 @@
           "rationale": "Role-based CRA readiness fills a coverage gap with an evidence workflow."
         },
         {
-          "title": "Googlebook\u2019s Built-In Intelligence",
+          "title": "Googlebook’s Built-In Intelligence",
           "url": "https://blog.google/products-and-platforms/devices/googlebook/googlebook-built-in-intelligence/",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -14571,7 +14809,7 @@
           "rationale": "Diversifies beyond software-only agents with local context, physical constraints, and bounded robotics challenges."
         },
         {
-          "title": "FIRST CANOPY 2026\u20132027",
+          "title": "FIRST CANOPY 2026–2027",
           "url": "https://www.firstinspires.org/first-canopy",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -14963,7 +15201,7 @@
         "Northern Trust and Microsoft client onboarding agent",
         "Introducing the Agents API",
         "Gemini 4 Carbon is now available",
-        "Customer.io\u2019s biggest product release: AI Agent and more"
+        "Customer.io’s biggest product release: AI Agent and more"
       ],
       "urls": [
         "https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/",
@@ -15025,7 +15263,7 @@
     {
       "date": "2026-11-13",
       "lane": "agent-execution-economics",
-      "title": "How Agent Anomaly Detection scores on benchmarks we didn\u2019t write",
+      "title": "How Agent Anomaly Detection scores on benchmarks we didn’t write",
       "url": "https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/",
       "source_type": "blog",
       "selection_rationale": "A fresh model release makes multi-model routing and worker/verifier role separation concrete, while a new evaluation highlights the limits of monitoring alone."
@@ -15049,7 +15287,7 @@
     {
       "date": "2026-11-13",
       "lane": "physical-ai-safety",
-      "title": "National Robotics Week \u2014 Latest Physical AI Research",
+      "title": "National Robotics Week — Latest Physical AI Research",
       "url": "https://blogs.nvidia.com/blog/national-robotics-week-2026/",
       "source_type": "blog",
       "selection_rationale": "Robotics is a deliberate coverage-gap rotation, selected for a transferable systems lesson: safety, runtime, and certification evidence must be designed as one stack."
@@ -15207,7 +15445,7 @@
           "rationale": "Concrete fleet-scale coding execution with worktree isolation and staged fan-out."
         }
       ],
-      "selection_rationale": "Rotated away from the prior days\u2019 governance, evidence, context, and multi-model lanes toward current cyber-defense, physical-AI, and operator-surface signals."
+      "selection_rationale": "Rotated away from the prior days’ governance, evidence, context, and multi-model lanes toward current cyber-defense, physical-AI, and operator-surface signals."
     },
     {
       "date": "2026-10-05",
@@ -15258,7 +15496,7 @@
           "rationale": "Role-based CRA readiness fills a coverage gap with an evidence workflow."
         },
         {
-          "title": "Googlebook\u2019s Built-In Intelligence",
+          "title": "Googlebook’s Built-In Intelligence",
           "url": "https://blog.google/products-and-platforms/devices/googlebook/googlebook-built-in-intelligence/",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -15279,7 +15517,7 @@
           "rationale": "Diversifies beyond software-only agents with local context, physical constraints, and bounded robotics challenges."
         },
         {
-          "title": "FIRST CANOPY 2026\u20132027",
+          "title": "FIRST CANOPY 2026–2027",
           "url": "https://www.firstinspires.org/first-canopy",
           "source_type": "product",
           "lane": "on-device-physical-systems",
@@ -15630,7 +15868,7 @@
         {
           "date": "2026-11-09",
           "lane": "local-first-open-tools",
-          "title": "Omnara \u2014 open-source alternative to Claude Managed Agents",
+          "title": "Omnara — open-source alternative to Claude Managed Agents",
           "url": "https://news.ycombinator.com/item?id=50183892",
           "source_type": "news",
           "rationale": "A current open-source agent harness lead centered on self-hosted execution and model choice."
@@ -15682,7 +15920,7 @@
         "Northern Trust and Microsoft client onboarding agent",
         "Introducing the Agents API",
         "Gemini 4 Carbon is now available",
-        "Customer.io\u2019s biggest product release: AI Agent and more"
+        "Customer.io’s biggest product release: AI Agent and more"
       ],
       "urls": [
         "https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/",
@@ -15709,7 +15947,7 @@
         "Copilot automations",
         "The Sleep Framework: Continual Learning for LLMs",
         "ReasoningBank: Enabling agents to learn from experience",
-        "Don\u2019t Just Trust Your Memory",
+        "Don’t Just Trust Your Memory",
         "Continual Learning Exam",
         "AgentCL: Toward Rigorous Evaluation of Continual Learning",
         "SI Agent Standards Initiative",
@@ -15817,7 +16055,7 @@
           "rationale": "Signals defensive cyber agents entering bounded operational workflows."
         }
       ],
-      "selection_rationale": "Rotated away from yesterday\u2019s GitHub-heavy and open-browser coverage toward accountable research operations, runtime sovereignty, embodied evaluation, and delegated security.",
+      "selection_rationale": "Rotated away from yesterday’s GitHub-heavy and open-browser coverage toward accountable research operations, runtime sovereignty, embodied evaluation, and delegated security.",
       "editorial_thesis": "Useful agent autonomy is bounded by task shape, runtime controls, and independent verification."
     }
   ],
@@ -15898,7 +16136,7 @@
       },
       {
         "lane": "developer-infrastructure",
-        "title": "Self-Host Weekly \u2014 20 November 2026",
+        "title": "Self-Host Weekly — 20 November 2026",
         "url": "https://selfh.st/weekly/2026-11-20/",
         "source_type": "news",
         "rationale": "Shows API, licensing, and security continuity risks in self-hosting."
