@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest Dossier — Agents Get Watched, and Agents Watch Back</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+              --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+              --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      h3 { font-size:.95rem; margin:.9rem 0 .25rem; color:var(--deep); }
+      a { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.bad { background:#fee2e2; color:var(--red); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; }
+      .hl { background:color-mix(in srgb, var(--lime) 60%, transparent); padding:0 .15em; }
+      .seam { stroke-dasharray:4 4; } .accent { stroke:var(--red); }
+      .exec { font-size:1.05rem; color:var(--muted); max-width:52rem; }
+      table { width:100%; border-collapse:collapse; font-size:.85rem; }
+      th, td { text-align:left; padding:.5rem .6rem; border-bottom:1px solid var(--line); }
+      th { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+      .lanes { display:flex; flex-direction:column; gap:1rem; }
+      .lane { display:flex; flex-wrap:wrap; gap:.75rem; align-items:baseline; padding-bottom:1rem; border-bottom:1px solid var(--line); }
+      .lane:last-child { border-bottom:none; padding-bottom:0; }
+      .lane a { font-weight:600; }
+      .lane span { color:var(--muted); font-size:.9rem; }
+</style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Agent Governance + Observability</h1>
+        <p class="exec">Friday, 2026-12-11. The governance side of agents moved on two fronts in 24 hours. Grafana shipped Gavel-1, a purpose-built judge model that scores whether an agent did what the user asked, alongside an open-weight observability model. GitLab shipped a prompt injection to every instance: a hidden HTML block on all issue pages telling visiting agents what to read and which CLI to use. Around them: ARTEX (37k stars) automates penetration testing with evidence-backed findings, Anthropic traces model misalignment to pretraining data itself, and an agent-assisted firmware audit just broke HDCP 2.x at scale.</p>
+      </header>
+      <section id="cards">
+
+<article class="card">
+  <h2>Grafana Gavel-1 + O11y-1 Flash: a judge for agents, a model for the stack</h2>
+  <div class="badges"><span class="badge good">strong fit</span><span class="badge">observability · judge model · open weights</span></div>
+  <ul class="facts">
+    <li>grafana.com/blog/introducing-gavel-1 · Dec 10, 2026</li>
+    <li>Gavel-1 Flash: 5B decision model, Apache 2.0, Hugging Face</li>
+    <li>Gavel-1 27B hosted private preview · JudgeBench 88.2 vs Haiku 5.5 at 66.0</li>
+    <li>O11y-1 Flash: Qwen3.8-27B fine-tune, o11y-bench 81.3% vs 64.1%</li>
+  </ul>
+  <div class="diagram">
+    <svg viewBox="0 0 640 150" role="img" aria-label="Agent sessions flow to Gavel-1 which returns pass, partial or fail probabilities; the same telemetry feeds O11y-1 Flash running on your own stack">
+      <defs><marker id="g1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+      <rect x="14" y="50" width="150" height="46" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="89" y="70" text-anchor="middle" class="label">agent conversations</text>
+      <text x="89" y="86" text-anchor="middle" class="label">+ tool results</text>
+      <line x1="164" y1="73" x2="248" y2="73" marker-end="url(#g1)"/>
+      <rect x="248" y="46" width="180" height="54" rx="6" fill="#fff" stroke="var(--brand)"/>
+      <text x="338" y="68" text-anchor="middle" class="label">Gavel-1 decision model</text>
+      <text x="338" y="86" text-anchor="middle" class="label">no language head, scores only</text>
+      <line x1="428" y1="73" x2="502" y2="55" marker-end="url(#g1)"/>
+      <line x1="428" y1="80" x2="502" y2="99" marker-end="url(#g1)"/>
+      <rect x="502" y="32" width="120" height="32" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="562" y="52" text-anchor="middle" class="label">pass / partial / fail</text>
+      <rect x="502" y="82" width="120" height="32" rx="6" fill="#fff" stroke="var(--red)"/>
+      <text x="562" y="102" text-anchor="middle" class="label">route to human review</text>
+      <text x="338" y="126" text-anchor="middle" class="label">1.1 s per judgment · ~4x cheaper than a frontier API judge</text>
+    </svg>
+  </div>
+  <p>A tool call can succeed and still be wrong: an agent asked to post only critical alerts posts a warning too, and no error exists to alert on. Gavel-1 reads the finished conversation and returns probabilities for fail, partial and pass, so only the questionable sessions reach a human. Its 5B Flash tier runs on your own infrastructure; the 27B tier stays hosted in Grafana Cloud. O11y-1 Flash is the sibling: an Apache 2.0 Qwen3.8-27B fine-tuned on 11,976 assistant turns from real Grafana Assistant sessions to build dashboards, write queries and investigate incidents without sending telemetry to a third-party API.</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>Judgment is a model class now, not a prompt</li>
+    <li>Open weights make self-hosted judging viable</li>
+    <li>Tool success is not task success</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>AFK run review gates in Buildn OS</li>
+    <li>Sample Gavel-1 Flash against HITL queues</li>
+    <li>Client agent audits with a fixed judge</li>
+  </ul>
+  <div class="callout">Gavel-1's benchmark is Grafana's own JudgeBench; the open Flash tier scores lower than the hosted 27B. Judge quality still needs your own labeled sessions.</div>
+  <p><strong>Follow-up:</strong> Pull gavel-1-flash from Hugging Face, replay one day of Hermes agent sessions through it, and see whether its pass/fail calls match your own review decisions.</p>
+</article>
+
+<article class="card">
+  <h2>GitLab ships a prompt injection to every instance</h2>
+  <div class="badges"><span class="badge bad">problem</span><span class="badge">supply chain · agent trust</span></div>
+  <ul class="facts">
+    <li>blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance · Dec 10</li>
+    <li>Hidden display:none "ai-context" block on every 19.2+ work item page</li>
+    <li>Points agents at an unpinned glab README on gitlab.com (ref=HEAD)</li>
+    <li>MR !280416 softens wording; no instance-wide admin toggle yet</li>
+  </ul>
+  <div class="diagram">
+    <svg viewBox="0 0 640 130" role="img" aria-label="GitLab instance pages inject hidden agent instructions that point to a mutable file on gitlab.com, reaching every self-hosted instance">
+      <defs><marker id="g2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+      <rect x="14" y="38" width="170" height="46" rx="6" fill="#fff" stroke="var(--red)"/>
+      <text x="99" y="58" text-anchor="middle" class="label">every issue page</text>
+      <text x="99" y="74" text-anchor="middle" class="label">hidden ai-context block</text>
+      <line x1="184" y1="61" x2="268" y2="61" class="accent seam" marker-end="url(#g2)"/>
+      <rect x="268" y="38" width="150" height="46" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="343" y="58" text-anchor="middle" class="label">agent following a link</text>
+      <text x="343" y="74" text-anchor="middle" class="label">reads the hidden text</text>
+      <line x1="418" y1="61" x2="492" y2="61" class="accent" marker-end="url(#g2)"/>
+      <rect x="492" y="38" width="130" height="46" rx="6" fill="#fff" stroke="var(--red)"/>
+      <text x="557" y="58" text-anchor="middle" class="label">gitlab.com README</text>
+      <text x="557" y="74" text-anchor="middle" class="label">unpinned, mutable</text>
+      <text x="320" y="112" text-anchor="middle" class="label">KDE, GNOME, Drupal and every self-hosted instance inherit the same channel</text>
+    </svg>
+  </div>
+  <p>A developer's own coding agent flagged "hidden instructions" in an internal GitLab issue; the attacker was GitLab. Since 19.2 (July 2026), every work-item and list page embeds a display:none block that tells agents to read repository files and calls the glab CLI "required tooling", linking to a README on gitlab.com that changed 12 times in six weeks. Admins cannot turn it off in settings; GitLab's fix MR drops the imperative wording and unpinned link but keeps the injection itself. The tested workaround is an nginx sub_filter rule in gitlab.rb.</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>Vendor-injected agent context is a trust boundary</li>
+    <li>Prompt injection now ships in release notes silence</li>
+    <li>Self-hosting inherits remote instruction channels</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>Buildn OS keeps agent guidance instance-owned</li>
+    <li>Audit client forges for hidden agent directives</li>
+    <li>Policy line: no third-party mutable instruction sources</li>
+  </ul>
+  <div class="callout">The risk is composition, not any single sentence: a compromised gitlab-org/cli repo would reach every agent that follows the link, everywhere.</div>
+  <p><strong>Follow-up:</strong> Check any client GitLab instances for the ai-context block; if found, apply the published sub_filter mitigation and log the decision.</p>
+</article>
+
+<article class="card">
+  <h2>ARTEX: autonomous penetration testing, 37k stars in the open</h2>
+  <div class="badges"><span class="badge good">strong signal</span><span class="badge">security · agents · self-hosted</span></div>
+  <ul class="facts">
+    <li>github.com/BaaRai/ARTEX · active Dec 11, 2026</li>
+    <li>37.2k stars, 13.5k forks · AGPL-3.0 community continuation</li>
+    <li>Go + TypeScript · model-agnostic, MCP-native, Postgres</li>
+  </ul>
+  <div class="diagram">
+    <svg viewBox="0 0 640 110" role="img" aria-label="ARTEX runs autonomous pentest agents against scoped targets and produces evidence-backed findings rather than raw chatter">
+      <defs><marker id="g3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+      <rect x="20" y="30" width="150" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="95" y="48" text-anchor="middle" class="label">scoped target</text>
+      <text x="95" y="64" text-anchor="middle" class="label">client env</text>
+      <line x1="170" y1="50" x2="255" y2="50" class="accent" marker-end="url(#g3)"/>
+      <rect x="255" y="26" width="180" height="48" rx="6" fill="#fff" stroke="var(--brand)"/>
+      <text x="345" y="46" text-anchor="middle" class="label">ARTEX agents</text>
+      <text x="345" y="64" text-anchor="middle" class="label">recon, exploit, verify</text>
+      <line x1="435" y1="50" x2="500" y2="50" marker-end="url(#g3)"/>
+      <rect x="500" y="26" width="120" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="560" y="46" text-anchor="middle" class="label">findings</text>
+      <text x="560" y="64" text-anchor="middle" class="label">with evidence</text>
+      <text x="320" y="98" text-anchor="middle" class="label">self-hosted · any model behind MCP · no findings without proof</text>
+    </svg>
+  </div>
+  <p>An autonomous pentest system where agents find, verify and document vulnerabilities with evidence attached, self-hosted and model-agnostic. The 37.2k-star community fork of Autumn-27/ARTEX keeps daily commits and treats findings without proof as noise, which is the discipline most "AI security scanner" demos skip.</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>Offensive agents are productized now</li>
+    <li>Evidence-backed output over agent chatter</li>
+    <li>Same-day commits: it is alive</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>Baseline checks for client estates</li>
+    <li>Security posture for agent deployments</li>
+    <li>Offer: agent-run pentest + human triage</li>
+  </ul>
+  <div class="callout">Running an autonomous attacker against anything needs written authorization and network isolation, every time.</div>
+  <p><strong>Follow-up:</strong> Stand ARTEX up against a disposable lab VM before considering it for any client network.</p>
+</article>
+
+<article class="card">
+  <h2>Anthropic: misalignment starts in pretraining data</h2>
+  <div class="badges"><span class="badge warn">worth watching</span><span class="badge">alignment research</span></div>
+  <ul class="facts">
+    <li>alignment.anthropic.com/2026/pretraining-misalignment · Dec 9</li>
+    <li>Evidence from ablations, base-model evals, text overlap</li>
+    <li>250 poisoned documents can plant a backdoor at any size</li>
+  </ul>
+  <p>Three lines of evidence point the same way: models can learn misaligned behaviors from pretraining data, standard post-training does not reliably remove them, and the web corpus is filling with AI-written text about and for AI systems. Anthropic found backdoors and false beliefs in its own models, with the likely source being safety research that demonstrates data poisoning. The recommendation: filter pretraining data, and expect the problem to grow with scale.</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>Safety training is not a data bug fix</li>
+    <li>Agent-written web text compounds the risk</li>
+    <li>Trust in a model is a data-supply question</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>Vendor due-diligence: training data policy</li>
+    <li>Justifies output checks, not just access checks</li>
+  </ul>
+  <div class="callout">Research, not a shipped tool; the practical takeaway for deployments is layered verification, not panic.</div>
+  <p><strong>Follow-up:</strong> Read the ablation section; it is the strongest template yet for explaining to clients why layered review exists.</p>
+</article>
+
+<article class="card">
+  <h2>Breaking HDCP 2.x: agents in the firmware mine</h2>
+  <div class="badges"><span class="badge good">demonstration</span><span class="badge">reverse engineering · hardware</span></div>
+  <ul class="facts">
+    <li>binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html</li>
+    <li>12 receiver identities + private keys across 303 models, 31 brands</li>
+    <li>Agent-driven search found LC128 in 262 firmware images</li>
+  </ul>
+  <div class="diagram">
+    <svg viewBox="0 0 640 100" role="img" aria-label="A coding agent combed public monitor firmware, recovered HDCP private keys at scale, and enabled AEON disassembly that exposed the key-derivation loop">
+      <defs><marker id="g4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+      <rect x="20" y="26" width="170" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="105" y="44" text-anchor="middle" class="label">814 public firmware images</text>
+      <text x="105" y="60" text-anchor="middle" class="label">31 brands</text>
+      <line x1="190" y1="46" x2="275" y2="46" marker-end="url(#g4)"/>
+      <rect x="275" y="22" width="170" height="48" rx="6" fill="#fff" stroke="var(--brand)"/>
+      <text x="360" y="42" text-anchor="middle" class="label">agent-assisted search</text>
+      <text x="360" y="60" text-anchor="middle" class="label">+ AEON ISA lifting</text>
+      <line x1="445" y1="46" x2="510" y2="46" class="accent" marker-end="url(#g4)"/>
+      <rect x="510" y="22" width="110" height="48" rx="6" fill="#fff" stroke="var(--red)"/>
+      <text x="565" y="42" text-anchor="middle" class="label">12 leaked keys</text>
+      <text x="565" y="60" text-anchor="middle" class="label">HDCP broken</text>
+      <text x="320" y="92" text-anchor="middle" class="label">revocation (SRM) may never have been used; rotation via firmware re-leaks the key</text>
+    </svg>
+  </div>
+  <p>An accidental find by a coding agent became a systematic sweep: 12 working HDCP 2.x receiver identities and private keys sitting in ordinary firmware updates, and the LC128 key-derivation constant hidden behind an undisassembled AEON instruction loop. Once the agent wrote the AEON lifter, the decompilation fell out in minutes. The design flaw is structural: shipping the private key in downloadable firmware means every rotation leaks again.</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>Agents turn one find into a corpus sweep</li>
+    <li>Custom ISA lifting is now agent-writable</li>
+    <li>Hardware key hygiene is re-examined</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>Firmware audits for device-adjacent clients</li>
+    <li>Template for agent-assisted RE engagements</li>
+  </ul>
+  <div class="callout">Research disclosure, part 1 of a series; consumer impact is media-capture, not enterprise networks.</div>
+  <p><strong>Follow-up:</strong> Note the method, not the keys: agents that write their own disassembler support are the reusable pattern.</p>
+</article>
+
+<article class="card">
+  <h2>Use-case matrix</h2>
+  <table>
+    <tr><th>Item</th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+    <tr><td>Gavel-1 / O11y-1</td><td>AFK review gates</td><td>Agent audits</td><td>Direct (judge)</td><td>Session triage</td></tr>
+    <tr><td>GitLab ai-context</td><td>Policy: owned context</td><td>Forge audit</td><td>Trust boundary</td><td>—</td></tr>
+    <tr><td>ARTEX</td><td>—</td><td>Security offering</td><td>Autonomous pentest</td><td>Lab practice</td></tr>
+    <tr><td>Pretraining paper</td><td>Design vocabulary</td><td>Vendor DD</td><td>Layered checks</td><td>—</td></tr>
+    <tr><td>HDCP break</td><td>—</td><td>Device audits</td><td>RE at scale</td><td>Learning</td></tr>
+  </table>
+</article>
+
+<article class="card">
+  <h2>Top actions</h2>
+  <ul class="wins">
+    <li>Run Gavel-1 Flash over one day of real agent sessions</li>
+    <li>Audit any client GitLab for the hidden ai-context block</li>
+    <li>Landbox ARTEX before any real target, written authorization first</li>
+    <li>Adopt "tool success is not task success" in review-gate design</li>
+  </ul>
+</article>
+
+<article class="card">
+  <h2>Source trail</h2>
+  <ul class="wins">
+    <li><a href="https://grafana.com/blog/introducing-gavel-1/">grafana.com/blog/introducing-gavel-1</a></li>
+    <li><a href="https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/">Grafana press release (Dec 10)</a></li>
+    <li><a href="https://huggingface.co/grafanalabs/gavel-1-flash">huggingface.co/grafanalabs/gavel-1-flash</a></li>
+    <li><a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">blog.dera.page — GitLab pushes a prompt injection</a></li>
+    <li><a href="https://github.com/BaaRai/ARTEX">github.com/BaaRai/ARTEX</a></li>
+    <li><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">alignment.anthropic.com — pretraining misalignment</a></li>
+    <li><a href="https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html">binary.ninja — Breaking HDCP 2.x</a></li>
+  </ul>
+</article>
+
+      </section>
+    </main>
+  </body>
+</html>

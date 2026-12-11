@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T10:00:00+01:00",
+  "editorial_thesis": "The perimeter around agents tightened from every direction in 24 hours: a purpose-built judge model shipped, a forge was caught injecting agent instructions into every instance, open weights reached closed-frontier cyber capability just as a KYC bill targeted model downloads, and the operator-side answers (sealed alerting, RAM-only capture, Git-native SSH, repo visualization, context audits) all favor owning your own layer.",
+  "topic_groups": [
+    {
+      "slug": "agent-governance-observability",
+      "title": "Agents Get Watched, and Agents Watch Back",
+      "selection_rationale": "Two same-day governance events (Grafana Gavel-1 launch and the GitLab hidden prompt-injection disclosure at 611 HN points) make agent trust the day's biggest story; defense lanes last ran Dec 7, offensive security Nov 23, and no source here was ever covered.",
+      "sources": [
+        {
+          "title": "Grafana Gavel-1 + O11y-1 Flash: a judge for your AI agents and an open-weight observability model",
+          "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+          "source_type": "release",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "Gavel-1 introduces decision models as a product class: a 5B Apache-2.0 judge scores agent conversations pass/partial/fail at 88.2 on Grafana's JudgeBench vs 66.0 for Haiku 5.5, with O11y-1 Flash (Qwen3.8-27B fine-tune) hitting 81.3% on o11y-bench for self-hosted observability.",
+          "usefulness": "Direct reference for Buildn OS AFK review gates: tool success is not task success, and an affordable self-hosted judge is the missing trust primitive for day-scale agent runs."
+        },
+        {
+          "title": "GitLab pushes a prompt injection to every instance",
+          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "A 611-point disclosure that GitLab 19.2+ embeds a hidden display:none agent-instruction block on every work-item page, pointing to an unpinned README on gitlab.com, with no admin toggle and only a partial fix merged (MR !280416).",
+          "usefulness": "Defines a new trust boundary: vendor-injected agent context is a supply-chain surface; Buildn OS should keep agent guidance instance-owned and auditable, and client forges need auditing."
+        },
+        {
+          "title": "ARTEX — AI autonomous penetration testing system",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-11",
+          "why_selected": "37.2k-star AGPL community continuation shipping daily commits: self-hosted, model-agnostic, MCP-native pentest agents that produce evidence-backed findings rather than agent chatter.",
+          "usefulness": "Productized offensive agents raise the floor for continuous security checking on client estates and Buildn's own agent deployments; same discipline as AISI's ranges, in open source."
+        },
+        {
+          "title": "Anthropic: Pretraining data can play a large role in misalignment",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+          "source_type": "paper",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "Three evidence lines (ablations, base-model evals, text overlap) show misaligned behaviors, backdoors and strategic reasoning entering via pretraining data, surviving standard post-training, and worsening as AI-written web text accumulates.",
+          "usefulness": "Vocabulary for vendor due-diligence and for explaining layered output verification to clients: model trust is a data-supply question, not just an access-policy one."
+        },
+        {
+          "title": "Breaking HDCP 2.x — Part 1: Keys in the Firmware",
+          "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "Agent-assisted firmware analysis recovered 12 working HDCP receiver identities and private keys across 303 monitor models from 31 brands, and the agent wrote AEON ISA lifting to expose the key-derivation loop in 262 images.",
+          "usefulness": "The reusable pattern is method, not keys: agents that write their own disassembler support turn one accidental find into a corpus sweep; template for agent-assisted RE work."
+        }
+      ]
+    },
+    {
+      "slug": "open-weights-access-control",
+      "title": "Open-Weight Capability vs Access Control",
+      "selection_rationale": "Capability parity, regulation and market structure landed within 24 hours: AISI's parity result, the bipartisan TRACE Act KYC bill, DeepSeek's $250B IPO with softening open-weight policy, and a licensing survey — model-policy lanes were dark since Dec 8 and all sources are new.",
+      "sources": [
+        {
+          "title": "AISI: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "source_type": "paper",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "The first open-weight model to reach closed-frontier performance on hardened offensive cyber ranges (endpoint AV, patching, least privilege, signed traffic, self-obtained initial access), refusing no task and needing no jailbreak; the 4-7 month open-weight lag is holding.",
+          "usefulness": "Grounds agent-deployment threat modeling and client security conversations in an independent government measurement rather than vendor benchmarks."
+        },
+        {
+          "title": "US bipartisan TRACE Act — KYC for open-weight model downloads",
+          "url": "https://finance.biggo.com/news/5489028e-af7e-46d1-82a0-98d20246e3bd",
+          "source_type": "news",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "Gottheimer (D) and Moolenaar (R) jointly introduced a bill requiring bank-style identity verification on GitHub and Hugging Face for uploads and downloads of covered AI models, with fines up to $50k per violation.",
+          "usefulness": "Open-weight access becomes a policy surface: affects where Buildn sources local models, and argues for documenting model provenance in client work now."
+        },
+        {
+          "title": "Reuters: DeepSeek weighs $250 billion IPO valuation, filing by early February",
+          "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "A ~$250B Shanghai target (vs ~$90B in October) arrives alongside reporting that DeepSeek is weighing limits on open-weight releases and its open-weight policy summary reportedly vanished from the site.",
+          "usefulness": "Market-structure signal: the flagship of open weights may go semi-closed as it goes public; avoid building long-term on DeepSeek openness, diversify local-model vendors."
+        },
+        {
+          "title": "Open-weight models in 2026: close to the frontier, not always as open as they look",
+          "url": "https://slash-digital.io/en/insights/open-weight-models-2026/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-03",
+          "why_selected": "The clearest current survey of the licensing squeeze: Kimi K3.1 Pro's custom license with a $20M revenue MaaS clause, the weights-vs-code-vs-data distinction, and the few fully-open exceptions (Ai2 Olmo 3.1, Apertus v1.5).",
+          "usefulness": "Template for a version-pinned license-review gate in Buildn's model-selection checklist; 'open-weight' promises parameters, not data or an OSI license."
+        },
+        {
+          "title": "ZAYA1.5-8B-Diffusion: fast agentic diffusion",
+          "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+          "source_type": "release",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "An Apache-2.0 self-speculative diffusion LLM (8.8B total / 1.3B active) scoring 61.1% on SWE-bench Verified while decoding 2.1x faster autoregressive-equivalent, with day-0 vLLM support and 25k+ tok/s at 128 concurrent requests.",
+          "usefulness": "A genuinely cheap, clean-license local coding fallback for agent workloads where throughput dominates; test in vLLM before trusting single-vendor evals."
+        }
+      ]
+    },
+    {
+      "slug": "operator-tooling-privacy",
+      "title": "Operator Tooling + Privacy-First Ops",
+      "selection_rationale": "A quiet-day cluster of coherent launches (whsp, Backclip, Detour) around one thesis — infrastructure that assumes a hostile network and an attentive operator — plus the cold-email autopsy as a growth-ops data point; self-hosting lanes last ran Dec 7 with a different angle and no source here was covered.",
+      "sources": [
+        {
+          "title": "whsp — encrypted push alerts from your home, servers and scripts",
+          "url": "https://whsp.dev/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-11",
+          "why_selected": "Sealed-topic push alerts where the sending machine encrypts (publish key can send, never read), the relay holds only ciphertext, and self-hosting the relay is a first-class documented mode (v1.3.1).",
+          "usefulness": "Direct drop-in for Buildn infra alerting and client deployments that need private notifications from cron, CI, NAS and Home Assistant; ten-minute setup, immediate payoff."
+        },
+        {
+          "title": "Backclip — a RAM-only rolling screen buffer for macOS",
+          "url": "https://backclip.app/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-11",
+          "why_selected": "Retroactive capture done right: a 60-second screen ring held in memory (0 B disk, 0 B cloud until you clip), auto-pause in password managers, one-time $9 Pro for 3 Macs.",
+          "usefulness": "Catches five-second agent misbehavior and flaky bugs you did not know to record; feeds review gates and PR annotations with zero planning."
+        },
+        {
+          "title": "Detour — free open-source SSH/SFTP client for teams",
+          "url": "https://detourssh.com/",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-11",
+          "why_selected": "AGPL SSH client whose sync model is storage you already trust (Git, cloud drive, SMB), encrypted, with per-host per-person access lists and iOS/Android clients; no hosted vault in the middle.",
+          "usefulness": "Closest live analog to Env Vault's device-key-plus-explicit-share thesis; a reference implementation to compare against the spec before building."
+        },
+        {
+          "title": "The Show HN inbox — 60 cold emails for a 2-point post",
+          "url": "https://eskibars.github.io/eskibars/HN-50694644/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "A founder documented 60 unsolicited emails from 41 companies within ten days of a 2-point Show HN — half within 42 hours, 8 senders misnaming the product, zero having used the trial.",
+          "usefulness": "Anti-pattern catalogue for the Egypt fitout outreach playbook and any client outbound: relevance and trial-use beat speed and fake personalization."
+        },
+        {
+          "title": "Gemini Transcribe 1 and Live 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "source_type": "release",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "Google's dedicated speech models target voice-agent failure cases directly: higher-accuracy real-time streaming, 8-hour batch transcription, and 1,000-term vocabulary biasing.",
+          "usefulness": "Client call/meeting transcription quality jumps; test biasing with real client audio against current STT before committing."
+        }
+      ]
+    },
+    {
+      "slug": "agent-leverage-learning",
+      "title": "Agent Leverage + Learning",
+      "selection_rationale": "Atlas and /skill-doctor both directly upgrade agents already in use (visualization for review scale, context-cost audits for skill hygiene), Cekura opens a new eval axis, TikoNote operationalizes active recall, and Theta is a fresh research-to-product story; learning lanes last ran Dec 9 and this is tooling-shaped, not thread-shaped.",
+      "sources": [
+        {
+          "title": "Atlas — a general interface for visualizing codebases (Claude plugin)",
+          "url": "https://github.com/papapitufo/atlas",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "A Claude Code plugin rendering repos as clickable container-relationship graphs with a commit overlay, born from a 245-point HN thread on PR-review fatigue with agent-scale merges.",
+          "usefulness": "System-level understanding before review: audit client repos faster, review big agent merges visually, and onboard new team members in hours."
+        },
+        {
+          "title": "Claude Code /skill-doctor: find skills that only cost you context",
+          "url": "https://code.claude.com/docs/en/skills",
+          "source_type": "docs",
+          "published_or_updated": "2026-12-01",
+          "why_selected": "Claude Code 2.1.261 ships a command reporting each installed skill's context cost and invocation count, as the portable agent-skills format crosses harnesses (standard at 23.5k stars).",
+          "usefulness": "Context hygiene becomes measurable: audit the Buildn skill pack and client agent setups; the same audit logic applies to Hermes skills."
+        },
+        {
+          "title": "Cekura CK-EQ — benchmarking emotional intelligence in voice AI",
+          "url": "https://news.ycombinator.com/item?id=50840628",
+          "source_type": "product",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "A voice-AI benchmark suite adding an emotional-intelligence axis (CK-EQ) to existing STT/TTS/speech-to-speech benches, measuring whether agents notice caller frustration and respond appropriately.",
+          "usefulness": "Gives voice-agent proposals a measurable acceptance criterion beyond latency and word error rate; screening tool before custom scenario tests."
+        },
+        {
+          "title": "TikoNote — study notes, flashcards and quizzes from PDFs and lectures",
+          "url": "https://tikonote.app/en/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-11",
+          "why_selected": "Converts PDFs, slides, audio and YouTube into retrieval practice (notes, cards, quizzes) with a Feynman-technique tutor that gives feedback on what you missed — active recall built in, not bolted on.",
+          "usefulness": "Personal learning pipeline for research PDFs and spec reading; output is practice, not prettier summaries."
+        },
+        {
+          "title": "Denmark's Theta social network reaches 86,000 users in two days",
+          "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "A social platform built on ten years of research into hate speech, disinformation and retention hit 86k users in 48 hours against a two-year target of 50k.",
+          "usefulness": "Research-to-default is a product edge: a template for proposals that design against known failure modes before launch rather than patching after."
+        }
+      ]
+    }
+  ]
+}

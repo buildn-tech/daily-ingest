@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest Overview — 2026-12-11</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+              --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+              --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      h3 { font-size:.95rem; margin:.9rem 0 .25rem; color:var(--deep); }
+      a { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.bad { background:#fee2e2; color:var(--red); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; }
+      .hl { background:color-mix(in srgb, var(--lime) 60%, transparent); padding:0 .15em; }
+      .seam { stroke-dasharray:4 4; } .accent { stroke:var(--red); }
+      .exec { font-size:1.05rem; color:var(--muted); max-width:52rem; }
+      table { width:100%; border-collapse:collapse; font-size:.85rem; }
+      th, td { text-align:left; padding:.5rem .6rem; border-bottom:1px solid var(--line); }
+      th { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+      .lanes { display:flex; flex-direction:column; gap:1rem; }
+      .lane { display:flex; flex-wrap:wrap; gap:.75rem; align-items:baseline; padding-bottom:1rem; border-bottom:1px solid var(--line); }
+      .lane:last-child { border-bottom:none; padding-bottom:0; }
+      .lane a { font-weight:600; }
+      .lane span { color:var(--muted); font-size:.9rem; }
+</style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Overview — Friday, 2026-12-11</h1>
+        <p class="exec">Yesterday agents got the desktop; today the perimeter closed around them. Grafana shipped a judge model that scores whether an agent did what the user asked, hours after GitLab was caught shipping a hidden prompt injection to every instance. Open weights crossed a capability line on hardened cyber ranges just as a US bill proposed KYC for model downloads, and DeepSeek weighed going public against going closed. In quieter corners: sealed-topic alerting, RAM-only screen capture, Git-native SSH sharing, repo visualization, and a context-cost audit for installed skills. Four lanes, all first-seen in the archive.</p>
+      </header>
+      <section id="cards">
+
+<article class="card">
+  <h2>Lane selection rationale</h2>
+  <div class="badges"><span class="badge spec">editorial</span></div>
+  <ul class="wins">
+    <li>Agent governance + observability: two same-day governance events (Gavel-1 launch, GitLab injection disclosure, 611 pts); security lanes last ran as defense Dec 7, offense was Nov 23.</li>
+    <li>Open-weights access control: AISI capability-parity result + TRACE Act KYC bill + DeepSeek IPO clustering within 24 h; model-policy lanes dark since Dec 8's context portability.</li>
+    <li>Operator tooling + privacy: coherent niche of quiet-day launches (whsp, Backclip, Detour); self-hosting lanes last ran Dec 7 with a patch-radar angle, this is new-tooling angle.</li>
+    <li>Agent leverage + learning: Atlas and /skill-doctor both directly upgrade agents already in use; learning lanes last ran Dec 9 and this is tooling-shaped, not thread-shaped.</li>
+    <li>All 22 sources are first-seen in the coverage ledger; nothing repeats Dec 7-10 lanes or sources.</li>
+  </ul>
+  <div class="diagram">
+    <svg viewBox="0 0 640 180" role="img" aria-label="Four lanes converge on the perimeter tightening around agents: judged, injected-into, KYC-gated, and the operator tools and leverage that remain in your control">
+      <defs><marker id="ov1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+      <rect x="10" y="10" width="230" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="125" y="28" text-anchor="middle" class="label">governance: judges + injections</text>
+      <rect x="10" y="46" width="230" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="125" y="64" text-anchor="middle" class="label">open weights: parity + KYC</text>
+      <rect x="10" y="82" width="230" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="125" y="100" text-anchor="middle" class="label">operator privacy-first tooling</text>
+      <rect x="10" y="118" width="230" height="28" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="125" y="136" text-anchor="middle" class="label">leverage on agents in use</text>
+      <rect x="10" y="154" width="230" height="20" rx="6" fill="#fff" stroke="var(--red)"/>
+      <text x="125" y="168" text-anchor="middle" class="label">offense goes downloadable</text>
+      <line x1="240" y1="24" x2="380" y2="70" stroke="#94a3b8" marker-end="url(#ov1)"/>
+      <line x1="240" y1="60" x2="380" y2="85" stroke="#94a3b8" marker-end="url(#ov1)"/>
+      <line x1="240" y1="96" x2="380" y2="100" stroke="#94a3b8" marker-end="url(#ov1)"/>
+      <line x1="240" y1="132" x2="380" y2="115" stroke="#94a3b8" marker-end="url(#ov1)"/>
+      <line x1="240" y1="164" x2="380" y2="130" class="accent" stroke="var(--red)" marker-end="url(#ov1)"/>
+      <rect x="380" y="72" width="150" height="50" rx="8" fill="#fff" stroke="var(--brand)"/>
+      <text x="455" y="93" text-anchor="middle" class="label">the agent perimeter</text>
+      <text x="455" y="109" text-anchor="middle" class="label">tightens on all sides</text>
+      <line x1="530" y1="97" x2="575" y2="97" stroke="#94a3b8" marker-end="url(#ov1)"/>
+      <rect x="575" y="72" width="55" height="50" rx="8" fill="#fff" stroke="#cbd5e1"/>
+      <text x="602" y="93" text-anchor="middle" class="label">Buildn</text>
+      <text x="602" y="109" text-anchor="middle" class="label">OS</text>
+    </svg>
+  </div>
+</article>
+
+<article class="card">
+  <h2>Today's lanes</h2>
+  <div class="lanes">
+    <div class="lane"><a href="agent-governance-observability.html">Agents Get Watched, and Agents Watch Back</a><span>Gavel-1, GitLab hidden prompt injection, ARTEX, pretraining misalignment, HDCP break</span></div>
+    <div class="lane"><a href="open-weights-access-control.html">Open-Weight Capability vs Access Control</a><span>AISI Kimi cyber ranges, TRACE Act KYC, DeepSeek IPO, licensing squeeze, ZAYA1.5</span></div>
+    <div class="lane"><a href="operator-tooling-privacy.html">Operator Tooling + Privacy-First Ops</a><span>whsp, Backclip, Detour, Show HN cold-email autopsy, Gemini Transcribe 1</span></div>
+    <div class="lane"><a href="agent-leverage-learning.html">Agent Leverage + Learning</a><span>Atlas, /skill-doctor, Cekura CK-EQ, TikoNote, Theta social network</span></div>
+  </div>
+</article>
+
+<article class="card">
+  <h2>All-lanes top three</h2>
+  <ul class="wins">
+    <li><strong>Grafana Gavel-1</strong> — a 5B open-weight decision model that judges whether an agent did what the user asked, beating Haiku 5.5 as a judge at 88.2 vs 66.0 on its benchmark and ~4x cheaper; self-hostable judgment is the missing piece for AFK agent trust.</li>
+    <li><strong>AISI: Kimi K3.1 Pro = Claude Mythos 5 on cyber ranges</strong> — the first open-weight model to reach closed-frontier offensive capability on hardened ranges, refusing no task; the same day, the TRACE Act proposed KYC for model downloads.</li>
+    <li><strong>GitLab's hidden prompt injection</strong> — a display:none agent-instruction block on every 19.2+ instance page pointing to a mutable file on gitlab.com; vendor-injected agent context is now a supply-chain surface, with only a partial fix merged.</li>
+  </ul>
+  <div class="diagram">
+    <svg viewBox="0 0 640 110" role="img" aria-label="Top three signals ranked: Gavel-1, AISI Kimi parity, GitLab injection">
+      <defs><marker id="ov2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+      <text x="60" y="30" text-anchor="middle" class="label">#1</text>
+      <rect x="90" y="12" width="430" height="28" rx="6" fill="var(--brand)" opacity="0.9"/>
+      <text x="305" y="30" text-anchor="middle" class="label">Gavel-1: self-hostable judgment for agents</text>
+      <text x="60" y="64" text-anchor="middle" class="label">#2</text>
+      <rect x="90" y="46" width="370" height="28" rx="6" fill="var(--brand)" opacity="0.65"/>
+      <text x="275" y="64" text-anchor="middle" class="label">Kimi K3.1 Pro reaches closed-frontier cyber capability</text>
+      <text x="60" y="98" text-anchor="middle" class="label">#3</text>
+      <rect x="90" y="80" width="330" height="28" rx="6" fill="var(--red)" opacity="0.35"/>
+      <text x="255" y="98" text-anchor="middle" class="label">GitLab: the forge itself injects agent instructions</text>
+    </svg>
+  </div>
+</article>
+
+<article class="card">
+  <h2>Archive</h2>
+  <ul class="wins">
+    <li><a href="/">All ingests</a></li>
+    <li><a href="../2026-12-10/">Yesterday (2026-12-10)</a></li>
+    <li><a href="../2026-12-09/">2026-12-09</a></li>
+  </ul>
+</article>
+
+      </section>
+    </main>
+  </body>
+</html>

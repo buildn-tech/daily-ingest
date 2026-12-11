@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest Dossier — Getting More From the Agents You Already Run</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+              --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+              --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      h3 { font-size:.95rem; margin:.9rem 0 .25rem; color:var(--deep); }
+      a { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.bad { background:#fee2e2; color:var(--red); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; }
+      .hl { background:color-mix(in srgb, var(--lime) 60%, transparent); padding:0 .15em; }
+      .seam { stroke-dasharray:4 4; } .accent { stroke:var(--red); }
+      .exec { font-size:1.05rem; color:var(--muted); max-width:52rem; }
+      table { width:100%; border-collapse:collapse; font-size:.85rem; }
+      th, td { text-align:left; padding:.5rem .6rem; border-bottom:1px solid var(--line); }
+      th { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+      .lanes { display:flex; flex-direction:column; gap:1rem; }
+      .lane { display:flex; flex-wrap:wrap; gap:.75rem; align-items:baseline; padding-bottom:1rem; border-bottom:1px solid var(--line); }
+      .lane:last-child { border-bottom:none; padding-bottom:0; }
+      .lane a { font-weight:600; }
+      .lane span { color:var(--muted); font-size:.9rem; }
+</style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Agent Leverage + Learning</h1>
+        <p class="exec">Friday, 2026-12-11. The highest-leverage signals today are about the agents you already pay for. Atlas turns codebase explanations from text dumps into clickable container graphs. Claude Code's /skill-doctor audits which installed skills earn their context cost. Cekura launched a benchmark for emotional intelligence in voice AI, the quality dimension every other benchmark skips. TikoNote turns PDFs and lectures into Feynman-style active recall, and Denmark's Theta social network showed research-backed design can beat growth forecasts 170x.</p>
+      </header>
+      <section id="cards">
+
+<article class="card">
+  <h2>Atlas: see the codebase instead of reading about it</h2>
+  <div class="badges"><span class="badge good">adopt</span><span class="badge">code visualization · claude plugin</span></div>
+  <ul class="facts">
+    <li>github.com/papapitufo/atlas · install via /plugin marketplace</li>
+    <li>Containers for personas, app, and outside services + edges</li>
+    <li>"Visualizing code helps a lot" · 245 HN points Dec 10</li>
+  </ul>
+  <div class="diagram">
+    <svg viewBox="0 0 640 130" role="img" aria-label="Atlas renders a repo as clickable containers and relationships: personas, app components, outside services, with recent commits highlighted below">
+      <defs><marker id="l1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+      <rect x="20" y="20" width="130" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="85" y="41" text-anchor="middle" class="label">personas / users</text>
+      <line x1="150" y1="37" x2="235" y2="45" marker-end="url(#l1)"/>
+      <rect x="235" y="24" width="170" height="42" rx="6" fill="#fff" stroke="var(--brand)"/>
+      <text x="320" y="43" text-anchor="middle" class="label">main app container</text>
+      <text x="320" y="59" text-anchor="middle" class="label">click to zoom into parts</text>
+      <rect x="440" y="20" width="180" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="530" y="41" text-anchor="middle" class="label">outside services / vendors</text>
+      <line x1="405" y1="49" x2="440" y2="40" marker-end="url(#l1)"/>
+      <rect x="20" y="80" width="600" height="30" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="320" y="99" text-anchor="middle" class="label">last 100 commits · click to highlight the change on the graph</text>
+    </svg>
+  </div>
+  <p>A Claude Code plugin that renders a repo as a container-relationship diagram: who touches the system, the app's main components, external services, and the last 100 commits you can click to see on the graph. The author's motivation matches the moment: agents now produce merges big enough that reviewing them as text diffs has broken, and artifacts exhaust the same parsing energy the text dumps did. Understanding first, then conversation anchored to visible containers.</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>PR review scales visually, not textually</li>
+    <li>Onboarding a repo drops from days to an hour</li>
+    <li>Agent merges need system-level context</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>Audit client repos before proposals</li>
+    <li>PR reviews on Buildn engagements</li>
+    <li>Teach new team members a codebase</li>
+  </ul>
+  <div class="callout">The visualization is only as good as the model's architectural reading; shallow graphs mean shallow answers.</div>
+  <p><strong>Follow-up:</strong> Install Atlas, run /atlas on one Buildn client repo, and use the container graph in your next PR review.</p>
+</article>
+
+<article class="card">
+  <h2>/skill-doctor: audit what your installed skills cost</h2>
+  <div class="badges"><span class="badge good">adopt</span><span class="badge">claude code · context hygiene</span></div>
+  <ul class="facts">
+    <li>code.claude.com/docs/en/skills · Claude Code 2.1.261</li>
+    <li>Reports per-skill context cost and invocation counts</li>
+    <li>Skills ecosystem: agentskills standard at 23.5k stars</li>
+  </ul>
+  <div class="diagram">
+    <svg viewBox="0 0 640 110" role="img" aria-label="Every installed skill costs context on every turn; skill-doctor ranks them by cost and usage so unused heavyweights get disabled">
+      <defs><marker id="l2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+      <rect x="20" y="16" width="230" height="20" rx="4" fill="var(--red)" opacity="0.55"/>
+      <text x="270" y="30" text-anchor="start" class="label">heavy skill, never invoked: disable</text>
+      <rect x="20" y="42" width="150" height="20" rx="4" fill="var(--amber)" opacity="0.5"/>
+      <text x="270" y="56" text-anchor="start" class="label">occasional use: keep, note cost</text>
+      <rect x="20" y="68" width="90" height="20" rx="4" fill="var(--brand)"/>
+      <text x="270" y="82" text-anchor="start" class="label">daily driver: keep</text>
+      <text x="320" y="100" text-anchor="middle" class="label">listing overflows drop the least-used skills first, so hygiene also protects the ones you love</text>
+    </svg>
+  </div>
+  <p>Skills are loaded whether or not they fire, and each one spends context on every turn. /skill-doctor names the freeloaders: which loaded skills were never invoked in the session and what each costs. With the agent-skills format now a de facto standard across Claude Code, Cursor, Codex and friends (and millions of community SKILL.md files circulating), context hygiene is becoming a real skill in itself. The same audit logic applies to Hermes skills: does each one earn its description cost?</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>Context is budget; dead skills are burn</li>
+    <li>Overflow silently drops your favorites</li>
+    <li>Portable skill format now spans harnesses</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>Audit Buildn skill pack monthly</li>
+    <li>Client agent setups ship minimal, measured skills</li>
+  </ul>
+  <div class="callout">Run it in a real terminal session on the machine running the work, not through remote control.</div>
+  <p><strong>Follow-up:</strong> Run /skill-doctor on your primary Claude Code setup; disable the two heaviest unused skills and measure the difference in a long session.</p>
+</article>
+
+<article class="card">
+  <h2>Cekura CK-EQ: benchmarking emotional intelligence in voice AI</h2>
+  <div class="badges"><span class="badge spec">speculative</span><span class="badge">voice · evals</span></div>
+  <ul class="facts">
+    <li>Show HN Dec 10 · 51 points · benchmarks.cekura.ai</li>
+    <li>CK-EQ joins existing STT, TTS and speech-to-speech benches</li>
+    <li>Companion to Hume's VoiceEQ and the SpeechEQ paper</li>
+  </ul>
+  <p>Voice agent benchmarks so far measure whether words arrive correctly and fast. Cekura's new emotional-intelligence benchmark measures whether the agent notices the caller is upset, frustrated, or being sarcastic, and responds appropriately. For client deployments where the caller is a distressed patient or an angry tenant, that dimension decides adoption more than latency does.</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>EQ becomes a measurable, benchmarked axis</li>
+    <li>Voice selection moves from voice to judgment</li>
+    <li>Evals follow the money into soft skills</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>Client voice-agent acceptance criteria</li>
+    <li>Compare platform picks beyond latency</li>
+  </ul>
+  <div class="callout">Vendor-run benchmark; treat rankings as a screening step plus your own scenario tests.</div>
+  <p><strong>Follow-up:</strong> Browse benchmarks.cekura.ai; pick one platform pair and listen to the EQ benchmark transcripts yourself.</p>
+</article>
+
+<article class="card">
+  <h2>TikoNote: PDFs and lectures into active recall</h2>
+  <div class="badges"><span class="badge warn">worth exploring</span><span class="badge">learning · mobile</span></div>
+  <ul class="facts">
+    <li>tikonote.app · free to start, $49/yr unlimited</li>
+    <li>PDF/slides/audio/YouTube into notes, cards, quizzes</li>
+    <li>Feynman explanation mode with AI feedback</li>
+  </ul>
+  <p>A study app that converts any PDF, slide deck, audio file or YouTube video into structured notes, flashcards and quizzes, with a Feynman-technique tutor: explain the topic out loud and get feedback on what you missed. The differentiator over generic PDF-chat tools is that the output is retrieval practice, not a prettier summary. Relevant for onboarding material, spec reading, and keeping new domains from evaporating.</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>Input becomes retrieval, not re-reading</li>
+    <li>Feynman loop is built in, not bolted on</li>
+    <li>Handles video and audio, not just PDFs</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>Turn client docs into retention material</li>
+    <li>Personal: process research PDFs faster</li>
+  </ul>
+  <div class="callout">Student-market tool; cloud processing means confidential documents should stay out.</div>
+  <p><strong>Follow-up:</strong> Test one non-confidential research PDF this week; judge the flashcards, not the summaries.</p>
+</article>
+
+<article class="card">
+  <h2>Theta: 86,000 users in two days against a two-year target</h2>
+  <div class="badges"><span class="badge good">market signal</span><span class="badge">product · research-backed design</span></div>
+  <ul class="facts">
+    <li>cphpost.dk · Dec 8, 2026 · 911 HN points Dec 10</li>
+    <li>Danish social network built on 10 years of research</li>
+    <li>Target was 50,000 users after two years</li>
+  </ul>
+  <p>A Danish social platform built by Os &amp; Data on a decade of research into hate speech, disinformation, retention mechanics and digital communities hit 86k users in 48 hours. The lesson for product work is not the growth number but the source of the design: research findings turned into defaults, then validated by demand. Clients ask for "AI features"; the rarer and more valuable skill is deciding which behaviors to design against before launch.</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>Research-to-default is a product edge</li>
+    <li>Non-US social networks are landing</li>
+    <li>Community design can be an offer</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>Proposal language: design against known failure modes</li>
+    <li>Study which defaults carried the retention</li>
+  </ul>
+  <div class="callout">Two-day numbers; retention after the novelty spike is the real test.</div>
+  <p><strong>Follow-up:</strong> Read the full piece for which specific design choices they cite from the research.</p>
+</article>
+
+<article class="card">
+  <h2>Use-case matrix</h2>
+  <table>
+    <tr><th>Item</th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+    <tr><td>Atlas</td><td>PR reviews</td><td>Repo audits</td><td>Understanding agent merges</td><td>Learning repos</td></tr>
+    <tr><td>/skill-doctor</td><td>Skill pack audit</td><td>Client setups</td><td>Context hygiene</td><td>Hermes skills</td></tr>
+    <tr><td>Cekura CK-EQ</td><td>—</td><td>Voice agent criteria</td><td>Evals</td><td>—</td></tr>
+    <tr><td>TikoNote</td><td>—</td><td>Client onboarding</td><td>—</td><td>Learning pipeline</td></tr>
+    <tr><td>Theta story</td><td>Product thinking</td><td>Proposals</td><td>—</td><td>—</td></tr>
+  </table>
+</article>
+
+<article class="card">
+  <h2>Top actions</h2>
+  <ul class="wins">
+    <li>Install Atlas and graph one client repo before your next review</li>
+    <li>Run /skill-doctor; disable the two heaviest dead skills</li>
+    <li>Check Cekura's EQ benchmark before the next voice-agent proposal</li>
+    <li>Test TikoNote's Feynman loop on one research PDF</li>
+  </ul>
+</article>
+
+<article class="card">
+  <h2>Source trail</h2>
+  <ul class="wins">
+    <li><a href="https://github.com/papapitufo/atlas">github.com/papapitufo/atlas</a></li>
+    <li><a href="https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot">Visualizing code helps a lot (Robi Moller)</a></li>
+    <li><a href="https://code.claude.com/docs/en/skills">Claude Code docs: skills + /skill-doctor</a></li>
+    <li><a href="https://github.com/agentskills/agentskills">Agent Skills open standard</a></li>
+    <li><a href="https://news.ycombinator.com/item?id=50840628">Cekura CK-EQ Show HN thread</a> · <a href="https://benchmarks.cekura.ai/">benchmarks.cekura.ai</a></li>
+    <li><a href="https://tikonote.app/en/">tikonote.app</a></li>
+    <li><a href="https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/">Copenhagen Post — Theta reaches 86,000 users</a></li>
+  </ul>
+</article>
+
+      </section>
+    </main>
+  </body>
+</html>

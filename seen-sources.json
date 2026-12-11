@@ -1,6 +1,106 @@
 {
-  "updated_at": "2026-12-10T09:07:17.724006+00:00",
+  "updated_at": "2026-12-11T09:12:58.045361+00:00",
   "sources": {
+    "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "Grafana Gavel-1 + O11y-1 Flash: a judge for your AI agents and an open-weight observability model"
+    },
+    "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "GitLab pushes a prompt injection to every instance"
+    },
+    "https://github.com/BaaRai/ARTEX": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "ARTEX \u2014 AI autonomous penetration testing system"
+    },
+    "https://alignment.anthropic.com/2026/pretraining-misalignment": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "Anthropic: Pretraining data can play a large role in misalignment"
+    },
+    "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "Breaking HDCP 2.x \u2014 Part 1: Keys in the Firmware"
+    },
+    "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "AISI: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
+    },
+    "https://finance.biggo.com/news/5489028e-af7e-46d1-82a0-98d20246e3bd": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "US bipartisan TRACE Act \u2014 KYC for open-weight model downloads"
+    },
+    "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "Reuters: DeepSeek weighs $250 billion IPO valuation, filing by early February"
+    },
+    "https://slash-digital.io/en/insights/open-weight-models-2026": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "Open-weight models in 2026: close to the frontier, not always as open as they look"
+    },
+    "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "ZAYA1.5-8B-Diffusion: fast agentic diffusion"
+    },
+    "https://whsp.dev/": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "whsp \u2014 encrypted push alerts from your home, servers and scripts"
+    },
+    "https://backclip.app/": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "Backclip \u2014 a RAM-only rolling screen buffer for macOS"
+    },
+    "https://detourssh.com/": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "Detour \u2014 free open-source SSH/SFTP client for teams"
+    },
+    "https://eskibars.github.io/eskibars/HN-50694644": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "The Show HN inbox \u2014 60 cold emails for a 2-point post"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "Gemini Transcribe 1 and Live 1"
+    },
+    "https://github.com/papapitufo/atlas": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "Atlas \u2014 a general interface for visualizing codebases (Claude plugin)"
+    },
+    "https://code.claude.com/docs/en/skills": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "Claude Code /skill-doctor: find skills that only cost you context"
+    },
+    "https://news.ycombinator.com/item?id=50840628": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "Cekura CK-EQ \u2014 benchmarking emotional intelligence in voice AI"
+    },
+    "https://tikonote.app/en": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "TikoNote \u2014 study notes, flashcards and quizzes from PDFs and lectures"
+    },
+    "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "title": "Denmark's Theta social network reaches 86,000 users in two days"
+    },
     "https://olo-desktop.com/": {
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-10",

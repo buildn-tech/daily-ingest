@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-10T09:07:17.724006+00:00",
+  "updated_at": "2026-12-11T09:12:58.045361+00:00",
   "days": [
+    {
+      "date": "2026-12-11",
+      "path": "2026-12-11",
+      "reports": [
+        {
+          "lane": "agent-governance-observability",
+          "title": "Agents Get Watched, and Agents Watch Back",
+          "url": "2026-12-11/agent-governance-observability.html"
+        },
+        {
+          "lane": "open-weights-access-control",
+          "title": "Open-Weight Capability vs Access Control",
+          "url": "2026-12-11/open-weights-access-control.html"
+        },
+        {
+          "lane": "operator-tooling-privacy",
+          "title": "Operator Tooling + Privacy-First Ops",
+          "url": "2026-12-11/operator-tooling-privacy.html"
+        },
+        {
+          "lane": "agent-leverage-learning",
+          "title": "Agent Leverage + Learning",
+          "url": "2026-12-11/agent-leverage-learning.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "path": "2026-12-10",
