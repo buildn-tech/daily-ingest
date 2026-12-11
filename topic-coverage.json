@@ -2185,6 +2185,30 @@
       "times_covered": 1,
       "last_covered": "2026-12-10",
       "last_selection_rationale": "LibreOffice's 45% quarterly download surge and SQLite's first AI-assisted release are the same-day data points behind a real fault line: demand for open software is spiking while its maintainers adopt the very agents reshaping the demand; culture lanes last ran November 26."
+    },
+    "agent-governance-observability": {
+      "title": "Agents Get Watched, and Agents Watch Back",
+      "times_covered": 1,
+      "last_covered": "2026-12-11",
+      "last_selection_rationale": "Two same-day governance events (Grafana Gavel-1 launch and the GitLab hidden prompt-injection disclosure at 611 HN points) make agent trust the day's biggest story; defense lanes last ran Dec 7, offensive security Nov 23, and no source here was ever covered."
+    },
+    "open-weights-access-control": {
+      "title": "Open-Weight Capability vs Access Control",
+      "times_covered": 1,
+      "last_covered": "2026-12-11",
+      "last_selection_rationale": "Capability parity, regulation and market structure landed within 24 hours: AISI's parity result, the bipartisan TRACE Act KYC bill, DeepSeek's $250B IPO with softening open-weight policy, and a licensing survey — model-policy lanes were dark since Dec 8 and all sources are new."
+    },
+    "operator-tooling-privacy": {
+      "title": "Operator Tooling + Privacy-First Ops",
+      "times_covered": 1,
+      "last_covered": "2026-12-11",
+      "last_selection_rationale": "A quiet-day cluster of coherent launches (whsp, Backclip, Detour) around one thesis — infrastructure that assumes a hostile network and an attentive operator — plus the cold-email autopsy as a growth-ops data point; self-hosting lanes last ran Dec 7 with a different angle and no source here was covered."
+    },
+    "agent-leverage-learning": {
+      "title": "Agent Leverage + Learning",
+      "times_covered": 1,
+      "last_covered": "2026-12-11",
+      "last_selection_rationale": "Atlas and /skill-doctor both directly upgrade agents already in use (visualization for review scale, context-cost audits for skill hygiene), Cekura opens a new eval axis, TikoNote operationalizes active recall, and Theta is a fresh research-to-product story; learning lanes last ran Dec 9 and this is tooling-shaped, not thread-shaped."
     }
   },
   "item_history": [
@@ -5267,6 +5291,166 @@
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "source_type": "news",
       "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "agent-governance-observability",
+      "title": "Grafana Gavel-1 + O11y-1 Flash: a judge for your AI agents and an open-weight observability model",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "source_type": "release",
+      "published_or_updated": "2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "agent-governance-observability",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "source_type": "blog",
+      "published_or_updated": "2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "agent-governance-observability",
+      "title": "ARTEX — AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source_type": "repo",
+      "published_or_updated": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "agent-governance-observability",
+      "title": "Anthropic: Pretraining data can play a large role in misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source_type": "paper",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "agent-governance-observability",
+      "title": "Breaking HDCP 2.x — Part 1: Keys in the Firmware",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "source_type": "blog",
+      "published_or_updated": "2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "open-weights-access-control",
+      "title": "AISI: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source_type": "paper",
+      "published_or_updated": "2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "open-weights-access-control",
+      "title": "US bipartisan TRACE Act — KYC for open-weight model downloads",
+      "url": "https://finance.biggo.com/news/5489028e-af7e-46d1-82a0-98d20246e3bd",
+      "source_type": "news",
+      "published_or_updated": "2026-12-09"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "open-weights-access-control",
+      "title": "Reuters: DeepSeek weighs $250 billion IPO valuation, filing by early February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "source_type": "news",
+      "published_or_updated": "2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "open-weights-access-control",
+      "title": "Open-weight models in 2026: close to the frontier, not always as open as they look",
+      "url": "https://slash-digital.io/en/insights/open-weight-models-2026/",
+      "source_type": "blog",
+      "published_or_updated": "2026-12-03"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "open-weights-access-control",
+      "title": "ZAYA1.5-8B-Diffusion: fast agentic diffusion",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "source_type": "release",
+      "published_or_updated": "2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "operator-tooling-privacy",
+      "title": "whsp — encrypted push alerts from your home, servers and scripts",
+      "url": "https://whsp.dev/",
+      "source_type": "product",
+      "published_or_updated": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "operator-tooling-privacy",
+      "title": "Backclip — a RAM-only rolling screen buffer for macOS",
+      "url": "https://backclip.app/",
+      "source_type": "product",
+      "published_or_updated": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "operator-tooling-privacy",
+      "title": "Detour — free open-source SSH/SFTP client for teams",
+      "url": "https://detourssh.com/",
+      "source_type": "repo",
+      "published_or_updated": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "operator-tooling-privacy",
+      "title": "The Show HN inbox — 60 cold emails for a 2-point post",
+      "url": "https://eskibars.github.io/eskibars/HN-50694644/",
+      "source_type": "blog",
+      "published_or_updated": "2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "operator-tooling-privacy",
+      "title": "Gemini Transcribe 1 and Live 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source_type": "release",
+      "published_or_updated": "2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "agent-leverage-learning",
+      "title": "Atlas — a general interface for visualizing codebases (Claude plugin)",
+      "url": "https://github.com/papapitufo/atlas",
+      "source_type": "repo",
+      "published_or_updated": "2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "agent-leverage-learning",
+      "title": "Claude Code /skill-doctor: find skills that only cost you context",
+      "url": "https://code.claude.com/docs/en/skills",
+      "source_type": "docs",
+      "published_or_updated": "2026-12-01"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "agent-leverage-learning",
+      "title": "Cekura CK-EQ — benchmarking emotional intelligence in voice AI",
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "source_type": "product",
+      "published_or_updated": "2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "agent-leverage-learning",
+      "title": "TikoNote — study notes, flashcards and quizzes from PDFs and lectures",
+      "url": "https://tikonote.app/en/",
+      "source_type": "product",
+      "published_or_updated": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "lane": "agent-leverage-learning",
+      "title": "Denmark's Theta social network reaches 86,000 users in two days",
+      "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+      "source_type": "news",
+      "published_or_updated": "2026-12-08"
     }
   ],
   "runs": [
@@ -7057,7 +7241,7 @@
       "selection_rationale": "All four lanes first-seen in the archive: crypto escalated from rumor to policy after a 3-month gap; a brand-new consortium event; a material memory-design update with public benchmarks; a deliberate rotation into the human/culture layer."
     }
   ],
-  "updated_at": "2026-12-10T09:08:12.772992+00:00",
+  "updated_at": "2026-12-11T09:13:11.726833+00:00",
   "last_run": {
     "date": "2026-12-09",
     "generated_at": "2026-12-09T09:05:00+00:00",
