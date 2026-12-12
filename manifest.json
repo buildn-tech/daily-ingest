@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-11T09:12:58.045361+00:00",
+  "updated_at": "2026-12-12T09:07:54.303771+00:00",
   "days": [
+    {
+      "date": "2026-12-12",
+      "path": "2026-12-12",
+      "reports": [
+        {
+          "lane": "trust-verification",
+          "title": "Verification Debt: Machines Testing Machines",
+          "url": "2026-12-12/trust-verification.html"
+        },
+        {
+          "lane": "inference-infrastructure",
+          "title": "Inference Stack Gets Leaner",
+          "url": "2026-12-12/inference-infrastructure.html"
+        },
+        {
+          "lane": "dev-tooling-craft",
+          "title": "Small Tools, Big Operator Leverage",
+          "url": "2026-12-12/dev-tooling-craft.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "path": "2026-12-11",

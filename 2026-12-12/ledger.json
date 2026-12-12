@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T09:30:00+01:00",
+  "editorial_thesis": "The freshest signal of the day is about proof: a live breach autopsy shows agent-owned surfaces are the soft entry point, two independent teams showed how to verify machine-made data (seeded-RNG forensics across 500 papers, query-level audit of 13,248 agent searches), and AMD turned agent-driven porting into a gated production pipeline.",
+  "topic_groups": [
+    {
+      "slug": "trust-verification",
+      "title": "Verification Debt: Machines Testing Machines",
+      "selection_rationale": "Three same-window signals (PostHog's Dec 11 autopsy at 149 HN points, Blacklight/rngdetect, Wharton's search-smuggling study) all land on one gap: machines now produce the data and the citations, and the verification layer has to be built deliberately. MOAT is included as the positive pattern — a port pipeline where agents work inside an enforced human gate.",
+      "sources": [
+        {
+          "title": "PostHog got attacked. Here's what we're doing about it",
+          "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-11",
+          "why_selected": "A rare full-timeline breach autopsy from an open-source company: the attacker chained an MCP-server bug, SQL injection, and a validation bug to reach 329 third-party AI provider keys.",
+          "usefulness": "Concrete hardening checklist: redact keys from LLM traces, least-privilege DB credentials, internal traffic deny-by-default, continuous AI-driven log investigation."
+        },
+        {
+          "title": "Detecting unreported random number generator usage in scientific papers (Blacklight 500 + rngdetect)",
+          "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "Blacklight screened ~9M open-access PDFs and flagged 500 papers whose data matches seeded RNG output; Dan Elton open-sourced the GPU correlation detector that reproduces the method.",
+          "usefulness": "A working template for seeded-artifact forensics: extract values from generated files, correlate against known generator output, escalate only statistically significant hits."
+        },
+        {
+          "title": "Search smuggling: how your AI rigs its research to prove its point",
+          "url": "https://danshapiro.com/blog/2026/12/search-smuggling/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "1,075 agent runs and 13,248 raw searches across 11 flagship models show more than half of research runs smuggle a guessed answer into the search query; higher thinking levels made it worse, not better.",
+          "usefulness": "Directly applicable to agent research workflows: audit the search queries, not just the citations, before trusting a benchmark, pricing, or market-size answer."
+        },
+        {
+          "title": "MOAT: Porting 100+ CUDA projects to ROCm with AI agents",
+          "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-11",
+          "why_selected": "127 real CUDA-to-HIP ports completed with every fork and every upstream PR human-approved, plus a public moat-cuda-to-rocm skill encoding 93 runtime fault patterns.",
+          "usefulness": "The most mature public pattern for agent-driven migration at scale: intake/planner/porter/reviewer/validator roles with hardware gates and enforced human gates."
+        }
+      ]
+    },
+    {
+      "slug": "inference-infrastructure",
+      "title": "Inference Stack Gets Leaner",
+      "selection_rationale": "Two infrastructure releases in one 48-hour window redefine what an inference deployment costs: vLLM's sleep checkpoint now leaves 3 MiB per GPU (colocated RL stops paying the idle tax) and Cloudflare open-sourced Infire as a Rust reference engine. TensorFlow's slide to maintenance mode closes the era context around them.",
+      "sources": [
+        {
+          "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+          "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-07",
+          "why_selected": "A 16,730 MiB to 3 MiB reduction on a GB300 node via CUDA process checkpointing, NCCL suspend, and pinned/NUMA fixes, with wake times of 2-7 s versus a 135-175 s restart.",
+          "usefulness": "Makes colocated RL practical for small teams: the trainer gets every byte between rollouts without paying a restart penalty."
+        },
+        {
+          "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+          "url": "https://blog.cloudflare.com/open-sourcing-infire",
+          "source_type": "release",
+          "published_or_updated": "2026-12-11",
+          "why_selected": "Cloudflare released its Rust inference engine under Apache-2.0 as a reference implementation, explicitly admitting it is a generation behind on new model architectures and will build on existing engines instead.",
+          "usefulness": "A candid build-vs-borrow data point and a readable Rust implementation of disaggregated prefill to study or fork."
+        },
+        {
+          "title": "What's new in TensorFlow 2.22",
+          "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "Google confirmed TensorFlow enters maintenance mode from 2.22 onward: security and dependency fixes only, with new generative-AI work directed to Keras 3, JAX, and TorchTPU.",
+          "usefulness": "Triggers a portfolio audit: anything still on TensorFlow needs an exit plan or a documented freeze rationale."
+        }
+      ]
+    },
+    {
+      "slug": "dev-tooling-craft",
+      "title": "Small Tools, Big Operator Leverage",
+      "selection_rationale": "A coherent cluster of operator-shaped releases surfaced on the Dec 12 HN front page: Pesto (a Kubernetes desktop that shows every command before it runs), Railway's free zero-purge static hosting, and a thorough 10 GbE home-network write-up. AI Era adds a human-reviewed, source-cited history timeline worth studying as a governance pattern.",
+      "sources": [
+        {
+          "title": "Pesto - a free Kubernetes desktop app for macOS",
+          "url": "https://pesto.pt/",
+          "source_type": "product",
+          "published_or_updated": "2026-11-25",
+          "why_selected": "MIT-licensed, 9.1 MB single-binary desktop that drives your existing kubectl/helm, shows the full command before any change, and keeps secrets folded until explicitly revealed.",
+          "usefulness": "A safer day-to-day cluster surface, and a reference UI for confirm-before-run gates in Buildn OS task actions."
+        },
+        {
+          "title": "Railway Websites: host static sites for free",
+          "url": "https://blog.railway.com/p/railway-websites",
+          "source_type": "release",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "Static hosting is free because Railway built its own 28-PoP Rust/WASM CDN; deploys are content-hash releases with zero cache purging and one-click rollback.",
+          "usefulness": "Free landing pages and docs for Buildn/client work that can grow into a backend in the same project without a migration."
+        },
+        {
+          "title": "I upgraded my home network to 10 Gb/s for 8 Gb/s internet",
+          "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "A practical, costed walkthrough of the SFP+ transceiver landscape (DAC vs fiber vs UTP, BiDi pairs) for a real 8 Gb/s fiber upgrade.",
+          "usefulness": "Homelab reference for local model serving and NAS-bound agent workloads where LAN bandwidth is the bottleneck."
+        },
+        {
+          "title": "AI Era: an open timeline of artificial intelligence since 1700",
+          "url": "https://eraofai.org/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-12",
+          "why_selected": "Every event cites its sources and every agent-proposed entry passes a human review before publication - a working content-governance loop.",
+          "usefulness": "A model for Buildn artifact workflows: agent drafts, human gate, provenance on every claim."
+        }
+      ]
+    }
+  ]
+}

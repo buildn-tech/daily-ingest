@@ -1,6 +1,61 @@
 {
-  "updated_at": "2026-12-11T09:12:58.045361+00:00",
+  "updated_at": "2026-12-12T09:07:54.303771+00:00",
   "sources": {
+    "https://posthog.com/blog/posthog-attack-dec-2026": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "title": "PostHog got attacked. Here's what we're doing about it"
+    },
+    "https://moreisdifferent.blog/p/detecting-random-number-generator": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "title": "Detecting unreported random number generator usage in scientific papers (Blacklight 500 + rngdetect)"
+    },
+    "https://danshapiro.com/blog/2026/12/search-smuggling": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "title": "Search smuggling: how your AI rigs its research to prove its point"
+    },
+    "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "title": "MOAT: Porting 100+ CUDA projects to ROCm with AI agents"
+    },
+    "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB"
+    },
+    "https://blog.cloudflare.com/open-sourcing-infire": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust"
+    },
+    "https://developers.googleblog.com/whats-new-in-tensorflow-222": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "title": "What's new in TensorFlow 2.22"
+    },
+    "https://pesto.pt/": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "title": "Pesto - a free Kubernetes desktop app for macOS"
+    },
+    "https://blog.railway.com/p/railway-websites": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "title": "Railway Websites: host static sites for free"
+    },
+    "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "title": "I upgraded my home network to 10 Gb/s for 8 Gb/s internet"
+    },
+    "https://eraofai.org/": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "title": "AI Era: an open timeline of artificial intelligence since 1700"
+    },
     "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models": {
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",

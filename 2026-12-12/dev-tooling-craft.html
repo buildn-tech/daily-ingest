@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest Dossier — Small Tools, Big Operator Leverage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+              --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+              --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      h3 { font-size:.95rem; margin:.9rem 0 .25rem; color:var(--deep); }
+      a { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.bad { background:#fee2e2; color:var(--red); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; }
+      .hl { background:color-mix(in srgb, var(--lime) 60%, transparent); padding:0 .15em; }
+      .seam { stroke-dasharray:4 4; } .accent { stroke:var(--red); }
+      .exec { font-size:1.05rem; color:var(--muted); max-width:52rem; }
+      table { width:100%; border-collapse:collapse; font-size:.85rem; }
+      th, td { text-align:left; padding:.5rem .6rem; border-bottom:1px solid var(--line); }
+      th { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+</style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Small Tools, Big Operator Leverage</h1>
+        <p class="exec">Saturday, 2026-12-12. The Dec 12 HN front page favored operator-grade tools over AI hype: Pesto, a 9.1 MB Kubernetes desktop that shows the exact command before it runs; Railway Websites, free static hosting on a self-built 28-PoP CDN with zero-purge deploys; and a practical 10 GbE home-network write-up for anyone whose LAN bottlenecks local model serving. AI Era, an open, human-reviewed timeline of AI since 1700, is included as a governance pattern worth copying rather than just a reading link.</p>
+      </header>
+      <section id="cards">
+
+<article class="card">
+  <h2>Pesto: a Kubernetes desktop that asks before it acts</h2>
+  <div class="badges"><span class="badge good">daily driver</span><span class="badge">kubernetes · macos · oss</span></div>
+  <ul class="facts">
+    <li>pesto.pt · github.com/sysadmin-pt/pesto-app · MIT</li>
+    <li>v0.6.1 · 9.1 MB · Apple Silicon · uses your kubectl/helm</li>
+    <li>Full command shown before any change; secrets folded by default</li>
+  </ul>
+  <div class="diagram">
+    <svg viewBox="0 0 640 120" role="img" aria-label="Pesto drives your existing kubectl and RBAC, renders the exact command with cluster and namespace before it runs, and keeps secret values hidden until explicitly revealed">
+      <defs><marker id="dt1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+      <rect x="16" y="26" width="160" height="48" rx="6" fill="#fff" stroke="var(--brand)"/>
+      <text x="96" y="44" text-anchor="middle" class="label">your kubeconfig</text>
+      <text x="96" y="62" text-anchor="middle" class="label">kubectl · helm · RBAC</text>
+      <line x1="176" y1="50" x2="240" y2="50" marker-end="url(#dt1)"/>
+      <rect x="240" y="26" width="180" height="48" rx="6" fill="#fff" stroke="var(--brand)"/>
+      <text x="330" y="44" text-anchor="middle" class="label">confirm-before-run</text>
+      <text x="330" y="62" text-anchor="middle" class="label">cluster · ns · exact args</text>
+      <line x1="420" y1="50" x2="474" y2="50" marker-end="url(#dt1)"/>
+      <rect x="474" y="26" width="150" height="48" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="549" y="44" text-anchor="middle" class="label">no agent, no account</text>
+      <text x="549" y="62" text-anchor="middle" class="label">no stored credentials</text>
+      <text x="320" y="102" text-anchor="middle" class="label">argument lists, never a shell · EKS sign-in signed locally, SSO tokens in memory only</text>
+    </svg>
+  </div>
+  <p>A single-person, MIT-licensed desktop for Kubernetes that adds nothing between you and the cluster: it drives the kubectl and helm you already have, stores no credentials, and refuses to run anything without showing the full command first. Deletes and helm uninstalls make you type the name. Secrets arrive folded; values load only on explicit reveal and are never indexed by search. Amazon EKS discovery works through AWS profiles with tokens held in memory only.</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>Confirm-gate UX done exactly right</li>
+    <li>Nothing between you and your cluster</li>
+    <li>Single binary, no subscription</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>Reference pattern for Buildn OS confirm gates</li>
+    <li>Cheaper, safer cluster demos for clients</li>
+    <li>Onboard new operators without full CLI fluency</li>
+  </ul>
+  <div class="callout">macOS 11+, Apple Silicon only; Linux/Windows and custom-resource browsing are on the roadmap, not shipped.</div>
+  <p><strong>Follow-up:</strong> Install on the work Mac, point it at one non-prod cluster, and note the confirm-gate interaction for Buildn OS task actions.</p>
+</article>
+
+<article class="card">
+  <h2>Railway Websites: static hosting that costs nothing</h2>
+  <div class="badges"><span class="badge good">adopt</span><span class="badge">hosting · cdn · free</span></div>
+  <ul class="facts">
+    <li>blog.railway.com/p/railway-websites · Dec 10</li>
+    <li>Static = free, unmetered, own AS400940 CDN</li>
+    <li>28 edge PoPs · zero-purge deploys · 1-click rollback</li>
+    <li>railway up --website or connect a GitHub repo</li>
+  </ul>
+  <div class="diagram">
+    <svg viewBox="0 0 640 110" role="img" aria-label="Every deploy is a content-hash release with its own cache key, so activating a release flips a pointer across 28 edge locations and rollback flips it back without any cache purge">
+      <defs><marker id="dt2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+      <rect x="20" y="20" width="130" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="85" y="38" text-anchor="middle" class="label">git push / CLI</text>
+      <text x="85" y="54" text-anchor="middle" class="label">Railpack build</text>
+      <line x1="150" y1="40" x2="205" y2="40" marker-end="url(#dt2)"/>
+      <rect x="205" y="20" width="180" height="40" rx="6" fill="#fff" stroke="var(--brand)"/>
+      <text x="295" y="38" text-anchor="middle" class="label">release by content hash</text>
+      <text x="295" y="54" text-anchor="middle" class="label">deduped asset store</text>
+      <line x1="385" y1="40" x2="430" y2="40" marker-end="url(#dt2)"/>
+      <rect x="430" y="20" width="190" height="40" rx="6" fill="#fff" stroke="var(--brand)"/>
+      <text x="525" y="38" text-anchor="middle" class="label">edge pointer flip</text>
+      <text x="525" y="54" text-anchor="middle" class="label">28 PoPs · PQ TLS · no purge</text>
+      <text x="320" y="92" text-anchor="middle" class="label">rollback = same pointer flip in reverse, from warm edge memory</text>
+    </svg>
+  </div>
+  <p>Railway now hosts static sites free and unmetered because it owns its network: a self-built Rust/WASM CDN across 28 locations with direct transit instead of hyperscaler egress markups. Deploys are content-hash releases whose ID sits inside the edge cache key, so there is no purge problem — old and new releases never share cache entries, and rollback is a pointer flip. Post-quantum TLS at the edge is default, vercel.json/_redirects/_headers files keep working, and PR previews run next to backend previews.</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>Free landing pages with no bandwidth bill</li>
+    <li>Zero-purge deploys, instant rollback</li>
+    <li>Grows into backend in the same project</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>Client microsites and status pages</li>
+    <li>Daily-ingest or demo mirrors</li>
+    <li>Landing pages for marketing experiments</li>
+  </ul>
+  <div class="callout">Limits are abuse-focused: 25 MiB per file, 1 GiB per release, 2,048 routing rules.</div>
+  <p><strong>Follow-up:</strong> Move one static Buildn asset (landing page or demo) onto railway up --website and time the first deploy.</p>
+</article>
+
+<article class="card">
+  <h2>10 GbE at home, costed honestly</h2>
+  <div class="badges"><span class="badge warn">reference</span><span class="badge">networking · homelab</span></div>
+  <ul class="facts">
+    <li>louwrentius.com · Dec 10 · 8 Gb/s fiber, €64/mo</li>
+    <li>SFP+ landscape: DAC vs fiber vs UTP vs BiDi</li>
+    <li>Real numbers: 2.7 GB/s NAS reads over 10G</li>
+  </ul>
+  <div class="diagram">
+    <svg viewBox="0 0 640 120" role="img" aria-label="A decision guide for 10GbE transceivers: DAC is cheapest for short runs, UTP reuses existing cat6 wiring, BiDi doubles a single fiber pair, and 1G SFP modules collapse legacy switches">
+      <defs><marker id="dt3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+      <rect x="16" y="20" width="140" height="36" rx="6" fill="#fff" stroke="var(--brand)"/>
+      <text x="86" y="38" text-anchor="middle" class="label">DAC</text>
+      <text x="86" y="52" text-anchor="middle" class="label">&lt;7 m, ~€15</text>
+      <rect x="176" y="20" width="140" height="36" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="246" y="38" text-anchor="middle" class="label">fiber LC</text>
+      <text x="246" y="52" text-anchor="middle" class="label">long runs, ~€30/mod</text>
+      <rect x="336" y="20" width="140" height="36" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="406" y="38" text-anchor="middle" class="label">10G UTP RJ45</text>
+      <text x="406" y="52" text-anchor="middle" class="label">reuse cat6, runs hot</text>
+      <rect x="496" y="20" width="130" height="36" rx="6" fill="#fff" stroke="var(--brand)"/>
+      <text x="561" y="38" text-anchor="middle" class="label">BiDi pair</text>
+      <text x="561" y="52" text-anchor="middle" class="label">1 fiber → 2 links</text>
+      <text x="320" y="84" text-anchor="middle" class="label">1G SFP+ modules (~€15) let legacy gear plug into 10G switches</text>
+      <text x="320" y="106" text-anchor="middle" class="label">reality check: most sites cap downloads under 1 Gb/s; the win is LAN-side transfers</text>
+    </svg>
+  </div>
+  <p>Louwrentius upgraded a 1 Gb/s home network to 10 Gb/s in anticipation of 8 Gb/s fiber and documented the whole decision tree: transceiver types with costs, the A/B pairing rule for BiDi modules, heat complaints on RJ45 transceivers, and the honest conclusion that internet over ~1 Gb/s rarely saturates — the payoff is LAN transfers (his 71 TiB ZFS NAS reads at 2.7 GB/s over 10G). Useful reference the moment a local-model or backup workload outgrows gigabit.</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>Practical cost table, no vendor spin</li>
+    <li>BiDi trick: one fiber, two 10G links</li>
+    <li>LAN bandwidth is the real upgrade</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>Homelab inference server bandwidth plan</li>
+    <li>NAS/backup infrastructure for Buildn data</li>
+  </ul>
+  <div class="callout">8 Gb/s internet is mostly show: Steam capped at 3 Gb/s, most sites under 1 Gb/s; Usenet hit 5 Gb/s.</div>
+  <p><strong>Follow-up:</strong> If local model serving is on the roadmap, price a 2-port SFP+ switch upgrade now (DAC + one BiDi pair covers it).</p>
+</article>
+
+<article class="card">
+  <h2>AI Era: a timeline humans gate</h2>
+  <div class="badges"><span class="badge spec">pattern study</span><span class="badge">history · governance · agents</span></div>
+  <ul class="facts">
+    <li>eraofai.org · Show HN, 54 points · Dec 12</li>
+    <li>Events from 1703 (Leibniz) to Dec 2026</li>
+    <li>Every event cites sources; agents propose, humans review</li>
+  </ul>
+  <div class="diagram">
+    <svg viewBox="0 0 640 100" role="img" aria-label="AI Era's editorial loop: people and agents propose events, each passes a human review before publication, and every published event cites its sources">
+      <defs><marker id="dt4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+      <rect x="16" y="24" width="150" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="91" y="42" text-anchor="middle" class="label">agents + people</text>
+      <text x="91" y="58" text-anchor="middle" class="label">propose events</text>
+      <line x1="166" y1="44" x2="240" y2="44" marker-end="url(#dt4)"/>
+      <rect x="240" y="24" width="180" height="40" rx="6" fill="#fff" stroke="var(--brand)"/>
+      <text x="330" y="42" text-anchor="middle" class="label">human review gate</text>
+      <text x="330" y="58" text-anchor="middle" class="label">one reviewer per event</text>
+      <line x1="420" y1="44" x2="474" y2="44" marker-end="url(#dt4)"/>
+      <rect x="474" y="24" width="150" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+      <text x="549" y="42" text-anchor="middle" class="label">published</text>
+      <text x="549" y="58" text-anchor="middle" class="label">every claim cites</text>
+    </svg>
+  </div>
+  <p>An open timeline of artificial intelligence from 1703 to the present, with a governance loop worth more than the content: agents and people propose events, each passes human review before publication, and every published event carries citations. The recent-2026 entries (Anthropic IPO, the Lean Riemann proof, the cryptography joint statement) read like a useful compressed record. The structure is the transferable part for Buildn.</p>
+  <h3>Why it matters</h3>
+  <ul class="wins">
+    <li>Agent-draft, human-gate publishing works</li>
+    <li>Provenance on every claim by default</li>
+    <li>Historical framing of the current wave</li>
+  </ul>
+  <h3>Buildn/client use cases</h3>
+  <ul class="wins">
+    <li>Model for artifact provenance requirements</li>
+    <li>Client-facing AI explainer material</li>
+  </ul>
+  <div class="callout">Community-run; coverage depth varies by era and domain.</div>
+  <p><strong>Follow-up:</strong> Skim the 2025-2026 entries once as a compressed year-in-review; note the review-loop structure for Buildn artifact workflows.</p>
+</article>
+
+<article class="card">
+  <h2>Use-case matrix</h2>
+  <table>
+    <tr><th>Item</th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+    <tr><td>Pesto</td><td>Confirm-gate reference</td><td>Cluster demos</td><td>—</td><td>Cluster admin</td></tr>
+    <tr><td>Railway Websites</td><td>Asset mirrors</td><td>Client microsites</td><td>Agent-deployable pages</td><td>Free hosting</td></tr>
+    <tr><td>10 GbE guide</td><td>—</td><td>Infra planning</td><td>—</td><td>Homelab upgrade</td></tr>
+    <tr><td>AI Era</td><td>Provenance pattern</td><td>Explainers</td><td>Review-gate model</td><td>History reading</td></tr>
+  </table>
+</article>
+
+<article class="card">
+  <h2>Top actions</h2>
+  <ul class="wins">
+    <li>Install Pesto on one non-prod cluster</li>
+    <li>Deploy one static asset with railway up --website</li>
+    <li>Skim AI Era's 2025-2026 timeline once</li>
+    <li>Price the 2-port SFP+ switch upgrade</li>
+  </ul>
+</article>
+
+<article class="card">
+  <h2>Source trail</h2>
+  <ul class="wins">
+    <li><a href="https://pesto.pt/">pesto.pt</a> · <a href="https://github.com/sysadmin-pt/pesto-app">source</a></li>
+    <li><a href="https://blog.railway.com/p/railway-websites">Railway Websites launch post</a></li>
+    <li><a href="https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html">10 Gb/s home network write-up</a></li>
+    <li><a href="https://eraofai.org/">AI Era timeline</a></li>
+  </ul>
+</article>
+
+      </section>
+    </main>
+  </body>
+</html>
