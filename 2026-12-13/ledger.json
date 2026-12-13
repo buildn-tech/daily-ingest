@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T10:05:00+01:00",
+  "editorial_thesis": "The weekend’s signal is about owning the layer you depend on: the JSON library in your home stack, the analytics on your site, the taste constraints on your agents, and even the clock inside your test VM.",
+  "topic_groups": [
+    {
+      "slug": "self-hosted-security",
+      "title": "Self-Hosted Stack Under Pressure",
+      "selection_rationale": "Self-hosting/security last ran Nov 22; the orjson emergency is a material, still-live event with a lesson set Buildn can reuse for Env Vault and hosted-MCP incident response.",
+      "sources": [
+        {
+          "title": "Critical security update in Home Assistant 2026.12.2",
+          "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-11",
+          "why_selected": "Shows what a healthy emergency response looks like across an ecosystem: one library, four projects, one-day patches.",
+          "usefulness": "Model for Env Vault dependency emergencies: single fork, coordinated release, explicit upgrade instruction."
+        },
+        {
+          "title": "Unpatched critical vulnerabilities in orjson (Trail of Bits)",
+          "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "One of those \"everyone depends on it\" libraries; the disclosure method (coordinated fork + downstream patching) is the interesting part.",
+          "usefulness": "Adds a named target to client dependency audits; validates keeping a vendored fork as an escalation path."
+        },
+        {
+          "title": "Nabu Casa disabled remote access for unpatched instances",
+          "url": "https://www.nabucasa.com/news/2026-12-10-remote-access-security-update/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "Best-practice containment, worst-practice comms sequencing: users were locked out before the update was even visible to them.",
+          "usefulness": "Direct input to Buildn hosted-MCP/Env Vault policy: containment should follow release availability, with in-product messaging."
+        },
+        {
+          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+          "source_type": "release",
+          "published_or_updated": "2026-12-12",
+          "why_selected": "The firmware inside the boxes homelabbers and small offices actually deploy.",
+          "usefulness": "Firmware-currency check for any client office network and for Buildn’s own edge devices."
+        },
+        {
+          "title": "NexusShield — local secret, SBoM and license scanner (Show HN)",
+          "url": "https://github.com/itsolutions-global/it-solutions-suite",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-13",
+          "why_selected": "Same-week counterpoint: hygiene tooling that runs before things ship rather than after breach.",
+          "usefulness": "Candidate for Buildn repo CI; pairs with the secret-detection boundary lane from October."
+        }
+      ]
+    },
+    {
+      "slug": "first-party-analytics",
+      "title": "First-Party Analytics Moves In-House",
+      "selection_rationale": "Marketing/analytics last ran Nov 22; Runlight is a new architecture (in-app, MCP-first) and the Apple story is a fresh consent/growth datapoint with regulatory teeth.",
+      "sources": [
+        {
+          "title": "Runlight — open-source analytics that runs inside your own app",
+          "url": "https://runlight.sh/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-13",
+          "why_selected": "Inverts the SaaS-analytics model: no third party, no cookie banner, cost flat with traffic, and agents become first-class analytics consumers.",
+          "usefulness": "Default analytics candidate for Buildn landing pages and client sites; the MCP endpoint is exactly the agent-workflow hook Buildn prefers."
+        },
+        {
+          "title": "runlightsh/runlight (source)",
+          "url": "https://github.com/runlightsh/runlight",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-13",
+          "why_selected": "Self-hostable by construction — the data never has to leave your stack.",
+          "usefulness": "Audit the counting script before adopting; confirm it stores nothing personal as claimed."
+        },
+        {
+          "title": "Apple Store subscription trial sign-ups (Consumer Rights Wiki)",
+          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+          "source_type": "news",
+          "published_or_updated": "2026-12-12",
+          "why_selected": "A household-name company drifted into negative-option dark patterns — consent UX, not ads, is the growth battleground now.",
+          "usefulness": "Consent-design checklist for Buildn client funnels: who pressed Agree, on whose device, with what email trail."
+        },
+        {
+          "title": "FTC negative-option rulemaking docket",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/03/ftc-seeks-public-comment-response-advance-notice-proposed-rulemaking-regarding-negative-option",
+          "source_type": "news",
+          "published_or_updated": "2026-03-11",
+          "why_selected": "Renewal flows that hide the off-ramp are moving from gray area toward rule territory.",
+          "usefulness": "Compliance lens for subscription pricing work in Egypt/US client projects."
+        }
+      ]
+    },
+    {
+      "slug": "agent-ui-craft",
+      "title": "Designing for Agent-Built Interfaces",
+      "selection_rationale": "Design tooling last ran Nov 22; No Slop UI is a materially new artifact class (agent taste skills) that directly upgrades Buildn’s artifact/design pipeline.",
+      "sources": [
+        {
+          "title": "No Slop UI — a frontend design skill for Claude Code and Codex",
+          "url": "https://no-slop-ui.dev/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-13",
+          "why_selected": "Turns per-project nagging into a portable taste profile for coding agents — the missing layer between \"generate UI\" and \"generate good UI\".",
+          "usefulness": "Adopt as the default UI-review skill for Buildn artifact and design-delivery work; extend with Buildn-specific rules (answer-first reports, zero-script pages)."
+        },
+        {
+          "title": "LeoStehlik/no-slop-ui (SKILL.md + review checklist)",
+          "url": "https://github.com/LeoStehlik/no-slop-ui",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-13",
+          "why_selected": "The value is the checklist, not the installer; the SKILL.md is a template for writing your own taste skills.",
+          "usefulness": "Seed a buildn-taste skill covering html-report conventions (no scripts, editorial cards, sparse prose)."
+        },
+        {
+          "title": "AI Era: an open timeline of AI since 1700",
+          "url": "https://eraofai.org/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-12",
+          "why_selected": "Useful raw material for client decks, marketing content, and educational artifacts — properly sourced history beats generated lore.",
+          "usefulness": "Pull dated milestones into Buildn marketing pages and workshop intros with direct citations."
+        },
+        {
+          "title": "TableTop-Beamer — atmospheric projection mapping for board games",
+          "url": "https://github.com/McFredward/TableTop-Beamer",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-12",
+          "why_selected": "A reminder lane: physical-space creative computing is where client wow-factor lives, and it is buildable with hobby hardware.",
+          "usefulness": "Client event/experiential ideas; a concrete demo for Egypt fitout venue work."
+        }
+      ]
+    },
+    {
+      "slug": "build-time-infrastructure",
+      "title": "Buying Back Test and Storage Time",
+      "selection_rationale": "Compute/data-infra ran Dec 12 as inference serving; this is a distinct build-time/IO angle with directly adoptable tooling and zero source overlap.",
+      "sources": [
+        {
+          "title": "QEMU is wasting your time (Farid Zakaria)",
+          "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-11",
+          "why_selected": "A category insight, not a micro-benchmark: deterministic VMs make time itself a tunable resource for test suites and agent sandboxes.",
+          "usefulness": "Blueprint for Buildn workflow-run testing: fast-forward through cooldowns, replay failures deterministically."
+        },
+        {
+          "title": "Rewind — the deterministic VM",
+          "url": "https://rewindvm.dev/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-12",
+          "why_selected": "Replay-and-debug for flaky tests is exactly the evidence model Buildn’s workflow engine wants for agent-executed steps.",
+          "usefulness": "Prototype as the runtime for hermetic client test environments; flamegraphs double as review evidence."
+        },
+        {
+          "title": "lakeFS Mount vs Mountpoint for Amazon S3 on MLPerf Storage",
+          "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+          "source_type": "blog",
+          "published_or_updated": "2026-10-15",
+          "why_selected": "POSIX access to object stores at kernel speed — and a model of how to benchmark without lying (stated hardware, dataset, version).",
+          "usefulness": "For Buildn Env Vault data-plane decisions and any client ML pipeline on S3; the benchmark methodology is reusable in client proposals."
+        },
+        {
+          "title": "Show HN: Building a peer-to-peer \"internet\" (pwb)",
+          "url": "https://github.com/plainprince/pwb",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-12",
+          "why_selected": "Keeps the local-first/sovereignty conversation honest about what a non-HTTP transport actually costs.",
+          "usefulness": "Ideas input for Env Vault’s device-to-device sync design; mostly conceptual for now."
+        }
+      ]
+    }
+  ]
+}

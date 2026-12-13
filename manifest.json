@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-12T09:07:54.303771+00:00",
+  "updated_at": "2026-12-13T09:04:39.129820+00:00",
   "days": [
+    {
+      "date": "2026-12-13",
+      "path": "2026-12-13",
+      "reports": [
+        {
+          "lane": "self-hosted-security",
+          "title": "Self-Hosted Stack Under Pressure",
+          "url": "2026-12-13/self-hosted-security.html"
+        },
+        {
+          "lane": "first-party-analytics",
+          "title": "First-Party Analytics Moves In-House",
+          "url": "2026-12-13/first-party-analytics.html"
+        },
+        {
+          "lane": "agent-ui-craft",
+          "title": "Designing for Agent-Built Interfaces",
+          "url": "2026-12-13/agent-ui-craft.html"
+        },
+        {
+          "lane": "build-time-infrastructure",
+          "title": "Buying Back Test and Storage Time",
+          "url": "2026-12-13/build-time-infrastructure.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "path": "2026-12-12",

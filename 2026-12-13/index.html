@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Daily Ingest Overview — 2026-12-13</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root{--brand:#01dc82;--deep:#033330;--lime:#cfe66a;--red:#b3261e;--amber:#9a6700;--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--bg:#fafaf9;--card:#fff;--serif:"Newsreader",Georgia,serif;--sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55}
+main{max-width:64rem;margin:0 auto;padding:3rem 1.5rem}
+h1{font-family:var(--serif);color:var(--deep);font-size:2rem;font-weight:600;margin:0}
+h2{font-family:var(--serif);color:var(--deep);font-size:1.35rem;font-weight:600;margin:0 0 .5rem}
+h3{font-family:var(--sans);font-size:.95rem;margin:1.2rem 0 .3rem;color:var(--deep)}
+a{color:#0a8f5b}
+.wordmark{display:flex;align-items:center;gap:.6rem;font-weight:700;color:var(--deep);letter-spacing:-.01em}
+header{display:flex;flex-direction:column;gap:.4rem;margin-bottom:2.5rem}
+header .meta{color:var(--muted);font-size:.85rem}
+.readout{font-family:var(--serif);font-size:1.05rem;color:var(--deep);max-width:52rem}
+section{display:flex;flex-direction:column;gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:1.5rem}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:.25rem 0 1rem}
+.badge{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;font-weight:600;padding:.15rem .5rem;border-radius:.35rem;background:#f1f5f9;color:var(--muted)}
+.badge.good{background:#dcfce7;color:#166534}.badge.warn{background:#fef3c7;color:var(--amber)}.badge.spec{background:#e2e8f0;color:#334155}
+.facts{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem;color:var(--muted);margin:0 0 1rem;padding:0;list-style:none}
+.facts li{padding:.1rem 0}
+.diagram{border:1px solid var(--line);border-radius:.5rem;background:#fff;padding:1rem;margin:1rem 0}
+.diagram svg{display:block;max-width:100%;height:auto}
+.label{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;fill:var(--muted);color:var(--muted)}
+.tbox{font-size:.72rem;font-weight:600;fill:#0f172a}
+.wins{margin:.5rem 0 0;padding-left:1.1rem}.wins li{margin:.15rem 0}
+.callout{border-left:3px solid var(--amber);background:#fffbeb;color:#713f12;padding:.6rem .9rem;border-radius:.25rem;font-size:.9rem;margin-top:1rem}
+.hl{background:#e7f0bb;padding:0 .15em}
+.kv{font-size:.9rem;margin:.3rem 0}
+.kv b{color:var(--deep)}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin-top:.5rem}
+th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line)}
+th{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+td a{color:#0a8f5b}
+.seam{stroke-dasharray:4 4}.accent{stroke:var(--red)}
+.lanes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:.5rem}
+.lanes a{display:block;background:#fff;border:1px solid var(--line);border-radius:.6rem;padding:1rem;text-decoration:none;color:var(--ink)}
+.lanes a b{color:var(--deep)}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="wordmark"><svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22"><path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/><path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/><path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/></svg><span>Buildn</span></div>
+</header>
+<h1>Daily Ingest Overview — 13 December 2026</h1><div class="meta">4 lanes · adaptive selection</div><div class="readout">The weekend’s signal is about owning the layer you depend on: the JSON library in your home stack, the analytics on your site, the taste constraints on your agents, and even the clock inside your test VM.</div><article class="card"><h2>Lane selection rationale</h2><ul class="wins"><li><b>Self-Hosted Stack Under Pressure</b> — Self-hosting/security last ran Nov 22; the orjson emergency is a material, still-live event with a lesson set Buildn can reuse for Env Vault and hosted-MCP incident response.</li><li><b>First-Party Analytics Moves In-House</b> — Marketing/analytics last ran Nov 22; Runlight is a new architecture (in-app, MCP-first) and the Apple story is a fresh consent/growth datapoint with regulatory teeth.</li><li><b>Designing for Agent-Built Interfaces</b> — Design tooling last ran Nov 22; No Slop UI is a materially new artifact class (agent taste skills) that directly upgrades Buildn’s artifact/design pipeline.</li><li><b>Buying Back Test and Storage Time</b> — Compute/data-infra ran Dec 12 as inference serving; this is a distinct build-time/IO angle with directly adoptable tooling and zero source overlap.</li></ul></article><article class="card"><h2>Lanes</h2><div class="lanes"><a href="https://buildn-tech.github.io/daily-ingest/2026-12-13/daily-ingest-self-hosted-security-20261213.html"><b>Self-Hosted Stack Under Pressure</b><br/><span style="color:var(--muted);font-size:.85rem">A 96-hour window put the self-hosted default stack under real pressure: Trail of Bits disclosed critical orjson vulnerabilities and the Open Home Foun…</span></a><a href="https://buildn-tech.github.io/daily-ingest/2026-12-13/daily-ingest-first-party-analytics-20261213.html"><b>First-Party Analytics Moves In-House</b><br/><span style="color:var(--muted);font-size:.85rem">Runlight launched on Show HN with a genuinely different analytics architecture: instead of a SaaS beacon, the counting script, dashboard, and data liv…</span></a><a href="https://buildn-tech.github.io/daily-ingest/2026-12-13/daily-ingest-agent-ui-craft-20261213.html"><b>Designing for Agent-Built Interfaces</b><br/><span style="color:var(--muted);font-size:.85rem">The weekend’s most-commented Show HN (148 points, 105 comments) is No Slop UI: a skills.sh skill for Claude Code and Codex that encodes one reviewer’s…</span></a><a href="https://buildn-tech.github.io/daily-ingest/2026-12-13/daily-ingest-build-time-infrastructure-20261213.html"><b>Buying Back Test and Storage Time</b><br/><span style="color:var(--muted);font-size:.85rem">Two infrastructure posts on the Dec 12 front page attack the same enemy — time spent waiting on infrastructure you did not choose. Rewind, a determini…</span></a></div></article><article class="card"><h2>Top three today</h2><ol class="wins"><li>Run pip-audit/uv lock scans for orjson across all Buildn repos today.</li><li>Install Runlight on one Buildn property and connect its MCP token to Hermes today.</li><li>Install No Slop UI and run it against the next Buildn artifact build.</li><li>Run one integration test under Rewind and compare wall time against QEMU.</li></ol></article>
+</main>
+</body>
+</html>
