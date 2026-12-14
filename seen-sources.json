@@ -1,6 +1,71 @@
 {
-  "updated_at": "2026-12-13T09:04:39.129820+00:00",
+  "updated_at": "2026-12-14T09:13:13.503416+00:00",
   "sources": {
+    "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Opus & Sonnet keep breaking written rules in skills (Ajay Chavda)"
+    },
+    "https://theagenttimes.com/articles/opus-and-sonnet-break-written-skill-rules-in-hatamoto-logs-0fdc7377": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "The Agent Times: Opus and Sonnet Break Written Skill Rules in Hatamoto Logs"
+    },
+    "https://news.ycombinator.com/item?id=50872677": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Hacker News discussion (178 pts)"
+    },
+    "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-11",
+      "title": "Breaking HDCP 2.x \u2014 Part 1: Keys in the Firmware"
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Tom's Hardware: AI agent cracks HDMI video encryption"
+    },
+    "https://nvd.nist.gov/vuln/detail/cve-2026-146431": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "CVE-2026-146431: Dropbear SSH timing leak"
+    },
+    "https://github.com/mkj/dropbear/commit/851c0bd19f2bf57c9983c1a0b2a7da9939cbdb87": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Dropbear fix commit 851c0bd"
+    },
+    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "PirateFace: Deterministic BitTorrent infohashes for open-weight models"
+    },
+    "https://github.com/slatedb/slatedb-etcd": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "slatedb-etcd: etcd v3 server with state in S3"
+    },
+    "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "First Steps on a New Server (David \u00c1lvarez Rosa)"
+    },
+    "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Be sure to clean up your SPF records when moving hosts"
+    },
+    "https://www.firstpost.com/explainers/whatsapp-instagram-facebook-down-connection-meta-microsoft-azure-outage-14066552.html": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Meta outage: Instagram, WhatsApp, Muse down (Firstpost explainer)"
+    },
+    "https://github.com/JustDashboard/Just-Dashboard": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "title": "Just Dashboard \u2014 self-hosted control panel for a single Linux server"
+    },
     "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2": {
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
@@ -155,11 +220,6 @@
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
       "title": "Anthropic: Pretraining data can play a large role in misalignment"
-    },
-    "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html": {
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "title": "Breaking HDCP 2.x \u2014 Part 1: Keys in the Firmware"
     },
     "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges": {
       "first_seen": "2026-12-11",

@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-13T09:04:39.129820+00:00",
+  "updated_at": "2026-12-14T09:13:13.503416+00:00",
   "days": [
+    {
+      "date": "2026-12-14",
+      "path": "2026-12-14",
+      "reports": [
+        {
+          "lane": "skill-rules-vs-gates",
+          "title": "Skill Rules vs. Measured Gates",
+          "url": "2026-12-14/skill-rules-vs-gates.html"
+        },
+        {
+          "lane": "cryptographic-exposure-wave",
+          "title": "Cryptographic Exposure Wave",
+          "url": "2026-12-14/cryptographic-exposure-wave.html"
+        },
+        {
+          "lane": "open-distribution-swarm",
+          "title": "Open Distribution + Durable State",
+          "url": "2026-12-14/open-distribution-swarm.html"
+        },
+        {
+          "lane": "server-hygiene",
+          "title": "Server Hygiene + Dependency Risk",
+          "url": "2026-12-14/server-hygiene.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "path": "2026-12-13",

@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:00:00+01:00",
+  "editorial_thesis": "Today's strongest signal is measurement replacing instruction: skill prose is costing strong models accuracy, cryptographic trust is failing at two different layers, open infrastructure is becoming byte-exact specs, and server hygiene is paying off in runbooks and DNS records.",
+  "topic_groups": [
+    {
+      "slug": "skill-rules-vs-gates",
+      "title": "Skill Rules vs. Measured Gates",
+      "selection_rationale": "Agent governance last ran Dec 11 with an observability angle; this is a material update \u2014 the first quantified evidence that prose skills actively reduce frontier-model solve rates and raise cost, plus a working exit-code gate that shipped 869 runs unattended.",
+      "sources": [
+        {
+          "title": "Opus & Sonnet keep breaking written rules in skills (Ajay Chavda)",
+          "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-13",
+          "why_selected": "3,787 logged violations of written skill rules by frontier models in 7 weeks; corroborates Olson's benchmark with independent field data.",
+          "usefulness": "Argument for exit-code gates over narrated process \u2014 directly applicable to Buildn OS task gates and HITL design."
+        },
+        {
+          "title": "The Agent Times: Opus and Sonnet Break Written Skill Rules in Hatamoto Logs",
+          "url": "https://theagenttimes.com/articles/opus-and-sonnet-break-written-skill-rules-in-hatamoto-logs-0fdc7377",
+          "source_type": "news",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "Independent corroboration with primary-source provenance labels (REPORTED, 6 sources).",
+          "usefulness": "Confirms the specific numbers before relying on them."
+        },
+        {
+          "title": "Hacker News discussion (178 pts)",
+          "url": "https://news.ycombinator.com/item?id=50872677",
+          "source_type": "news",
+          "published_or_updated": "2026-12-13",
+          "why_selected": "Community signal on the same measurement debate.",
+          "usefulness": "Counterarguments worth reading before changing your own harness."
+        }
+      ]
+    },
+    {
+      "slug": "cryptographic-exposure-wave",
+      "title": "Cryptographic Exposure Wave",
+      "selection_rationale": "Security ran Dec 13 on the orjson incident (supply-chain); today is a distinct crypto layer \u2014 key material and timing channels. Two independent exposures landed within 48 hours plus a mainstream crypto primer.",
+      "sources": [
+        {
+          "title": "Breaking HDCP 2.x \u2014 Part 1: Keys in the Firmware (Binary Ninja)",
+          "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "AI-agent-assisted exhaustive firmware sweep found 12 live HDCP receiver keys across 303 models from 31 brands.",
+          "usefulness": "Template for agent-driven corpus auditing; exposure affects essentially all 4K monitor playback trust."
+        },
+        {
+          "title": "Tom's Hardware: AI agent cracks HDMI video encryption",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+          "source_type": "news",
+          "published_or_updated": "2026-12-12",
+          "why_selected": "Mainstream coverage confirms impact scale and the revocation dilemma.",
+          "usefulness": "Impact framing for explaining the finding to clients."
+        },
+        {
+          "title": "CVE-2026-146431: Dropbear SSH timing leak",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+          "source_type": "docs",
+          "published_or_updated": "2026-12-08",
+          "why_selected": "Network-observable ~200\u00b5s timing difference in ECDSA key generation leaks the long-term key over many handshakes.",
+          "usefulness": "Direct action item for any fleet running Dropbear (embedded devices, small VPS)."
+        },
+        {
+          "title": "Dropbear fix commit 851c0bd",
+          "url": "https://github.com/mkj/dropbear/commit/851c0bd19f2bf57c9983c1a0b2a7da9939cbdb87",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-06",
+          "why_selected": "Primary source: one-line constant-time fix with curve-by-curve signature counts.",
+          "usefulness": "Shows exactly what the patch changes \u2014 useful when triaging unpatched embedded devices."
+        }
+      ]
+    },
+    {
+      "slug": "open-distribution-swarm",
+      "title": "Open Distribution + Durable State",
+      "selection_rationale": "Open infrastructure ran Dec 12 as inference serving; this is a different layer \u2014 distribution and coordination. Both items define byte-exact formats that make openness a conformance target, and neither source overlaps prior coverage.",
+      "sources": [
+        {
+          "title": "PirateFace: Deterministic BitTorrent infohashes for open-weight models",
+          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-13",
+          "why_selected": "292-point HN thread; fixes the tool-dependent torrent splitting that fragments open-weight swarms.",
+          "usefulness": "Seeding open models you use becomes a concrete resilience contribution."
+        },
+        {
+          "title": "slatedb-etcd: etcd v3 server with state in S3",
+          "url": "https://github.com/slatedb/slatedb-etcd",
+          "source_type": "repo",
+          "published_or_updated": "2026-11-17",
+          "why_selected": "Existing etcd clients work unchanged while the database lives in S3; followers bootstrap from checkpoints.",
+          "usefulness": "Cheap, S3-durable control plane for self-hosted clusters \u2014 with explicit early-stage warnings."
+        }
+      ]
+    },
+    {
+      "slug": "server-hygiene",
+      "title": "Server Hygiene + Dependency Risk",
+      "selection_rationale": "Self-hosting/ops last ran Dec 7 (patch radar) and Dec 13 (stack under pressure); today's angle is onboarding craft and dependency blast radius \u2014 a checklist, DNS hygiene, two same-day platform outages, and a new single-server control panel. Zero source overlap.",
+      "sources": [
+        {
+          "title": "First Steps on a New Server (David \u00c1lvarez Rosa)",
+          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+          "source_type": "blog",
+          "published_or_updated": "2026-05-17",
+          "why_selected": "506-point HN thread; a decade of bootstrap steps written down and reusable as a runbook.",
+          "usefulness": "Turn into a client onboarding deliverable or an agent-executed bootstrap script."
+        },
+        {
+          "title": "Be sure to clean up your SPF records when moving hosts",
+          "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-13",
+          "why_selected": "Small, frequently-omitted migration step with real deliverability consequences.",
+          "usefulness": "Immediate action item for buildn.tech (Resend + team@ sending)."
+        },
+        {
+          "title": "Meta outage: Instagram, WhatsApp, Muse down (Firstpost explainer)",
+          "url": "https://www.firstpost.com/explainers/whatsapp-instagram-facebook-down-connection-meta-microsoft-azure-outage-14066552.html",
+          "source_type": "news",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "Multi-product, ad-reporting-inclusive outage on the same day as an Azure storage disruption.",
+          "usefulness": "Evidence for client conversations about third-party channel dependency."
+        },
+        {
+          "title": "Just Dashboard \u2014 self-hosted control panel for a single Linux server",
+          "url": "https://github.com/JustDashboard/Just-Dashboard",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "Fresh Show HN; immutable releases with health-gated cutover and a git/PTY workbench in one panel.",
+          "usefulness": "Candidate to replace glue stacks on single-server client setups; needs an auth review first."
+        }
+      ]
+    }
+  ]
+}

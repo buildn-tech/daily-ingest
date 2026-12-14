@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Daily Ingest — Open Distribution and Durable State</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>:root{--brand:#01dc82;--deep:#033330;--lime:#cfe66a;--red:#b3261e;--amber:#9a6700;--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--bg:#fafaf9;--card:#fff;--serif:"Newsreader",Georgia,serif;--sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55}
+main{max-width:64rem;margin:0 auto;padding:3rem 1.5rem}
+h1{font-family:var(--serif);color:var(--deep);font-size:2rem;font-weight:600;margin:0}
+h2{font-family:var(--serif);color:var(--deep);font-size:1.35rem;font-weight:600;margin:0 0 .5rem}
+h3{font-family:var(--sans);font-size:.95rem;margin:1.2rem 0 .3rem;color:var(--deep)}
+a{color:#0a8f5b}
+.wordmark{display:flex;align-items:center;gap:.6rem;font-weight:700;color:var(--deep);letter-spacing:-.01em}
+header{display:flex;flex-direction:column;gap:.4rem;margin-bottom:2.5rem}
+header .meta{color:var(--muted);font-size:.85rem}
+.readout{font-family:var(--serif);font-size:1.05rem;color:var(--deep);max-width:52rem}
+section{display:flex;flex-direction:column;gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:1.5rem}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:.25rem 0 1rem}
+.badge{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;font-weight:600;padding:.15rem .5rem;border-radius:.35rem;background:#f1f5f9;color:var(--muted)}
+.badge.good{background:#dcfce7;color:#166534}.badge.warn{background:#fef3c7;color:var(--amber)}.badge.spec{background:#e2e8f0;color:#334155}
+.badge.problem{background:#fee2e2;color:var(--red)}
+.facts{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem;color:var(--muted);margin:0 0 1rem;padding:0;list-style:none}
+.facts li{padding:.1rem 0}
+.diagram{border:1px solid var(--line);border-radius:.5rem;background:#fff;padding:1rem;margin:1rem 0}
+.diagram svg{display:block;max-width:100%;height:auto}
+.label{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;fill:var(--muted);color:var(--muted)}
+.tbox{font-size:.72rem;font-weight:600;fill:#0f172a}
+.wins{margin:.5rem 0 0;padding-left:1.1rem}.wins li{margin:.15rem 0}
+.callout{border-left:3px solid var(--amber);background:#fffbeb;color:#713f12;padding:.6rem .9rem;border-radius:.25rem;font-size:.9rem;margin-top:1rem}
+.hl{background:#e7f0bb;padding:0 .15em}
+.kv{font-size:.9rem;margin:.3rem 0}.kv b{color:var(--deep)}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin-top:.5rem}
+th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line)}
+th{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+td a{color:#0a8f5b}
+.seam{stroke-dasharray:4 4}.accent{stroke:var(--red)}
+.action{border-left:3px solid var(--brand);background:#f2fdf8;padding:.6rem .9rem;border-radius:.25rem;font-size:.9rem;margin-top:.75rem}
+.lanes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:.5rem}
+.lanes a{display:block;background:#fff;border:1px solid var(--line);border-radius:.6rem;padding:1rem;text-decoration:none;color:var(--ink)}
+.lanes a b{color:var(--deep)}</style>
+</head>
+<body>
+<main>
+<header><div class="wordmark"><svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22"><path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/><path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/><path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/></svg><span>Buildn</span></div></header>
+<h1>Daily Ingest — Open Distribution and Durable State</h1><div class="meta">Daily Ingest Dossier · 2026-12-14 · adaptive selection</div>
+<div class="readout" style="margin:1rem 0 2.5rem">Two infrastructure moves make openness a matter of exact bytes: a packing standard that gives every open-weight model one deterministic BitTorrent infohash regardless of packing tool, and an etcd-compatible server whose whole state lives in S3. Both are young, both are Rust, and both make interop a conformance target instead of a promise.</div>
+<section>('<article class="card"><h2>Deterministic infohashes merge every model\'s swarm</h2><div class="badges"><span class="badge good">good</span><span class="badge ">new-standard</span></div><ul class="facts"><li><li>Fixes piece size, file order, padding, layout choices</li><li>v1+v2 hybrid, exactly six info keys</li><li>Conformance = byte-identical to reference builder</li></li></ul><div class="diagram"><svg viewBox="0 0 640 150" role="img" aria-label="Different tools produced split swarms; spec unifies them">\n{ad}\n<rect x="10" y="25" width="160" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="90" y="49" text-anchor="middle" class="tbox">tool A</text>\n<rect x="10" y="85" width="160" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="90" y="109" text-anchor="middle" class="tbox">tool B</text>\n<line x1="170" y1="45" x2="300" y2="40" class="accent seam" marker-end="url(#l3r)"/><line x1="170" y1="105" x2="300" y2="110" class="accent seam" marker-end="url(#l3r)"/>\n<rect x="300" y="55" width="120" height="40" rx="6" fill="#fff" stroke="var(--red)"/><text x="360" y="79" text-anchor="middle" class="tbox">split swarm</text>\n<line x1="170" y1="75" x2="470" y2="75" stroke="#166534" marker-end="url(#l3g)"/>\n<rect x="470" y="55" width="160" height="40" rx="6" fill="#fff" stroke="#166534"/><text x="550" y="79" text-anchor="middle" class="tbox">one infohash</text>\n</svg></div><ul class="wins"><li>Spec is ~2 pages, fully deterministic</li><li>Any tool can conform independently</li><li>Swarm size = distribution resilience</li><li>Pairs with seeding-budget CLI</li></ul><div class="callout">Adoption is the open question: a spec only matters if model distributors actually emit conforming torrents.</div></article>', '<article class="card"><h2>etcd state moves to S3 with Rust + SlateDB</h2><div class="badges"><span class="badge good">good</span><span class="badge warn">early</span></div><ul class="facts"><li><li>etcd v3 compatible, existing clients unchanged</li><li>Raft log local; state checkpointed to S3</li><li>New follower reads DB straight from S3</li></li></ul><div class="diagram"><svg viewBox="0 0 640 150" role="img" aria-label="Leader and followers with S3-backed state">\n{ad}\n<rect x="20" y="55" width="170" height="45" rx="6" fill="#fff" stroke="#166534"/><text x="105" y="74" text-anchor="middle" class="tbox">leader</text><text x="105" y="92" text-anchor="middle" class="label">Raft log, local disk</text>\n<line x1="190" y1="70" x2="300" y2="70" stroke="#94a3b8" marker-end="url(#l3b)"/>\n<rect x="300" y="30" width="140" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="370" y="54" text-anchor="middle" class="tbox">follower</text>\n<rect x="300" y="85" width="140" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="370" y="109" text-anchor="middle" class="tbox">new follower</text>\n<line x1="440" y1="75" x2="500" y2="75" stroke="#94a3b8" marker-end="url(#l3b)"/>\n<rect x="500" y="55" width="120" height="45" rx="6" fill="#fff" stroke="var(--brand)"/><text x="560" y="74" text-anchor="middle" class="tbox">S3 state</text><text x="560" y="92" text-anchor="middle" class="label">checkpoint name</text>\n</svg></div><ul class="wins"><li>Bootstrap a follower without quorum</li><li>53 stars, 16 open issues</li><li>S3 = cheap durable control plane</li><li>Fits self-hosted k8s niches</li></ul><div class="callout">Explicitly early development: formats can change in any release with no migration path. Not for data you cannot rebuild.</div></article>', '<article class="card"><h2>Distribution and durability both become explicit formats</h2><div class="badges"><span class="badge good">good</span><span class="badge ">infra</span></div><ul class="facts"><li><li>Both are Rust projects, both define exact bytes on the wire</li><li>Interoperability by conformance, not by trust</li></li></ul><div class="diagram"><svg viewBox="0 0 640 130" role="img" aria-label="Parallel moves to specified byte formats">\n{ad}\n<rect x="10" y="20" width="280" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="150" y="44" text-anchor="middle" class="tbox">pirateface: fixed torrent info dict</text>\n<rect x="350" y="20" width="280" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="490" y="44" text-anchor="middle" class="tbox">slatedb-etcd: fixed S3 checkpoint format</text>\n<line x1="150" y1="60" x2="150" y2="85" class="seam" stroke="#94a3b8" marker-end="url(#l3c)"/><line x1="490" y1="60" x2="490" y2="85" class="seam" stroke="#94a3b8" marker-end="url(#l3c)"/>\n<text x="150" y="108" text-anchor="middle" class="label">distribution layer</text>\n<text x="490" y="108" text-anchor="middle" class="label">coordination layer</text>\n</svg></div><ul class="wins"><li>Byte-exact specs beat integrations</li><li>Independence from a single host</li><li>Both projects are young — track, don\'t bet</li></ul><div class="callout">Both items carry the same risk shape: an independent ecosystem forming around a spec is the payoff; premature dependence is the downside.</div></article>')</section>
+<article class="card"><h2>Use-case matrix</h2><table><tr><th>Context</th><th>Apply</th></tr>
+<tr><td>Buildn OS</td><td>Deterministic-artifact thinking maps to Buildn's append-only, diffable event records</td></tr>
+<tr><td>Client work</td><td>Self-hosted client clusters: slatedb-etcd as a cheap, S3-durable control plane candidate</td></tr>
+<tr><td>Agent workflows</td><td>Pull open-weight models as torrents when API bandwidth is the bottleneck</td></tr>
+<tr><td>Personal leverage</td><td>Seed open models you use; a few hundred GB keeps weights alive</td></tr></table></article>
+<article class="card"><h2>Top actions</h2><ul class="wins"><li>Read the packing spec — it is short</li><li>Star slatedb/slatedb-etcd and watch the API churn</li><li>Try pirateface seed on one model you already run</li></ul></article>
+<article class="card"><h2>Source trail</h2><ul class="facts"><li><a href="https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md">github.com/pirateface — PACKING_SPEC.md</a></li><li><a href="https://news.ycombinator.com/item?id=50876782">news.ycombinator.com/item?id=50876782</a></li><li><a href="https://github.com/slatedb/slatedb-etcd">github.com/slatedb/slatedb-etcd</a></li></ul></article>
+</main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Daily Ingest — Cryptographic Exposure Wave</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>:root{--brand:#01dc82;--deep:#033330;--lime:#cfe66a;--red:#b3261e;--amber:#9a6700;--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--bg:#fafaf9;--card:#fff;--serif:"Newsreader",Georgia,serif;--sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55}
+main{max-width:64rem;margin:0 auto;padding:3rem 1.5rem}
+h1{font-family:var(--serif);color:var(--deep);font-size:2rem;font-weight:600;margin:0}
+h2{font-family:var(--serif);color:var(--deep);font-size:1.35rem;font-weight:600;margin:0 0 .5rem}
+h3{font-family:var(--sans);font-size:.95rem;margin:1.2rem 0 .3rem;color:var(--deep)}
+a{color:#0a8f5b}
+.wordmark{display:flex;align-items:center;gap:.6rem;font-weight:700;color:var(--deep);letter-spacing:-.01em}
+header{display:flex;flex-direction:column;gap:.4rem;margin-bottom:2.5rem}
+header .meta{color:var(--muted);font-size:.85rem}
+.readout{font-family:var(--serif);font-size:1.05rem;color:var(--deep);max-width:52rem}
+section{display:flex;flex-direction:column;gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:1.5rem}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:.25rem 0 1rem}
+.badge{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;font-weight:600;padding:.15rem .5rem;border-radius:.35rem;background:#f1f5f9;color:var(--muted)}
+.badge.good{background:#dcfce7;color:#166534}.badge.warn{background:#fef3c7;color:var(--amber)}.badge.spec{background:#e2e8f0;color:#334155}
+.badge.problem{background:#fee2e2;color:var(--red)}
+.facts{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem;color:var(--muted);margin:0 0 1rem;padding:0;list-style:none}
+.facts li{padding:.1rem 0}
+.diagram{border:1px solid var(--line);border-radius:.5rem;background:#fff;padding:1rem;margin:1rem 0}
+.diagram svg{display:block;max-width:100%;height:auto}
+.label{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;fill:var(--muted);color:var(--muted)}
+.tbox{font-size:.72rem;font-weight:600;fill:#0f172a}
+.wins{margin:.5rem 0 0;padding-left:1.1rem}.wins li{margin:.15rem 0}
+.callout{border-left:3px solid var(--amber);background:#fffbeb;color:#713f12;padding:.6rem .9rem;border-radius:.25rem;font-size:.9rem;margin-top:1rem}
+.hl{background:#e7f0bb;padding:0 .15em}
+.kv{font-size:.9rem;margin:.3rem 0}.kv b{color:var(--deep)}
+table{width:100%;border-collapse:collapse;font-size:.85rem;margin-top:.5rem}
+th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line)}
+th{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+td a{color:#0a8f5b}
+.seam{stroke-dasharray:4 4}.accent{stroke:var(--red)}
+.action{border-left:3px solid var(--brand);background:#f2fdf8;padding:.6rem .9rem;border-radius:.25rem;font-size:.9rem;margin-top:.75rem}
+.lanes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:.5rem}
+.lanes a{display:block;background:#fff;border:1px solid var(--line);border-radius:.6rem;padding:1rem;text-decoration:none;color:var(--ink)}
+.lanes a b{color:var(--deep)}</style>
+</head>
+<body>
+<main>
+<header><div class="wordmark"><svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22"><path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/><path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/><path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/></svg><span>Buildn</span></div></header>
+<h1>Daily Ingest — Cryptographic Exposure Wave</h1><div class="meta">Daily Ingest Dossier · 2026-12-14 · adaptive selection</div>
+<div class="readout" style="margin:1rem 0 2.5rem">Two separate cryptographic exposures surfaced this week, both concrete: HDCP 2.x receiver keys pulled from public monitor firmware (an agent did the exhaustive search) and a network-observable timing leak in Dropbear SSH. One is a governance failure, the other an implementation failure, and both end the same way — a private key someone else can use.</div>
+<section>('<article class="card"><h2>An AI agent pulls 12 HDCP master keys out of public firmware</h2><div class="badges"><span class="badge problem">problem</span><span class="badge ">security</span></div><ul class="facts"><li><li>814 firmware images → 303 models, 31 brands</li><li>12 receiver identities + private keys confirmed live</li><li>Keys decrypt HDCP 2.x protected HDMI video</li></li></ul><div class="diagram"><svg viewBox="0 0 640 160" role="img" aria-label="Agent-assisted firmware sweep finds keys, then decrypts HDMI">\n{ad}\n<rect x="10" y="55" width="140" height="45" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="80" y="74" text-anchor="middle" class="tbox">Agent sweep</text><text x="80" y="92" text-anchor="middle" class="label">814 images</text>\n<line x1="150" y1="77" x2="235" y2="77" stroke="#94a3b8" marker-end="url(#l2)"/>\n<rect x="235" y="55" width="150" height="45" rx="6" fill="#fff" stroke="var(--red)"/><text x="310" y="74" text-anchor="middle" class="tbox">12 key leaks</text><text x="310" y="92" text-anchor="middle" class="label">303 models</text>\n<line x1="385" y1="77" x2="465" y2="77" class="accent seam" marker-end="url(#l2r)"/>\n<rect x="465" y="55" width="160" height="45" rx="6" fill="#fff" stroke="var(--red)"/><text x="545" y="74" text-anchor="middle" class="tbox">Decrypt 4K HDMI</text><text x="545" y="92" text-anchor="middle" class="label">revocation hurts owners</text>\n</svg></div><ul class="wins"><li>Discovery loop started as ACR check</li><li>Key + cert adjacency in images</li><li>Live handshake confirmed on retail units</li><li>Revoking keys bricks legit 4K playback</li></ul><div class="callout">Exposure is industry-wide and unpatchable for many devices; DCP declined to discuss remediation. The transferable lesson is the agent workflow: exhaustive fan-out over a public corpus with verification steps.</div></article>', '<article class="card"><h2>A timing side channel in Dropbear SSH leaks ECDSA keys</h2><div class="badges"><span class="badge problem">problem</span><span class="badge ">cve</span></div><ul class="facts"><li><li>CVE-2026-146431, fixed in commit 851c0bd</li><li>~200µs timing difference, observable over the internet</li><li>Repeated signatures → long-term ECDSA key extraction</li></li></ul><div class="diagram"><svg viewBox="0 0 640 150" role="img" aria-label="Skipped zero limbs create timing signal">\n{ad}\n<rect x="10" y="55" width="160" height="45" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="90" y="74" text-anchor="middle" class="tbox">ECDSA key gen</text><text x="90" y="92" text-anchor="middle" class="label">skips zero limbs</text>\n<line x1="170" y1="77" x2="260" y2="77" stroke="#94a3b8" marker-end="url(#l2b)"/>\n<rect x="260" y="55" width="150" height="45" rx="6" fill="#fff" stroke="var(--amber)"/><text x="335" y="74" text-anchor="middle" class="tbox">~200µs jitter</text><text x="335" y="92" text-anchor="middle" class="label">network-visible</text>\n<line x1="410" y1="77" x2="495" y2="77" class="accent seam" marker-end="url(#l2br)"/>\n<rect x="495" y="55" width="135" height="45" rx="6" fill="#fff" stroke="var(--red)"/><text x="562" y="74" text-anchor="middle" class="tbox">Key extraction</text><text x="562" y="92" text-anchor="middle" class="label">many handshakes</text>\n</svg></div><ul class="wins"><li>One-line fix: fake-op zero digits</li><li>Applies to key generation, not signing</li><li>Internet-observable timing is real</li><li>Matches this week\'s crypto primer wave</li></ul><div class="callout">Affects embedded devices running Dropbear (routers, IoT, small VPS images) — the fix may lag on devices that never update.</div></article>', '<article class="card"><h2>Keys, provenance, and post-quantum urgency converge</h2><div class="badges"><span class="badge good">good</span><span class="badge ">learn</span></div><ul class="facts"><li><li>Verge primer on keys and PQC trends same day</li><li>HDCP: credential lifecycle failure</li><li>Dropbear: implementation-layer constant-time failure</li></li></ul><div class="diagram"><svg viewBox="0 0 640 130" role="img" aria-label="Two different failure layers">\n{ad}\n<rect x="10" y="20" width="280" height="40" rx="6" fill="#fff" stroke="var(--red)"/><text x="150" y="44" text-anchor="middle" class="tbox">Layer 1: credentials shipped in firmware</text>\n<rect x="350" y="20" width="280" height="40" rx="6" fill="#fff" stroke="var(--amber)"/><text x="490" y="44" text-anchor="middle" class="tbox">Layer 2: crypto math not constant-time</text>\n<line x1="150" y1="60" x2="150" y2="90" class="seam" stroke="#94a3b8" marker-end="url(#l2c)"/><line x1="490" y1="60" x2="490" y2="90" class="seam" stroke="#94a3b8" marker-end="url(#l2c)"/>\n<text x="150" y="112" text-anchor="middle" class="label">governance fix: never ship secrets</text>\n<text x="490" y="112" text-anchor="middle" class="label">code fix: constant-time implementations</text>\n</svg></div><ul class="wins"><li>Secrets never belong in shipped images</li><li>Timing bugs are one line to fix</li><li>HSM-bound keys resist both classes</li><li>Good week to re-read crypto basics</li></ul><div class="callout">The two cases are different layers of the same problem; a fix at one layer does not cover the other.</div></article>')</section>
+<article class="card"><h2>Use-case matrix</h2><table><tr><th>Context</th><th>Apply</th></tr>
+<tr><td>Buildn OS</td><td>Env Vault device-key design already forbids shipped secrets; validate against the HDCP pattern</td></tr>
+<tr><td>Client work</td><td>Offer a firmware/SSH exposure sweep; Dropbear timing fix is checkable in minutes</td></tr>
+<tr><td>Agent workflows</td><td>The HDCP discovery loop is a reusable template: corpus fan-out + verification</td></tr>
+<tr><td>Personal leverage</td><td>Audit your VPS/embedded fleet for old Dropbear; rotate ECDSA host keys after patch</td></tr></table></article>
+<article class="card"><h2>Top actions</h2><ul class="wins"><li>Check Dropbear version on every device you run</li><li>Read the Binary Ninja post end to end</li><li>Adopt the exhaustive-sweep agent pattern for your own corpora</li></ul></article>
+<article class="card"><h2>Source trail</h2><ul class="facts"><li><a href="https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html">binary.ninja — Breaking HDCP 2.x, Part 1</a></li><li><a href="https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models">tomshardware.com — agent cracks HDCP</a></li><li><a href="https://github.com/mkj/dropbear/commit/851c0bd19f2bf57c9983c1a0b2a7da9939cbdb87">github.com/mkj/dropbear commit 851c0bd</a></li><li><a href="https://nvd.nist.gov/vuln/detail/cve-2026-146431">nvd.nist.gov — CVE-2026-146431</a></li><li><a href="https://news.ycombinator.com/item?id=50869724">news.ycombinator.com/item?id=50869724</a></li><li><a href="https://news.ycombinator.com/item?id=50883369">news.ycombinator.com/item?id=50883369</a></li></ul></article>
+</main>
+</body>
+</html>
