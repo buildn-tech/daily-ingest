@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-14T09:13:13.503416+00:00",
+  "updated_at": "2026-12-15T09:09:41.199881+00:00",
   "days": [
+    {
+      "date": "2026-12-15",
+      "path": "2026-12-15",
+      "reports": [
+        {
+          "lane": "agent-computer-surfaces",
+          "title": "Agents Take the Desktop",
+          "url": "2026-12-15/agent-computer-surfaces.html"
+        },
+        {
+          "lane": "model-economics",
+          "title": "Model Economics + Memory Math",
+          "url": "2026-12-15/model-economics.html"
+        },
+        {
+          "lane": "platform-trust-incidents",
+          "title": "Platform Trust Incidents",
+          "url": "2026-12-15/platform-trust-incidents.html"
+        },
+        {
+          "lane": "workstation-cert-hygiene",
+          "title": "Workstation + Certificate Hygiene",
+          "url": "2026-12-15/workstation-cert-hygiene.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "path": "2026-12-14",

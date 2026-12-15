@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Daily Ingest — Workstation + Certificate Hygiene — 2026-12-15</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --brand: #01dc82; --deep: #033330; --lime: #cfe66a; --red: #b3261e; --amber: #9a6700;
+  --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --bg: #fafaf9; --card: #ffffff;
+  --serif: "Newsreader", Georgia, serif; --sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; }
+main { max-width: 64rem; margin: 0 auto; padding: 3rem 1.5rem; }
+h1 { font-family: var(--serif); color: var(--deep); font-size: 2rem; font-weight: 600; margin: 0; }
+h2 { font-family: var(--serif); color: var(--deep); font-size: 1.35rem; font-weight: 600; margin: 0 0 .5rem; }
+h3 { color: var(--deep); font-size: 1rem; margin: 0 0 .25rem; }
+a { color: var(--brand); }
+p { margin: .4rem 0; font-size: .92rem; }
+.wordmark { display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--deep); letter-spacing: -0.01em; }
+header { display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2.5rem; }
+.date { color: var(--muted); font-size: .85rem; margin: .25rem 0 0; }
+.readout { font-family: var(--serif); font-size: 1.05rem; color: var(--ink); max-width: 46rem; }
+section { display: flex; flex-direction: column; gap: 2rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 1.5rem; }
+.badges { display: flex; flex-wrap: wrap; gap: .5rem; margin: .25rem 0 1rem; }
+.badge { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;
+         padding: .15rem .5rem; border-radius: .35rem; background: #f1f5f9; color: var(--muted); }
+.badge.good { background: #dcfce7; color: #166534; }
+.badge.warn { background: #fef3c7; color: var(--amber); }
+.badge.spec { background: #e2e8f0; color: #334155; }
+.badge.bad { background: #fee2e2; color: var(--red); }
+.facts { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .8rem; color: var(--muted);
+         margin: 0 0 1rem; padding: 0; list-style: none; }
+.facts li { padding: .1rem 0; }
+.diagram { border: 1px solid var(--line); border-radius: .5rem; background: #fff; padding: 1rem; margin: 1rem 0; }
+.diagram svg { display: block; max-width: 100%; height: auto; }
+.label { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; fill: var(--muted); color: var(--muted); }
+.wins { margin: .5rem 0 0; padding-left: 1.1rem; font-size: .92rem; }
+.wins li { margin: .15rem 0; }
+.callout { border-left: 3px solid var(--amber); background: #fffbeb; color: #713f12;
+           padding: .6rem .9rem; border-radius: .25rem; font-size: .9rem; }
+.callout.red { border-left-color: var(--red); background: #fef2f2; color: #7f1d1d; }
+.hl { background: color-mix(in srgb, var(--lime) 60%, transparent); padding: 0 .15em; }
+.seam { stroke-dasharray: 4 4; } .accent { stroke: var(--red); }
+table { width: 100%; border-collapse: collapse; font-size: .85rem; }
+th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--line); }
+th { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; }
+.matrix th:not(:first-child), .matrix td:not(:first-child) { text-align: center; }
+.trail { font-size: .85rem; }
+.trail li { margin: .25rem 0; }
+.topline { border-left: 4px solid var(--brand); }
+</style>
+</head>
+<body><main><div class="wordmark">
+  <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+    <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+    <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+    <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+  </svg>
+  <span>Buildn</span>
+</div>
+<h1>Daily Ingest Dossier — Workstation + Certificate Hygiene</h1>
+<p class="date">2026-12-15 · <a href="daily-ingest-overview-20261215.html">Day overview</a></p>
+<p class="readout">The workstation itself is the story: a demo recovers keystrokes from a MacBook's motion sensor, macOS 27.3's accessibility change will break desktop automation until re-consented, SSH keys belong in agent custody not on disk, and the whole TLS ecosystem is rotating to P-384 — with Certbot 5.11 defaulting to it and ZeroSSL retiring its P-256 chain this week.</p>
+</header>
+<section>
+<article class="card"><h2>Signal map</h2><div class="diagram"><svg viewBox="0 0 640 210" role="img" aria-label="Workstation attack surface: sensor keystrokes, accessibility grants, SSH keys, cert chain refresh">
+<rect x="20" y="30" width="150" height="56" rx="6" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<text x="95" y="53" text-anchor="middle" class="label" fill="#b3261e">keytremor</text>
+<text x="95" y="70" text-anchor="middle" class="label">keys via motion sensor</text>
+<rect x="20" y="120" width="150" height="56" rx="6" fill="#fff" stroke="#9a6700"/>
+<text x="95" y="143" text-anchor="middle" class="label" fill="#9a6700">macOS 27.3 AX prompt</text>
+<text x="95" y="160" text-anchor="middle" class="label">breaks desktop apps</text>
+<rect x="240" y="30" width="150" height="56" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="315" y="53" text-anchor="middle" class="label" fill="#033330">SSH keys off disk</text>
+<text x="315" y="70" text-anchor="middle" class="label">agent + TPM custody</text>
+<rect x="240" y="120" width="150" height="56" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="315" y="143" text-anchor="middle" class="label" fill="#033330">breach retrospective</text>
+<text x="315" y="160" text-anchor="middle" class="label">local hardening list</text>
+<rect x="460" y="70" width="160" height="60" rx="6" fill="#033330"/>
+<text x="540" y="96" text-anchor="middle" class="label" fill="#ffffff">P-384 everywhere</text>
+<text x="540" y="114" text-anchor="middle" class="label" fill="#cfe66a">Let's Encrypt + ZeroSSL</text>
+<line x1="170" y1="58" x2="240" y2="58" stroke="#94a3b8" marker-end="url(#a1)"/>
+<line x1="390" y1="60" x2="460" y2="90" stroke="#94a3b8" marker-end="url(#a1)"/>
+<line x1="390" y1="148" x2="460" y2="115" stroke="#94a3b8" marker-end="url(#a1)"/>
+</svg></div></article>
+<article class="card"><h2>keytremor: read keystrokes off a MacBook's motion sensor</h2><div class="badges"><span class="badge bad">new attack surface</span><span class="badge ">repo</span></div><ul class="facts"><li>https://github.com/ds-kimi/keytremor</li><li>257 pts on HN Dec 14</li><li>Built-in IMU vibrates with keystrokes → text reconstruction</li></ul><p>A research repo demonstrating that a MacBook's accelerometer picks up typing vibrations well enough to recover keystrokes — no microphone, no screen recording, just sensor data that almost nothing audits. For anyone running agents with access to a laptop, this widens the definition of a "harmless" permission.</p><ul class="wins"><li>Sensor permissions are part of the threat model</li><li>Concrete demo to justify least-privilege app grants</li></ul></article>
+<article class="card"><h2>macOS 27.3's new accessibility permission will break desktop apps</h2><div class="badges"><span class="badge warn">breaking change</span><span class="badge ">platform</span></div><ul class="facts"><li>https://www.recall.ai/blog/ax-app-access</li><li>32 pts on HN Dec 15</li><li>Screen-recording/accessibility apps need re-consent</li></ul><p>Apple is tightening the accessibility-permission flow in macOS 27.3, which will silently break meeting recorders, automation tools, and several agent-adjacent desktop apps until users re-grant consent. If you depend on desktop automation (including computer-use agents), schedule a re-auth pass after the update rather than debugging it live.</p><ul class="wins"><li>Agent tooling must survive platform consent changes</li><li>Add OS-update re-consent to deployment checklists</li></ul></article>
+<article class="card"><h2>Don't keep your SSH keys on disk</h2><div class="badges"><span class="badge good">practice</span><span class="badge ">security</span></div><ul class="facts"><li>https://jola.dev/ (176 pts on HN)</li><li>Pair with CVE-2026-146431 Dropbear timing leak (fixed this week)</li></ul><p>Two stories in three days converge on the same practice: a walkthrough of moving SSH keys out of ~/.ssh into agent custody, and the Dropbear timing-side-channel CVE that let an attacker extract an ECDSA private key from a server process. Keys that live in an agent's memory and never touch disk are both harder to steal at rest and easier to rotate.</p><ul class="wins"><li>Filesystem is not key storage</li><li>Rotation beats rotation-resistance</li></ul></article>
+<article class="card"><h2>Let's Encrypt + ZeroSSL push the whole web to P-384</h2><div class="badges"><span class="badge good">deadline</span><span class="badge ">tls</span></div><ul class="facts"><li>https://sslboard.com/blog/p384-certificates-lets-encrypt.md/</li><li>Certbot 5.11 (Dec 8) defaults to ECDSA P-384</li><li>ZeroSSL: P-256 chain retired; new ECC certs chain to P-384 CA since Dec 14 14:00 UTC</li></ul><p>The P-256 certificate ecosystem is being wound down on both major free CAs: Let's Encrypt documents the exact client flags for P-384 issuance, Certbot now defaults to it, and ZeroSSL switched all new ECC issuance to a full P-384 chain this week. Certificates expiring before March 15, 2027 get the new chain automatically at renewal — anything pinned, hardened, or behind an old client stack needs a check.</p><ul class="wins"><li>Renewals mostly fix themselves; pinned clients won't</li><li>One-line client settings per tool documented</li></ul><div class="callout">Verify post-renewal chains on anything behind an old TLS stack or custom trust store.</div></article>
+<article class="card"><h2>Use-case matrix</h2><table class="matrix">
+<tr><th>Theme</th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+<tr><td>Sensor/input side channels</td><td><span class="dot" style="background:#cbd5e1"></span> weak</td><td><span class="dot" style="background:#cfe66a"></span> moderate</td><td><span class="dot" style="background:#cfe66a"></span> moderate</td><td><span class="dot" style="background:#01dc82"></span> strong</td></tr><tr><td>Platform consent changes</td><td><span class="dot" style="background:#cfe66a"></span> moderate</td><td><span class="dot" style="background:#01dc82"></span> strong</td><td><span class="dot" style="background:#01dc82"></span> strong</td><td><span class="dot" style="background:#cfe66a"></span> moderate</td></tr><tr><td>Key custody + rotation</td><td><span class="dot" style="background:#01dc82"></span> strong</td><td><span class="dot" style="background:#01dc82"></span> strong</td><td><span class="dot" style="background:#01dc82"></span> strong</td><td><span class="dot" style="background:#01dc82"></span> strong</td></tr><tr><td>TLS chain hygiene</td><td><span class="dot" style="background:#cfe66a"></span> moderate</td><td><span class="dot" style="background:#01dc82"></span> strong</td><td><span class="dot" style="background:#cbd5e1"></span> weak</td><td><span class="dot" style="background:#cfe66a"></span> moderate</td></tr></table><p class="date" style="margin-top:.5rem">● strong fit &nbsp; ● moderate &nbsp; ● weak/none</p></article>
+<article class="card"><h2>Top actions</h2><ul class="wins"><li>Move your primary SSH key into agent custody (or at minimum, confirm nothing in ~/.ssh is agent-readable).</li><li>Patch Dropbear on any server you own; confirm the fix commit is deployed.</li><li>Check every Let's Encrypt/ZeroSSL cert you manage for P-256 remnants and client compatibility.</li></ul></article>
+<article class="card"><h2>Source trail</h2><ul class="trail"><li><a href="https://github.com/ds-kimi/keytremor">keytremor — keystrokes from the IMU</a> — research repo</li><li><a href="https://www.recall.ai/blog/ax-app-access">macOS 27.3 accessibility permission changes</a> — Recall.ai breakdown</li><li><a href="https://jola.dev/">Don't keep SSH keys on disk</a> — practice post</li><li><a href="https://sslboard.com/blog/p384-certificates-lets-encrypt.md/">P-384 from Let's Encrypt</a> — client-by-client guide</li><li><a href="https://zerossl.com/p/ssl-in-late-2026">ZeroSSL: SSL/TLS in late 2026 (P-256 distrust)</a> — CA chain status</li><li><a href="https://nvd.nist.gov/vuln/detail/cve-2026-146431">CVE-2026-146431 — Dropbear SSH timing leak</a> — NVD entry</li></ul></article>
+</section>
+</main></body></html>

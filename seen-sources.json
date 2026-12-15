@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-14T09:13:13.503416+00:00",
+  "updated_at": "2026-12-15T09:09:41.199881+00:00",
   "sources": {
+    "https://openai.com/index/meet-skydive": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "OpenAI Skydive"
+    },
+    "https://gemini.google/overview/agent": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "Gemini Agent"
+    },
+    "https://agentjam.com/": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "AgentJam (YC W25) Launch HN"
+    },
+    "https://nu-mcp.nubank.com.br/?lang=en": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "Nubank for Agents (MCP)"
+    },
+    "https://github.com/google-antigravity/antigravity-cli/issues/1641": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "Antigravity CLI 287 GB write bug"
+    },
+    "https://api-docs.deepseek.com/news/news261214": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "DeepSeek V4.1-Flash-1214"
+    },
+    "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "LLM Memory Calculator"
+    },
+    "https://github.com/gradiated/grad": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "Grad \u2014 open post-training stack"
+    },
+    "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "HashiCorp HCP Terraform unauthorized access"
+    },
+    "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "Aikido incident timeline"
+    },
+    "https://status.cloud.microsoft/": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "Microsoft 365 degradation"
+    },
+    "https://tadhglewis.dev/github-sponsors-not-paid": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "GitHub Sponsors not paying maintainers"
+    },
+    "https://rfd.shared.oxide.computer/rfd/0801": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "Oxide RFD 0801: Technical Review"
+    },
+    "https://github.com/ds-kimi/keytremor": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "keytremor"
+    },
+    "https://www.recall.ai/blog/ax-app-access": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "macOS 27.3 accessibility permission change"
+    },
+    "https://jola.dev/": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "Don't keep SSH keys on disk"
+    },
+    "https://sslboard.com/blog/p384-certificates-lets-encrypt.md": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "P-384 from Let's Encrypt"
+    },
+    "https://zerossl.com/p/ssl-in-late-2026": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "title": "ZeroSSL: SSL/TLS in late 2026"
+    },
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",

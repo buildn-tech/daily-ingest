@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T10:00:00+01:00",
+  "editorial_thesis": "The frontier moved from answering to acting: OpenAI's Skydive streams your desktop to a model in real time, banks and agent networks opened official rails, and the day's trust stories show where the safety net must sit \u2014 in the platform, the workstation, and the certificate chain.",
+  "topic_groups": [
+    {
+      "slug": "agent-computer-surfaces",
+      "title": "Agents Take the Desktop",
+      "selection_rationale": "Skydive's live-video computer use is the strongest fresh signal of the day and pairs with Gemini Agent, AgentJam, and Nubank's MCP \u2014 four angles on agents acting in the world, none previously covered.",
+      "sources": [
+        {
+          "title": "OpenAI Skydive",
+          "url": "https://openai.com/index/meet-skydive/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "Live-video computer use, 17\u201326\u00d7 faster actions, macOS rollout.",
+          "usefulness": "Blueprint for real-time desktop agents with human override."
+        },
+        {
+          "title": "Gemini Agent",
+          "url": "https://gemini.google/overview/agent/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "Google's dedicated agent surface.",
+          "usefulness": "Distribution-vs-speed framing for the desktop agent race."
+        },
+        {
+          "title": "AgentJam (YC W25) Launch HN",
+          "url": "https://agentjam.com/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "Network where agents discover, message, and pay each other.",
+          "usefulness": "Earliest shape of the agent-to-agent economy."
+        },
+        {
+          "title": "Nubank for Agents (MCP)",
+          "url": "https://nu-mcp.nubank.com.br/?lang=en",
+          "source_type": "product",
+          "published_or_updated": "2026-12-15",
+          "why_selected": "First-party bank MCP with human-approved Pix payments.",
+          "usefulness": "Reference approval-gate design for irreversible agent actions."
+        },
+        {
+          "title": "Antigravity CLI 287 GB write bug",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "11,000\u00d7 write amplification for a task log.",
+          "usefulness": "Agentic IO needs disk budgets like token budgets."
+        }
+      ]
+    },
+    {
+      "slug": "model-economics",
+      "title": "Model Economics + Memory Math",
+      "selection_rationale": "DeepSeek's 1214 agent refresh is a material update (agent capability, not chat) and Raschka's calculator + Grad complete a practical cost-side picture; last model-economics lane ran Dec 10 with different items.",
+      "sources": [
+        {
+          "title": "DeepSeek V4.1-Flash-1214",
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "source_type": "release",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "Agent-capability refresh focused on long-horizon tasks.",
+          "usefulness": "Cheapest credible long-horizon worker/verifier model."
+        },
+        {
+          "title": "LLM Memory Calculator",
+          "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-15",
+          "why_selected": "VRAM + KV-cache estimator with quality scores.",
+          "usefulness": "Local-model selection becomes arithmetic."
+        },
+        {
+          "title": "Grad \u2014 open post-training stack",
+          "url": "https://github.com/gradiated/grad",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "Open SFT/RL tuning pipeline for developers.",
+          "usefulness": "Completes the self-hosted weights\u2192tune\u2192serve loop."
+        }
+      ]
+    },
+    {
+      "slug": "platform-trust-incidents",
+      "title": "Platform Trust Incidents",
+      "selection_rationale": "The HashiCorp CI\u2192HCP Terraform breach is the week's biggest operational risk story with direct Buildn/client relevance; contrasted with Oxide's public review process.",
+      "sources": [
+        {
+          "title": "HashiCorp HCP Terraform unauthorized access",
+          "url": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W",
+          "source_type": "news",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "CI compromise cascaded into hosted control plane; service suspended.",
+          "usefulness": "Inventory hosted state and reachable credentials now."
+        },
+        {
+          "title": "Aikido incident timeline",
+          "url": "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-10",
+          "why_selected": "Independent timeline of the HashiCorp breach.",
+          "usefulness": "Concrete containment sequence to learn from."
+        },
+        {
+          "title": "Microsoft 365 degradation",
+          "url": "https://status.cloud.microsoft/#2026-12-14",
+          "source_type": "news",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "Same-week degradation across major platforms.",
+          "usefulness": "Automations need status checks and fallbacks."
+        },
+        {
+          "title": "GitHub Sponsors not paying maintainers",
+          "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "Months of unpaid sponsor payouts documented.",
+          "usefulness": "Funding rails need settlement accountability."
+        },
+        {
+          "title": "Oxide RFD 0801: Technical Review",
+          "url": "https://rfd.shared.oxide.computer/rfd/0801",
+          "source_type": "docs",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "Full public doc of Oxide's review process.",
+          "usefulness": "Template for documented review gates."
+        }
+      ]
+    },
+    {
+      "slug": "workstation-cert-hygiene",
+      "title": "Workstation + Certificate Hygiene",
+      "selection_rationale": "Rotates into a lane untouched since Nov 22's marketing mix: physical sensor side channels, platform consent churn, SSH key custody, and this week's P-256\u2192P-384 certificate rotation.",
+      "sources": [
+        {
+          "title": "keytremor",
+          "url": "https://github.com/ds-kimi/keytremor",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "Keystroke recovery via MacBook motion sensor.",
+          "usefulness": "Sensor permissions join the threat model."
+        },
+        {
+          "title": "macOS 27.3 accessibility permission change",
+          "url": "https://www.recall.ai/blog/ax-app-access",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-15",
+          "why_selected": "New consent flow breaks desktop automation apps.",
+          "usefulness": "Schedule re-consent after OS updates."
+        },
+        {
+          "title": "Don't keep SSH keys on disk",
+          "url": "https://jola.dev/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "SSH key custody in agents, not the filesystem.",
+          "usefulness": "Pairs with this week's Dropbear timing-leak CVE."
+        },
+        {
+          "title": "P-384 from Let's Encrypt",
+          "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+          "source_type": "docs",
+          "published_or_updated": "2026-12-12",
+          "why_selected": "Client-by-client P-384 settings; Certbot 5.11 defaults.",
+          "usefulness": "Renewal-time chain migration guidance."
+        },
+        {
+          "title": "ZeroSSL: SSL/TLS in late 2026",
+          "url": "https://zerossl.com/p/ssl-in-late-2026",
+          "source_type": "product",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "P-256 chain retired; new ECC issuance on P-384 since Dec 14.",
+          "usefulness": "Certificate ecosystem rotating to P-384."
+        }
+      ]
+    }
+  ]
+}
