@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Daily Ingest Dossier — Model Architecture + Frontier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>:root {
+  --brand: #01dc82; --deep: #033330; --lime: #cfe66a; --red: #b3261e; --amber: #9a6700;
+  --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --bg: #fafaf9; --card: #ffffff;
+  --serif: "Newsreader", Georgia, serif; --sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; }
+main { max-width: 64rem; margin: 0 auto; padding: 3rem 1.5rem; }
+h1 { font-family: var(--serif); color: var(--deep); font-size: 2rem; font-weight: 600; margin: 0; }
+h2 { font-family: var(--serif); color: var(--deep); font-size: 1.35rem; font-weight: 600; margin: 0 0 .5rem; }
+h3 { font-family: var(--serif); color: var(--deep); font-size: 1.05rem; font-weight: 600; margin: 0 0 .25rem; }
+a { color: #0a8f5b; }
+p { margin: .35rem 0; font-size: .92rem; }
+.readout { font-size: 1rem; color: var(--muted); max-width: 46rem; margin: .5rem 0 0; }
+.wordmark { display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--deep); letter-spacing: -0.01em; }
+header { display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2.5rem; }
+section { display: flex; flex-direction: column; gap: 2rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 1.5rem; }
+.badges { display: flex; flex-wrap: wrap; gap: .5rem; margin: .25rem 0 1rem; }
+.badge { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;
+         padding: .15rem .5rem; border-radius: .35rem; background: #f1f5f9; color: var(--muted); }
+.badge.good { background: #dcfce7; color: #166534; }
+.badge.warn { background: #fef3c7; color: var(--amber); }
+.badge.spec { background: #e2e8f0; color: #334155; }
+.badge.hot { background: #fee2e2; color: var(--red); }
+.facts { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .8rem; color: var(--muted);
+         margin: 0 0 1rem; padding: 0; list-style: none; }
+.facts li { padding: .1rem 0; }
+.diagram { border: 1px solid var(--line); border-radius: .5rem; background: #fff; padding: 1rem; margin: 1rem 0; }
+.diagram svg { display: block; max-width: 100%; height: auto; }
+.label { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; fill: var(--muted); color: var(--muted); }
+.wins { margin: .5rem 0 0; padding-left: 1.1rem; }
+.wins li { margin: .15rem 0; font-size: .9rem; }
+.callout { border-left: 3px solid var(--amber); background: #fffbeb; color: #713f12;
+           padding: .6rem .9rem; border-radius: .25rem; font-size: .9rem; margin-top: 1rem; }
+.hl { background: color-mix(in srgb, var(--lime) 60%, transparent); padding: 0 .15em; }
+.seam { stroke-dasharray: 4 4; } .accent { stroke: var(--red); }
+.matrix td { padding: .45rem .6rem; font-size: .88rem; border-top: 1px solid var(--line); vertical-align: top; }
+.matrix th { text-align: left; font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); padding: .35rem .6rem; }
+.trail { font-size: .85rem; color: var(--muted); }
+.trail li { margin: .2rem 0; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+.kicker { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }</style></head><body><main>
+<header>
+  <div class="wordmark"><svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22"><path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/><path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/><path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/></svg><span>Buildn</span></div>
+  <div><div class="kicker">Daily Ingest Dossier &middot; 2026-12-21</div><h1>Daily Ingest Dossier — Model Architecture + Frontier</h1><p class="readout">Mistral shipped two open hybrid models this week: 422B-A24B Flash and 95B-A7B Nano, co-pretrained with NVIDIA's Nemotron coalition. Raschka's teardown shows sparse multi-query attention over a 1M-token window, hybrid linear attention, and honest local-inference numbers — Nano vs Qwen4 on a DGX Spark, measured.</p></div>
+</header>
+<section id="cards">
+
+<article class="card"><h2>Mistral 5 Flash: 422B-A24B, Hybrid Sparse Attention</h2><div class="badges"><span class="badge good">Open weights</span><span class="badge">Release</span><span class="badge warn">Preview</span></div>
+<ul class="facts"><li>422B total / ~24B active per token</li><li>52 decoder blocks: 36 MoE, 4 dense FFN, 12 no-FFN</li><li>Only a minority of blocks use softmax attention</li><li>Sparse indexer selects up to 2,048 positions per token</li></ul>
+<div class="diagram"><svg viewBox="0 0 640 100" role="img" aria-label="Each token attends to 2048 of 1M positions"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+<rect x="8" y="30" width="140" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="78.0" y="54" text-anchor="middle" class="label">Token query</text>
+<line x1="148" y1="50" x2="208" y2="50" stroke="#94a3b8" marker-end="url(#a)"/>
+<rect x="208" y="30" width="150" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="283.0" y="54" text-anchor="middle" class="label">Sparse indexer</text>
+<line x1="358" y1="50" x2="418" y2="50" stroke="#94a3b8" marker-end="url(#a)"/>
+<rect x="418" y="30" width="210" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="523.0" y="50" text-anchor="middle" class="label">2,048 / 1M positions</text>
+</svg></div>
+<p>At a full 1M-token context each query head attends to about <span class="hl">0.2% of tokens</span>. MQA shares one key/value head across all query heads; DeepSeek-style sparse selection is shared across heads too. This is the recipe modern long-context open models converge on.</p>
+<ul class="wins"><li>MQA = extreme GQA: single K/V head.</li><li>Sparse mask shared across all query heads.</li><li>Nemotron-coalition lineage, familiar hybrid design.</li></ul></article>
+
+<article class="card"><h2>Nano on a DGX Spark: Measured, Not Marketed</h2><div class="badges"><span class="badge good">Real numbers</span><span class="badge">Local inference</span></div>
+<ul class="facts"><li>Nano 95B-A7B: ~21.8 GiB peak, 54.7 tok/s generation</li><li>vs Qwen4 (Xhigh): 34.4 GiB less RAM, ~2.5x faster</li><li>1M context raises Nano to 77.5 GiB</li><li>AA Intelligence Index: Nano (Max) &gt; Qwen4 (Xhigh) on quality</li></ul>
+<div class="diagram"><svg viewBox="0 0 640 130" role="img" aria-label="Nano vs Qwen4: RAM and speed tradeoff">
+<text x="16" y="20" class="label">Peak RAM (GiB)</text>
+<rect x="16" y="30" width="150" height="18" rx="4" fill="var(--brand)"/><text x="172" y="44" class="label">Qwen4 21.8</text>
+<rect x="16" y="56" width="560" height="18" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/><text x="582" y="70" class="label">Nano 56.2</text>
+<text x="16" y="100" class="label">Generation speed: Qwen4 ~2.5x faster, Nano higher quality at Max effort</text>
+</svg></div>
+<p>The honest takeaway: quality-per-active-parameter is impressive, but the n-gram/speculative machinery costs RAM and speed. Pick by workload — quality-critical drafting vs throughput-critical routing.</p>
+<ul class="wins"><li>7B active keeps Nano cheap per token.</li><li>Hybrid attention keeps the KV cache small.</li><li>Context length dominates memory cost.</li></ul>
+<div class="callout">Speeds are single warm runs on a DGX Spark with llama.cpp — directional, not benchmark-grade.</div></article>
+
+<article class="card"><h2>Where the Field Is Heading</h2><div class="badges"><span class="badge spec">Research</span><span class="badge">Signal</span></div>
+<ul class="facts"><li>arXiv 2611.34923: Mixture-of-Loops Transformer</li><li>Iskierka: L-system-style correlated NL/code pair generator (MIT, header-only C++)</li><li>HN: 105 and 79 points respectively</li></ul>
+<div class="diagram"><svg viewBox="0 0 640 90" role="img" aria-label="Softmax attention to hybrid to loops"><defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+<rect x="8" y="25" width="170" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="93.0" y="49" text-anchor="middle" class="label">Softmax attention</text>
+<line x1="178" y1="45" x2="238" y2="45" stroke="#94a3b8" marker-end="url(#a)"/>
+<rect x="238" y="25" width="170" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="323.0" y="49" text-anchor="middle" class="label">Hybrid + sparse (Mistral 5)</text>
+<line x1="408" y1="45" x2="468" y2="45" stroke="#94a3b8" marker-end="url(#a)"/>
+<rect x="468" y="25" width="160" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="548.0" y="49" text-anchor="middle" class="label">Loop-based computation</text>
+</svg></div>
+<p>Mistral 5 is the mainstream proof of the hybrid trend; Mixture-of-Loops sketches the next step. Iskierka is orthogonal: deterministic, rule-governed synthetic training pairs — cheap correlated data as open datasets tighten.</p>
+<ul class="wins"><li>Hybrid architecture is now table stakes.</li><li>Watch loop-based designs for 2027.</li><li>Synthetic-data languages fill restricted-data gaps.</li></ul></article>
+</section>
+
+<section id="matrix"><article class="card"><h2>Use-Case Matrix</h2>
+<table class="matrix" style="width:100%;border-collapse:collapse">
+<tr><th>Theme</th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+<tr><td>Work redesign</td><td>Shape task templates</td><td>Sell redesign, not tools</td><td>Define the work, then automate</td><td>Time-block around leverage</td></tr>
+<tr><td>Excel automation</td><td>—</td><td>xlwings Studio offers</td><td>Python over macros</td><td>13-year persistence lesson</td></tr>
+<tr><td>Interface bets</td><td>Thicker than chat</td><td>Review surfaces</td><td>Manage outcomes not threads</td><td>Speculate deliberately</td></tr>
+</table></article></section>
+<section id="actions"><article class="card"><h2>Top Actions</h2><ol class="wins">
+<li>Steal the 95/35 stat for the next client proposal deck.</li>
+<li>Map one client workflow worth redesigning, not just accelerating.</li>
+<li>Skim Appleton's three GitHub Next bets for Buildn OS interface thinking.</li></ol></article></section>
+<section id="trail"><article class="card"><h2>Source Trail</h2><ul class="trail">
+<li><a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned">EY Work Reimagined press release</a></li>
+<li><a href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor">xlwings: 13 years to a VBA successor</a></li>
+<li><a href="https://marketplace.microsoft.com/en-us/product/WA200008175">xlwings Studio on Microsoft Marketplace</a></li>
+<li><a href="https://maggieappleton.com/unreasonable-times">Maggie Appleton: Speculative Design in Unreasonable Times</a></li>
+</ul></article></section>
+
+</main></body></html>

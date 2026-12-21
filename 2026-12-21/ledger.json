@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:30:00+01:00",
+  "editorial_thesis": "Anthropic's pretraining ban ruptured the frontier ecosystem, open architectures (Mistral 5) and hardware-backed identity are moving to fill the gap, and the operators who redesign work around AI \u2014 not just adopt it \u2014 capture the value.",
+  "topic_groups": [
+    {
+      "slug": "anthropic-ecosystem-rupture",
+      "title": "The Anthropic Rupture",
+      "selection_rationale": "A major frontier provider publicly restricted research use of its model; user exit and crawler-blocking responses are immediate, new, and strategically relevant for Buildn's agent-stack posture.",
+      "sources": [
+        {
+          "title": "Anthropic to block Claude from being used to pretrain new AI models (CNBC)",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "source_type": "news",
+          "published_or_updated": "2026-12-20",
+          "why_selected": "First major provider openly restricting research classes of work in its flagship model, the day before publication.",
+          "usefulness": "Direct input for model-diversity and vendor-lock planning in Buildn's agent workflows."
+        },
+        {
+          "title": "Goodbye, Anthropic (verne.sh)",
+          "url": "https://verne.sh/goodbye-anthropic/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-20",
+          "why_selected": "A maximal AI-spend power user publicly cancelling $5.9K/yr of subscriptions over the policy.",
+          "usefulness": "Signal on how front-end-heavy agent workflows migrate off a locked provider."
+        },
+        {
+          "title": "It's already too late (geohot)",
+          "url": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-20",
+          "why_selected": "Contrarian economics read: IP-heavy businesses trend to zero under cheap intelligence.",
+          "usefulness": "Sharpens Buildn positioning toward service- and leverage-based offers rather than IP moats."
+        },
+        {
+          "title": "Block Anthropic source networks (LEXUGE/robotic)",
+          "url": "https://github.com/LEXUGE/robotic",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-20",
+          "why_selected": "1.5K-point HN reaction: sites now hard-block frontier crawler networks at the network layer.",
+          "usefulness": "A concrete control to know about for any owned web property."
+        },
+        {
+          "title": "How I Got a Live Feed of Everyone's Gemini Chat Titles (Paul Koeck)",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-19",
+          "why_selected": "Unauthenticated IDOR in Google's Punctual watch feed streamed other users' chat titles; fixed, $31,337 bounty.",
+          "usefulness": "Pattern for auditing long-lived server-push channels in Buildn's own surfaces."
+        }
+      ]
+    },
+    {
+      "slug": "model-architecture-frontier",
+      "title": "Model Architecture + Frontier",
+      "selection_rationale": "Mistral 5 shipped a genuinely new open hybrid-sparse architecture this week; deep architecture reading is practical leverage for local inference decisions, distinct from the 2026-12-15 model-economics lane.",
+      "sources": [
+        {
+          "title": "Mistral 5 Architecture Notes (Sebastian Raschka)",
+          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-20",
+          "why_selected": "Deep, measured teardown of the just-released Mistral 5 Flash/Nano (NemoChonk) hybrid sparse-MQA models.",
+          "usefulness": "Grounded guidance for which open model actually fits a workstation/agent harness."
+        },
+        {
+          "title": "Mistral 5: Nano and Flash (Mistral)",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "source_type": "release",
+          "published_or_updated": "2026-12-18",
+          "why_selected": "Primary release: 422B-A24B Flash and 95B-A7B Nano, pretrained with NVIDIA's Nemotron coalition, open weights.",
+          "usefulness": "Candidate open-weight models for local coding-agent serving."
+        },
+        {
+          "title": "Mixture-of-Loops Transformer (arXiv 2611.34923)",
+          "url": "https://arxiv.org/abs/2611.34923",
+          "source_type": "paper",
+          "published_or_updated": "2026-11",
+          "why_selected": "Research signal pointing past softmax attention toward loop-based computation.",
+          "usefulness": "Context for where hybrid architectures like Mistral 5 are heading."
+        },
+        {
+          "title": "Iskierka \u2014 declarative synthetic-data language (wojfil/iskierka)",
+          "url": "https://github.com/wojfil/iskierka",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-20",
+          "why_selected": "L-system-style language generating correlated natural-language/code pairs for model training data.",
+          "usefulness": "Cheap, rule-governed synthetic data idea worth watching as datasets get restricted."
+        }
+      ]
+    },
+    {
+      "slug": "identity-search-infra",
+      "title": "Hardware Identity + Search Infra",
+      "selection_rationale": "The PQC shift reached SSH tooling today (yubikey-agent v0.2.0), and a fast new open search engine launched; both are directly installable and under-covered lanes this month.",
+      "sources": [
+        {
+          "title": "yubikey-agent, Now with Post-Quantum SSH Keys (Filippo Valsorda)",
+          "url": "https://words.filippo.io/yubikey-agent-pqc/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-21",
+          "why_selected": "Fresh v0.2.0 release generating per-server PQ SSH keys on YubiKey 4/5/6 hardware.",
+          "usefulness": "Immediate, concrete hardening step for Buildn servers and dev workstations."
+        },
+        {
+          "title": "Luxir \u2014 open source hybrid search engine (Yonik Seeley)",
+          "url": "https://luxir.org/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-20",
+          "why_selected": "Solr's original author shipped a native full-text+vector+faceted engine with analytics; Apache 2.0.",
+          "usefulness": "Self-hosted retrieval layer candidate for Buildn artifacts, notes, and client search."
+        },
+        {
+          "title": "A 17 year old macOS bug (William Woodruff)",
+          "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-20",
+          "why_selected": "install -C/chflags can make HFS-compressed files read as empty; surfaced during the eMudhra CA response.",
+          "usefulness": "Caution for any macOS-side file-copy or certificate-bundle automation."
+        },
+        {
+          "title": "anarlog \u2014 local-first AI meeting notepad (fastrepl)",
+          "url": "https://github.com/fastrepl/anarlog",
+          "source_type": "repo",
+          "published_or_updated": "2026-12",
+          "why_selected": "Trending open-source, bot-free meeting notepad: local transcription, SQLite storage, BYOK, MIT.",
+          "usefulness": "Private meeting capture for client calls without third-party bots."
+        }
+      ]
+    },
+    {
+      "slug": "operator-work-redesign",
+      "title": "Operators Redesigning Work",
+      "selection_rationale": "Strongest gap in the last month: no operator/business lane since mid-December. EY's 21,500-person study, a shipped VBA successor, and a design-practice talk give three different takes on redesigning work around AI.",
+      "sources": [
+        {
+          "title": "EY Work Reimagined study: AI everywhere, value lost where work isn't redesigned",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "source_type": "news",
+          "published_or_updated": "2026-12-09",
+          "why_selected": "95% adoption vs 35% workflow redesign across 21,500 employees; the headline research finding of the month.",
+          "usefulness": "Perfect framing for Buildn client proposals: sell workflow redesign, not tool adoption."
+        },
+        {
+          "title": "It took me 13 years to build a successor to Excel VBA (xlwings)",
+          "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-18",
+          "why_selected": "xlwings Studio shipped as a real VBA replacement; a candid 13-year product-build story.",
+          "usefulness": "Excel-bound client automation is a Buildn-adjacent opportunity; the essay is a product-craft lesson."
+        },
+        {
+          "title": "Speculative Design in Unreasonable Times (Maggie Appleton)",
+          "url": "https://maggieappleton.com/unreasonable-times",
+          "source_type": "blog",
+          "published_or_updated": "2026-12",
+          "why_selected": "GitHub Next's design thesis: thicker interfaces than chat, malleable software for everyone.",
+          "usefulness": "Directly informs Buildn OS product thinking on interfaces beyond chat threads."
+        }
+      ]
+    }
+  ]
+}

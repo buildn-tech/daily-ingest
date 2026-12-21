@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-15T09:09:41.199881+00:00",
+  "updated_at": "2026-12-21T09:06:24.408034+00:00",
   "days": [
+    {
+      "date": "2026-12-21",
+      "path": "2026-12-21",
+      "reports": [
+        {
+          "lane": "anthropic-ecosystem-rupture",
+          "title": "The Anthropic Rupture",
+          "url": "2026-12-21/anthropic-ecosystem-rupture.html"
+        },
+        {
+          "lane": "model-architecture-frontier",
+          "title": "Model Architecture + Frontier",
+          "url": "2026-12-21/model-architecture-frontier.html"
+        },
+        {
+          "lane": "identity-search-infra",
+          "title": "Hardware Identity + Search Infra",
+          "url": "2026-12-21/identity-search-infra.html"
+        },
+        {
+          "lane": "operator-work-redesign",
+          "title": "Operators Redesigning Work",
+          "url": "2026-12-21/operator-work-redesign.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "path": "2026-12-15",
