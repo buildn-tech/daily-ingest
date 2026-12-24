@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T09:09:26.322586+00:00",
+  "editorial_thesis": "Agent infrastructure got its first leaderboard-scale supply-chain attack while the local-agent stack finally got decision-grade data; operators who pin sources, measure per-quant quality, and own their traces capture the value.",
+  "topic_groups": [
+    {
+      "slug": "agent-supply-chain-trust",
+      "title": "Agent Supply-Chain Trust",
+      "selection_rationale": "Two active, materially new supply-chain events this week: the still-growing LeaderboardCoup malicious-skills campaign and the Ivanti ITSM cloud suspension after an AI-assisted attack. Direct input for how Buildn vets skills, MCP servers, and integration credentials.",
+      "sources": [
+        {
+          "title": "LeaderboardCoup: skills.sh campaign delivers a Windows infostealer (JFrog Security Research)",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-21",
+          "why_selected": "Primary source for the first known mass-scale malicious agent-skills campaign; updated Dec 23 with still-active clean-then-malicious uploads.",
+          "usefulness": "Concrete indicators plus a reusable checklist for vetting any agent skill before install."
+        },
+        {
+          "title": "LeaderboardCoup: what Snyk’s scans show",
+          "url": "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-22",
+          "why_selected": "Second vendor view: skills.sh showed “Safe” ratings while Snyk’s own API flags every recovered skill as critical.",
+          "usefulness": "Shows directory safety badges cannot be trusted as a gate."
+        },
+        {
+          "title": "Ivanti suspends ITSM cloud environments after AI-powered cyberattack (BleepingComputer)",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-21",
+          "why_selected": "Whole SaaS product suspended with no restore date after AI-assisted credential theft; direct relevance to Buildn’s vendor-credential posture.",
+          "usefulness": "A runbook for rotating Entra secrets used by any third-party integration."
+        },
+        {
+          "title": "Redis development systems hacked; package signing key replaced",
+          "url": "https://www.redis.io/blog/security-incident-redis-development-systems-122026/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-19",
+          "why_selected": "Attacker pushed malicious GitHub Actions workflows in a top-tier OSS project’s CI; Redis confirmed no shipped artifacts were modified.",
+          "usefulness": "Reinforces that CI credentials — not just releases — need key hygiene."
+        },
+        {
+          "title": "Malicious PyPI packages now stay hidden until a common library is loaded",
+          "url": "https://thehackernews.com/2026/12/malicious-pypi-packages-now-stay-hidden.html",
+          "source_type": "news",
+          "published_or_updated": "2026-12-14",
+          "why_selected": "Same latency-hiding pattern appearing across package ecosystems the same week.",
+          "usefulness": "Sandbox-dynamic-scan argument: static review of a clean-looking package is not enough."
+        }
+      ]
+    },
+    {
+      "slug": "local-agent-stack",
+      "title": "Local Agent Stack",
+      "selection_rationale": "A dense 48 hours of local-first signal: HF’s new quant-level agentic leaderboard, Meta’s 30B Muse Glimmer 1.5 update, an open full-duplex desktop agent, and a hybrid-routing paper with concrete token savings. Coverage gap: the last local-serving lane ran Dec 8.",
+      "sources": [
+        {
+          "title": "Hugging Face Local LLM Leaderboard (OpenEvals)",
+          "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+          "source_type": "product",
+          "published_or_updated": "2026-12-22",
+          "why_selected": "First leaderboard to test the exact downloaded quant on agentic benchmarks with a single harness; data updated Dec 22.",
+          "usefulness": "Direct model-picking decision support for local Buildn agent work."
+        },
+        {
+          "title": "Meta Muse Glimmer 1.5: 30B open weights + muse-inference (Meta)",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4",
+          "source_type": "release",
+          "published_or_updated": "2026-12-18",
+          "why_selected": "Apache-2.0 30B dense model purpose-built for coding/agents, with Meta’s own local inference engine.",
+          "usefulness": "The best-known local agent model under 40B; runs on a single consumer GPU with 1M context (INT4)."
+        },
+        {
+          "title": "MiniSkydive: open full-duplex desktop agent (MiG-NJU)",
+          "url": "https://github.com/MiG-NJU/MiniSkydive",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-23",
+          "why_selected": "HF’s #1 paper of the day; open take on OpenAI Skydive’s streaming computer-use with a released benchmark.",
+          "usefulness": "Open scaffold for streaming voice+screen agents; Skydive-Arena is testable in a browser today."
+        },
+        {
+          "title": "WorkX: hybrid local/cloud desktop agent routing (arXiv 2612.36899)",
+          "url": "https://arxiv.org/abs/2612.36899",
+          "source_type": "paper",
+          "published_or_updated": "2026-12-21",
+          "why_selected": "Concrete, measured 42.6% cloud-token cut from a simple difficulty router — the design pattern is copyable without the tool.",
+          "usefulness": "Blueprint for cutting Buildn’s agent API spend with a local-first router."
+        },
+        {
+          "title": "NVIDIA Dory2.0 4B: looped language model, 1–4 loops (explainx.ai coverage)",
+          "url": "https://explainx.ai/blog/nvidia-dory2-0-4b-looped-language-model-open-weights-loops-aime25-swe-bench-december-2026",
+          "source_type": "news",
+          "published_or_updated": "2026-12-23",
+          "why_selected": "Open weights that trade compute for accuracy by dialing layer-loop count — a runtime cost knob, not a new model per size.",
+          "usefulness": "Same idea works at serving time: spend more compute only on hard turns."
+        }
+      ]
+    },
+    {
+      "slug": "agent-ops-economics",
+      "title": "Agent Ops + Economics",
+      "selection_rationale": "A cluster of production-grade agent operations evidence landed Dec 21–23: Zuora’s measured RL loop, McKinsey’s 30x token reckoning, METR’s red-team of Anthropic’s monitors, and Anthropic’s own structured-output guarantee withdrawal. All four change how Buildn should price, gate, and supervise agents.",
+      "sources": [
+        {
+          "title": "Zuora closes the agent optimization loop (AWS ML blog)",
+          "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-22",
+          "why_selected": "Rare published production case: open-weight model beating a frontier model on a real incident-triage task via trace-driven RL.",
+          "usefulness": "A repeatable recipe: production traces → prompt optimization + multi-turn RL → shadow eval → swap."
+        },
+        {
+          "title": "McKinsey curbs “mindless” AI spending after token use jumped 30x (FT via explainx.ai)",
+          "url": "https://explainx.ai/blog/mckinsey-token-optimizer-mindless-ai-spending-30x-usage-ft-december-2026",
+          "source_type": "news",
+          "published_or_updated": "2026-12-23",
+          "why_selected": "The clearest enterprise FinOps-for-prompts playbook yet, published this morning.",
+          "usefulness": "Copyable levers: dashboards, wrapped-style reports, top-1% calls, model-routing training, usage-based deals."
+        },
+        {
+          "title": "METR: Independent Assessment of Anthropic’s Agent Control",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-22",
+          "why_selected": "First external red-team of frontier-lab agent monitoring; only 2% of 861 injected attacks reached human review.",
+          "usefulness": "Ground truth for what agent-monitoring thresholds actually catch."
+        },
+        {
+          "title": "Anthropic structured outputs v2 changelog (later models)",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models",
+          "source_type": "docs",
+          "published_or_updated": "2026-12-22",
+          "why_selected": "Anthropic withdrew guaranteed JSON on Claude 5.6+; failures return HTTP 200 with schema_enforcement_failed and are billed.",
+          "usefulness": "Direct code-level action item for every Buildn integration using structured outputs."
+        },
+        {
+          "title": "ProgramBench Pro: coding agents rebuild 37 real apps (explainx.ai)",
+          "url": "https://explainx.ai/blog/programbench-pro-coding-agents-rebuild-37-apps-best-score-69-claude-sonnet-5-5-december-2026",
+          "source_type": "news",
+          "published_or_updated": "2026-12-23",
+          "why_selected": "Best of 21 configurations scores 69.1 rebuilding mature apps from black-box observation — a sober capability yardstick.",
+          "usefulness": "Calibration for client expectations about agent rebuild work."
+        }
+      ]
+    },
+    {
+      "slug": "buildn-leverage-craft",
+      "title": "Buildn Leverage + Craft",
+      "selection_rationale": "A lane serving Buildn’s own roadmap: the agent-skill security angle lands here too, but the emphasis is directly usable craft — two agent-driven creative tools with reusable design patterns, and the M&A that confirms harnesses are where agent value accrues.",
+      "sources": [
+        {
+          "title": "CharAI: 2D animation engine as an agent skill (riponcm/CharAI)",
+          "url": "https://github.com/riponcm/CharAI",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-23",
+          "why_selected": "Days-old but architecturally instructive: Apache-2.0, agent-first design with unusually frank limits.",
+          "usefulness": "Three copyable design habits for any Buildn agent skill."
+        },
+        {
+          "title": "OpenTV: open-source short-drama studio driven by coding agents (nexu-io/opentv)",
+          "url": "https://github.com/nexu-io/opentv",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-23",
+          "why_selected": "Local-first studio exposing 49 MCP tools so Claude Code/Codex can script, render and stitch AI short dramas.",
+          "usefulness": "A working example of an MCP-tool-rich vertical studio a coding agent can operate end to end."
+        },
+        {
+          "title": "micro1 acquires OpenHands for $100M+ (micro1 blog)",
+          "url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-21",
+          "why_selected": "Confirms production agent trajectories are a priced asset; includes a data-for-credits developer program.",
+          "usefulness": "Signals where Buildn should log and own its own agent trajectories."
+        },
+        {
+          "title": "OpenCode v2.4.x release notes (December)",
+          "url": "https://tesseract.dev/reports/coding-agents/month/2026-12/",
+          "source_type": "release",
+          "published_or_updated": "2026-12-23",
+          "why_selected": "Coding-agent release tracker showing the December wave (OpenCode MCP login autocomplete, Crush secret-redaction).",
+          "usefulness": "Keeps the daily-driver tooling current for Buildn’s own agents."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest — 2026-12-24</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --brand: #01dc82; --deep: #033330; --lime: #cfe66a;
+        --red: #b3261e; --amber: #9a6700;
+        --ink: #0f172a; --muted: #475569;
+        --line: #e2e8f0; --bg: #fafaf9; --card: #ffffff;
+        --serif: "Newsreader", Georgia, serif;
+        --sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; }
+      main { max-width: 64rem; margin: 0 auto; padding: 3rem 1.5rem; }
+      h1 { font-family: var(--serif); color: var(--deep); font-size: 2rem; font-weight: 600; margin: 0; }
+      h2 { font-family: var(--serif); color: var(--deep); font-size: 1.35rem; font-weight: 600; margin: 0 0 .5rem; }
+      h3 { font-family: var(--sans); color: var(--deep); font-size: 1rem; font-weight: 700; margin: 1.2rem 0 .3rem; }
+      a { color: var(--brand); }
+      .wordmark { display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--deep); letter-spacing: -0.01em; }
+      header { display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2.5rem; }
+      section { display: flex; flex-direction: column; gap: 2rem; }
+      .card { background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 1.5rem; }
+      .badges { display: flex; flex-wrap: wrap; gap: .5rem; margin: .25rem 0 1rem; }
+      .badge { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;
+               padding: .15rem .5rem; border-radius: .35rem; background: #f1f5f9; color: var(--muted); }
+      .badge.good { background: #dcfce7; color: #166534; }
+      .badge.warn { background: #fef3c7; color: var(--amber); }
+      .badge.bad { background: #fee2e2; color: var(--red); }
+      .badge.spec { background: #e2e8f0; color: #334155; }
+      .facts { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .8rem; color: var(--muted);
+               margin: 0 0 1rem; padding: 0; list-style: none; }
+      .facts li { padding: .1rem 0; }
+      .diagram { border: 1px solid var(--line); border-radius: .5rem; background: #fff; padding: 1rem; margin: 1rem 0; }
+      .diagram svg { display: block; max-width: 100%; height: auto; }
+      .label { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; fill: var(--muted); color: var(--muted); }
+      .wins { margin: .5rem 0 0; padding-left: 1.1rem; }
+      .wins li { margin: .15rem 0; }
+      .callout { border-left: 3px solid var(--amber); background: #fffbeb; color: #713f12;
+                 padding: .6rem .9rem; border-radius: .25rem; font-size: .9rem; margin-top: 1rem; }
+      .callout.red { border-left-color: var(--red); background: #fef2f2; color: #7f1d1d; }
+      .hl { background: color-mix(in srgb, var(--lime) 60%, transparent); padding: 0 .15em; }
+      .seam { stroke-dasharray: 4 4; } .accent { stroke: var(--red); }
+      p.readout { font-size: 1.05rem; color: var(--ink); max-width: 46rem; }
+      table.matrix { width: 100%; border-collapse: collapse; font-size: .85rem; margin: 1rem 0; }
+      table.matrix th { text-align: left; background: #f1f5f9; padding: .4rem .6rem; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+      table.matrix td { border-top: 1px solid var(--line); padding: .4rem .6rem; vertical-align: top; }
+      table.matrix td.mut { color: var(--muted); }
+      ol.actions { padding-left: 1.3rem; margin: .4rem 0; }
+      ol.actions li { margin: .35rem 0; }
+      .trail { font-size: .8rem; color: var(--muted); padding-left: 1.3rem; }
+      .trail li { margin: .2rem 0; }
+      .whatwhy p { margin: .5rem 0; }
+      .whatwhy strong { color: var(--deep); }
+</style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest — December 24, 2026</h1>
+      <p class="readout"><strong>Executive readout.</strong> Two live supply-chain events dominate: the still-active LeaderboardCoup campaign (9,100 malicious agent skills on skills.sh) and Ivanti suspending its entire ITSM cloud after an AI-assisted credential-theft attack. The positive half of the ledger is local-first agents getting real decision data: Hugging Face now benchmarks the exact quant file you download on agentic tasks, Meta shipped a serious 30B local agent model, and a hybrid-router paper shows 42% cloud-token savings from a copyable pattern. Zuora’s trace-driven RL result and Anthropic’s structured-output guarantee withdrawal close the loop: agent ops now need evals, spend attribution and schema validation outside the model.</p>
+      <p class="readout" style="color:var(--muted)"><em>Editorial thesis:</em> Agent infrastructure got its first leaderboard-scale supply-chain attack while the local-agent stack finally got decision-grade data; the operators who pin sources, measure per-quant quality, and own their traces capture the value.</p>
+      </header>
+      <section>
+      <article class="card">
+        <h2>Lane selection</h2>
+        <table class="matrix"><tr><th>Lane</th><th>Coverage</th><th>Why today</th></tr><tr><td><a href="agent-supply-chain-trust.html">Agent Supply-Chain Trust</a></td>
+        <td>3 cards · 5 sources</td>
+        <td>Two active, materially new supply-chain events this week: the still-growing LeaderboardCoup malicious-skills campaign an…</td></tr><tr><td><a href="local-agent-stack.html">Local Agent Stack</a></td>
+        <td>4 cards · 5 sources</td>
+        <td>A dense 48 hours of local-first signal: HF’s new quant-level agentic leaderboard, Meta’s 30B Muse Glimmer 1.5 update, an…</td></tr><tr><td><a href="agent-ops-economics.html">Agent Ops + Economics</a></td>
+        <td>4 cards · 5 sources</td>
+        <td>A cluster of production-grade agent operations evidence landed Dec 21–23: Zuora’s measured RL loop, McKinsey’s 30x token…</td></tr><tr><td><a href="buildn-leverage-craft.html">Buildn Leverage + Craft</a></td>
+        <td>4 cards · 4 sources</td>
+        <td>A lane serving Buildn’s own roadmap: the agent-skill security angle lands here too, but the emphasis is directly usable …</td></tr></table>
+        <p style="color:var(--muted);font-size:.85rem">Selected against 45+ days of rolling coverage memory: no lane repeats a recently covered source without a material update; local serving last ran Dec 8 (gap), agent-security ran Dec 12–14 but today’s events are materially new.</p>
+      </article>
+      <article class="card">
+        <h2>All-lanes top three</h2>
+        <ol class="actions"><li><strong>Audit + pin agent skills everywhere</strong> — the LeaderboardCoup campaign was still active on Dec 23, with clean-then-malicious uploads. (agent-supply-chain-trust)</li><li><strong>Handle schema_enforcement_failed</strong> — Claude 5.6+ bills you for failed structured outputs; SDKs don’t retry. (agent-ops-economics)</li><li><strong>Run the local quant experiment</strong> — the HF leaderboard + Muse Glimmer 1.5 INT4 make a real local agent endpoint an afternoon task. (local-agent-stack)</li></ol>
+      </article>
+      <article class="card">
+        <h2>Lane reports</h2>
+        <ul class="trail"><li><a href="agent-supply-chain-trust.html">Agent Supply-Chain Trust</a></li><li><a href="local-agent-stack.html">Local Agent Stack</a></li><li><a href="agent-ops-economics.html">Agent Ops + Economics</a></li><li><a href="buildn-leverage-craft.html">Buildn Leverage + Craft</a></li></ul>
+        <p style="color:var(--muted);font-size:.85rem">Part of the <a href="../../">Buildn Daily Ingest archive</a>.</p>
+      </article></section>
+    </main>
+  </body>
+</html>

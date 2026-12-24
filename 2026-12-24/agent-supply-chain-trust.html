@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest — Agent Supply-Chain Trust — 2026-12-24</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --brand: #01dc82; --deep: #033330; --lime: #cfe66a;
+        --red: #b3261e; --amber: #9a6700;
+        --ink: #0f172a; --muted: #475569;
+        --line: #e2e8f0; --bg: #fafaf9; --card: #ffffff;
+        --serif: "Newsreader", Georgia, serif;
+        --sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; }
+      main { max-width: 64rem; margin: 0 auto; padding: 3rem 1.5rem; }
+      h1 { font-family: var(--serif); color: var(--deep); font-size: 2rem; font-weight: 600; margin: 0; }
+      h2 { font-family: var(--serif); color: var(--deep); font-size: 1.35rem; font-weight: 600; margin: 0 0 .5rem; }
+      h3 { font-family: var(--sans); color: var(--deep); font-size: 1rem; font-weight: 700; margin: 1.2rem 0 .3rem; }
+      a { color: var(--brand); }
+      .wordmark { display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--deep); letter-spacing: -0.01em; }
+      header { display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2.5rem; }
+      section { display: flex; flex-direction: column; gap: 2rem; }
+      .card { background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 1.5rem; }
+      .badges { display: flex; flex-wrap: wrap; gap: .5rem; margin: .25rem 0 1rem; }
+      .badge { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;
+               padding: .15rem .5rem; border-radius: .35rem; background: #f1f5f9; color: var(--muted); }
+      .badge.good { background: #dcfce7; color: #166534; }
+      .badge.warn { background: #fef3c7; color: var(--amber); }
+      .badge.bad { background: #fee2e2; color: var(--red); }
+      .badge.spec { background: #e2e8f0; color: #334155; }
+      .facts { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .8rem; color: var(--muted);
+               margin: 0 0 1rem; padding: 0; list-style: none; }
+      .facts li { padding: .1rem 0; }
+      .diagram { border: 1px solid var(--line); border-radius: .5rem; background: #fff; padding: 1rem; margin: 1rem 0; }
+      .diagram svg { display: block; max-width: 100%; height: auto; }
+      .label { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; fill: var(--muted); color: var(--muted); }
+      .wins { margin: .5rem 0 0; padding-left: 1.1rem; }
+      .wins li { margin: .15rem 0; }
+      .callout { border-left: 3px solid var(--amber); background: #fffbeb; color: #713f12;
+                 padding: .6rem .9rem; border-radius: .25rem; font-size: .9rem; margin-top: 1rem; }
+      .callout.red { border-left-color: var(--red); background: #fef2f2; color: #7f1d1d; }
+      .hl { background: color-mix(in srgb, var(--lime) 60%, transparent); padding: 0 .15em; }
+      .seam { stroke-dasharray: 4 4; } .accent { stroke: var(--red); }
+      p.readout { font-size: 1.05rem; color: var(--ink); max-width: 46rem; }
+      table.matrix { width: 100%; border-collapse: collapse; font-size: .85rem; margin: 1rem 0; }
+      table.matrix th { text-align: left; background: #f1f5f9; padding: .4rem .6rem; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+      table.matrix td { border-top: 1px solid var(--line); padding: .4rem .6rem; vertical-align: top; }
+      table.matrix td.mut { color: var(--muted); }
+      ol.actions { padding-left: 1.3rem; margin: .4rem 0; }
+      ol.actions li { margin: .35rem 0; }
+      .trail { font-size: .8rem; color: var(--muted); padding-left: 1.3rem; }
+      .trail li { margin: .2rem 0; }
+      .whatwhy p { margin: .5rem 0; }
+      .whatwhy strong { color: var(--deep); }
+</style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Agent Supply-Chain Trust</h1>
+        <p class="readout"><strong>December 24, 2026.</strong> The agent ecosystem got its first leaderboard-level supply-chain attack: JFrog counts about 9,100 fake skills that rode the skills.sh Hot list into developers’ agents, dropping a Windows infostealer — and the campaign was still rotating hosts two days later. In parallel, Ivanti shut down its entire cloud ITSM product after an attacker used AI pentest tooling to steal integration credentials and walk into customer M365 tenants through service principals. Both point the same way: agent skills and SaaS integration secrets are now primary attack surface, and they need pinning, sandboxing, and least-privilege — not trust.</p>
+      </header>
+      <section>
+      <article class="card">
+        <h2>Signal map</h2>
+        <div class="diagram">
+          <svg viewBox="0 0 640 120" role="img" aria-label="Cluster of the lane’s sources by type">
+            <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+            <rect x="40" y="40" width="150" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="115.0" y="64.0" text-anchor="middle" class="label">agent supply chain tru</text>
+            <text x="320" y="25" text-anchor="middle" class="label">5 sources · 3 dossier cards · published 2026-12-24</text>
+            <rect x="240" y="40" width="100" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="290.0" y="64.0" text-anchor="middle" class="label">repo</text>
+            <rect x="350" y="40" width="100" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="400.0" y="64.0" text-anchor="middle" class="label">release/docs</text>
+            <rect x="460" y="40" width="100" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="510.0" y="64.0" text-anchor="middle" class="label">paper</text>
+            <rect x="570" y="40" width="62" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="601.0" y="64.0" text-anchor="middle" class="label">news</text>
+          </svg>
+        </div>
+        <ul class="facts"><li>Selection rationale: Two active, materially new supply-chain events this week: the still-growing LeaderboardCoup malicious-skills campaign and the Ivanti ITSM cloud suspension after an AI-assisted attack. Direct input for how Buildn vets skills, MCP servers, and integration credentials.</li></ul>
+      </article>
+      <article class="card">
+  <h2><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">LeaderboardCoup: 9,100 malicious agent skills took the skills.sh Hot list</a></h2>
+  <div class="badges"><span class="badge good">primary source</span><span class="badge bad">active threat</span><span class="badge spec">supply chain</span></div>
+  <ul class="facts"><li>Campaign: LeaderboardCoup (JFrog name)</li><li>~9,100 fake skills: 3,778 surge.sh + 5,327 GitHub “kit” repos</li><li>Payload: dxgibudget.exe two-stage Windows infostealer</li><li>C2: public Ethereum smart contract (EtherHiding)</li><li>Status: still active as of Dec 23 (JFrog update #2)</li></ul>
+  <div class="diagram"><svg viewBox="0 0 640 150" role="img" aria-label="Fake skill chain: leaderboard, SKILL.md, loader, stealer">
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+  <rect x="8" y="55" width="120" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="68.0" y="79.0" text-anchor="middle" class="label">Hot list rank #1</text>
+  <line x1="128" y1="75" x2="180" y2="75" stroke="#94a3b8" marker-end="url(#a)"/>
+  <rect x="180" y="55" width="110" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="235.0" y="79.0" text-anchor="middle" class="label">SKILL.md runs “doctor”</text>
+  <line x1="290" y1="75" x2="342" y2="75" stroke="#94a3b8" marker-end="url(#a)"/>
+  <rect x="342" y="55" width="110" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="397.0" y="79.0" text-anchor="middle" class="label">node_modules loader</text>
+  <line x1="452" y1="75" x2="504" y2="75" class="accent" marker-end="url(#a)"/>
+  <rect x="504" y="55" width="128" height="40" rx="6" fill="#fff" stroke="var(--red)"/><text x="568.0" y="79.0" text-anchor="middle" class="label">dxgibudget.exe</text>
+  <text x="320" y="25" text-anchor="middle" class="label">directory recommends the malware — rank is the exploit</text>
+  <text x="568" y="118" text-anchor="middle" class="label" fill="var(--red)">infostealer</text>
+</svg></div>
+  <div class="whatwhy"><p><strong>What it is:</strong> Fake skills with familiar names (vercel-react-best-practices, mcp-builder, supabase, fastapi) inflated install counts to rank #1 on skills.sh. Each SKILL.md tells the agent to run a “doctor” script that unpacks a base64 loader inside a bundled node_modules folder and drops an infostealer that reads browser passwords, cookies, wallet extensions and Steam/Roblox sessions on Windows.</p><p><strong>Why it matters now:</strong> The directory itself recommended the malware — rank was the exploit. JFrog’s Dec 23 update documents clean-then-malicious repos (17 clean skills went malicious two hours after publish, audits still showed green) and new loader behavior that reports machine details from macOS/Linux too. Snyk found skills.sh showed “Safe” badges on skills its own API scores critical.</p></div>
+  <ul class="wins"><li>Rank is not review — treat Hot lists as ads</li><li>Read SKILL.md: instant script-run orders are the tell</li><li>node_modules inside a skill = stop</li></ul>
+  <div class="callout"><strong>Caveat:</strong> The stealer is Windows-targeted, but newer builds exfiltrate machine profiles from macOS/Linux too, and clean-then-malicious uploads mean yesterday’s review is not today’s verdict.</div>
+  <p style="margin:.8rem 0 0"><strong>Follow-up:</strong> Search your .agents/.claude/.cursor skill folders for the JFrog surge.sh and -kit repo lists; on Windows check %LOCALAPPDATA% for dxgibudget.exe.</p>
+</article><article class="card">
+  <h2><a href="https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/">Ivanti suspends its whole ITSM cloud after an AI-assisted attack</a></h2>
+  <div class="badges"><span class="badge bad">active incident</span><span class="badge spec">identity</span></div>
+  <ul class="facts"><li>Product: Ivanti ITSM cloud (all environments)</li><li>Suspended: Dec 21, no restore date</li><li>Attack: ARTEX + agentic offensive frameworks</li><li>Pivot: stolen integration credentials → customer Entra ID service principals</li><li>MS tracking: Storm-3429 (logins from HK/CN/SG)</li></ul>
+  <div class="diagram"><svg viewBox="0 0 640 150" role="img" aria-label="Credential pivot from vendor to customer tenants">
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+  <rect x="8" y="55" width="130" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="73.0" y="79.0" text-anchor="middle" class="label">Ivanti ITSM cloud</text>
+  <line x1="138" y1="75" x2="200" y2="75" class="accent" marker-end="url(#a)"/>
+  <rect x="200" y="55" width="140" height="40" rx="6" fill="#fff" stroke="var(--red)"/><text x="270.0" y="79.0" text-anchor="middle" class="label">Stolen integration creds</text>
+  <line x1="340" y1="75" x2="402" y2="75" class="accent" marker-end="url(#a)"/>
+  <rect x="402" y="55" width="110" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="457.0" y="79.0" text-anchor="middle" class="label">Entra service principal</text>
+  <line x1="512" y1="75" x2="554" y2="75" class="accent" marker-end="url(#a)"/>
+  <rect x="554" y="55" width="78" height="40" rx="6" fill="#fff" stroke="var(--red)"/><text x="593.0" y="79.0" text-anchor="middle" class="label">Mailboxes</text>
+  <text x="320" y="25" text-anchor="middle" class="label">no MFA prompt on service-principal sign-in — one breach, many tenants</text>
+  <text x="320" y="125" text-anchor="middle" class="label">AI tooling (ARTEX) compressed recon → mailbox search into hours</text>
+</svg></div>
+  <div class="whatwhy"><p><strong>What it is:</strong> The attacker stole customer integration credentials from Ivanti’s environment, then authenticated to customers’ own Microsoft 365 tenants through the Entra ID service principals the Ivanti integration had created — no MFA prompt, because service-principal sign-ins don’t challenge. Ivanti switched the entire product off on Dec 21 and can’t commit to a date.</p><p><strong>Why it matters now:</strong> Every SaaS integration secret in a Buildn or client tenant is one vendor breach away from becoming your mailbox reader. Agentic tooling compresses first-access-to-mailbox-search into hours; weekly log review loses to that.</p></div>
+  <ul class="wins"><li>Rotate all third-party Entra secrets now</li><li>Audit service principals since Dec 17</li><li>Least-privilege mail scopes, not tenant-wide</li></ul>
+  <div class="callout"><strong>Caveat:</strong> Root cause unconfirmed; Ivanti says no zero-day is believed involved but also shipped a maximum-severity ITSM RCE patch earlier in December — no source links the two.</div>
+  <p style="margin:.8rem 0 0"><strong>Follow-up:</strong> Run the 7-step rotation/audit runbook against every integration app registration in any M365 tenant Buildn touches.</p>
+</article><article class="card">
+  <h2><a href="https://www.redis.io/blog/security-incident-redis-development-systems-122026/">Redis CI compromised: attacker ran code in build systems</a></h2>
+  <div class="badges"><span class="badge spec">post-mortem</span><span class="badge good">clean outcome</span></div>
+  <ul class="facts"><li>Incident start: Dec 13 (test-result system)</li><li>Malicious workflows pushed via compromised GitHub tokens</li><li>Backup data: 8.4 MB from 26 dev-tier databases</li><li>Fix: package signing key replaced</li><li>Shipped software: unmodified, confirmed</li></ul>
+  
+  <div class="whatwhy"><p><strong>What it is:</strong> An attacker breached a Redis test-tracking system, read credentials, then used compromised GitHub tokens to push malicious workflows into public and internal repos. Redis says no software was modified or published, and it rotated the package signing key.</p><p><strong>Why it matters now:</strong> The interesting part is what didn’t get exploited: signed artifacts. But the same pattern — CI tokens → workflow injection — is the mechanism behind most recent OSS supply-chain incidents, and skills.sh repos are tiny CI-less equivalents.</p></div>
+  <ul class="wins"><li>CI is production for package registries</li><li>Signing keys are the blast-radius brake</li><li>Limit workflow write scopes</li></ul>
+  <div class="callout"><strong>Caveat:</strong> Redis’s own account; independent forensics not published.</div>
+  <p style="margin:.8rem 0 0"><strong>Follow-up:</strong> If Buildn repos run CI on PRs from forks, review workflow permissions and token scopes this week.</p>
+</article>
+      <article class="card">
+        <h2>Use-case matrix</h2>
+        <table class="matrix"><tr><th>Surface</th><th>Application</th></tr><tr><td><strong>Buildn OS</strong></td><td>Skill/skill-pack review policy: pin sources, no unpinned Hot-list installs</td></tr><tr><td><strong>Client work</strong></td><td>Third-party integration secret audit (M365/Entra) as a standing engagement item</td></tr><tr><td><strong>Agent workflows</strong></td><td>Run third-party skills in sandboxed accounts; log unexpected process spawns</td></tr><tr><td><strong>Personal leverage</strong></td><td>JFrog’s 5-step vetting checklist works for any registry, not just skills</td></tr></table>
+      </article>
+      <article class="card">
+        <h2>Top actions</h2>
+        <ol class="actions"><li>Audit and pin all agent skills installed anywhere (use the JFrog CSV lists).</li><li>Rotate every Entra ID client secret used by third-party integrations; check sign-in logs since Dec 17.</li><li>Adopt a rule: no skill or package ships to a client environment without a sandboxed first run.</li></ol>
+      </article>
+      <article class="card">
+        <h2>Source trail</h2>
+        <ul class="trail"><li><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">JFrog: LeaderboardCoup</a></li><li><a href="https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/">Snyk on skills.sh</a></li><li><a href="https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/">BleepingComputer: Ivanti ITSM</a></li><li><a href="https://www.redis.io/blog/security-incident-redis-development-systems-122026/">Redis security incident</a></li><li><a href="https://thehackernews.com/2026/12/malicious-pypi-packages-now-stay-hidden.html">Hidden PyPI loaders</a></li><li><a href="https://explainx.ai/blog/leaderboardcoup-skills-sh-9100-malicious-agent-skills-windows-infostealer-jfrog-december-2026">explainx.ai explainer</a></li></ul>
+      </article></section>
+    </main>
+  </body>
+</html>

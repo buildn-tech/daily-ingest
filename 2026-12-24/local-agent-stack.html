@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest — Local Agent Stack — 2026-12-24</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --brand: #01dc82; --deep: #033330; --lime: #cfe66a;
+        --red: #b3261e; --amber: #9a6700;
+        --ink: #0f172a; --muted: #475569;
+        --line: #e2e8f0; --bg: #fafaf9; --card: #ffffff;
+        --serif: "Newsreader", Georgia, serif;
+        --sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; }
+      main { max-width: 64rem; margin: 0 auto; padding: 3rem 1.5rem; }
+      h1 { font-family: var(--serif); color: var(--deep); font-size: 2rem; font-weight: 600; margin: 0; }
+      h2 { font-family: var(--serif); color: var(--deep); font-size: 1.35rem; font-weight: 600; margin: 0 0 .5rem; }
+      h3 { font-family: var(--sans); color: var(--deep); font-size: 1rem; font-weight: 700; margin: 1.2rem 0 .3rem; }
+      a { color: var(--brand); }
+      .wordmark { display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--deep); letter-spacing: -0.01em; }
+      header { display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2.5rem; }
+      section { display: flex; flex-direction: column; gap: 2rem; }
+      .card { background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 1.5rem; }
+      .badges { display: flex; flex-wrap: wrap; gap: .5rem; margin: .25rem 0 1rem; }
+      .badge { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;
+               padding: .15rem .5rem; border-radius: .35rem; background: #f1f5f9; color: var(--muted); }
+      .badge.good { background: #dcfce7; color: #166534; }
+      .badge.warn { background: #fef3c7; color: var(--amber); }
+      .badge.bad { background: #fee2e2; color: var(--red); }
+      .badge.spec { background: #e2e8f0; color: #334155; }
+      .facts { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .8rem; color: var(--muted);
+               margin: 0 0 1rem; padding: 0; list-style: none; }
+      .facts li { padding: .1rem 0; }
+      .diagram { border: 1px solid var(--line); border-radius: .5rem; background: #fff; padding: 1rem; margin: 1rem 0; }
+      .diagram svg { display: block; max-width: 100%; height: auto; }
+      .label { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; fill: var(--muted); color: var(--muted); }
+      .wins { margin: .5rem 0 0; padding-left: 1.1rem; }
+      .wins li { margin: .15rem 0; }
+      .callout { border-left: 3px solid var(--amber); background: #fffbeb; color: #713f12;
+                 padding: .6rem .9rem; border-radius: .25rem; font-size: .9rem; margin-top: 1rem; }
+      .callout.red { border-left-color: var(--red); background: #fef2f2; color: #7f1d1d; }
+      .hl { background: color-mix(in srgb, var(--lime) 60%, transparent); padding: 0 .15em; }
+      .seam { stroke-dasharray: 4 4; } .accent { stroke: var(--red); }
+      p.readout { font-size: 1.05rem; color: var(--ink); max-width: 46rem; }
+      table.matrix { width: 100%; border-collapse: collapse; font-size: .85rem; margin: 1rem 0; }
+      table.matrix th { text-align: left; background: #f1f5f9; padding: .4rem .6rem; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+      table.matrix td { border-top: 1px solid var(--line); padding: .4rem .6rem; vertical-align: top; }
+      table.matrix td.mut { color: var(--muted); }
+      ol.actions { padding-left: 1.3rem; margin: .4rem 0; }
+      ol.actions li { margin: .35rem 0; }
+      .trail { font-size: .8rem; color: var(--muted); padding-left: 1.3rem; }
+      .trail li { margin: .2rem 0; }
+      .whatwhy p { margin: .5rem 0; }
+      .whatwhy strong { color: var(--deep); }
+</style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Local Agent Stack</h1>
+        <p class="readout"><strong>December 24, 2026.</strong> The question “which quantized file should I actually run?” finally has a data-backed answer: Hugging Face’s new Local LLM Leaderboard tests the exact artifact on agentic benchmarks (Pi harness, one harness, one budget), showing 1-bit quants collapse and 4–8-bit mid-size models often beat compressed giants. Meta’s Muse Glimmer 1.5 turns the same 30B weights into a serious local agent (independent AA index 31), and an open research agent (MiniSkydive) now streams voice + screen and acts mid-sentence. For Buildn this is the week to stand up a local inference endpoint and route cheap turns to it.</p>
+      </header>
+      <section>
+      <article class="card">
+        <h2>Signal map</h2>
+        <div class="diagram">
+          <svg viewBox="0 0 640 120" role="img" aria-label="Cluster of the lane’s sources by type">
+            <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+            <rect x="40" y="40" width="150" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="115.0" y="64.0" text-anchor="middle" class="label">local agent stack</text>
+            <text x="320" y="25" text-anchor="middle" class="label">5 sources · 4 dossier cards · published 2026-12-24</text>
+            <rect x="240" y="40" width="100" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="290.0" y="64.0" text-anchor="middle" class="label">repo</text>
+            <rect x="350" y="40" width="100" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="400.0" y="64.0" text-anchor="middle" class="label">release/docs</text>
+            <rect x="460" y="40" width="100" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="510.0" y="64.0" text-anchor="middle" class="label">paper</text>
+            <rect x="570" y="40" width="62" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="601.0" y="64.0" text-anchor="middle" class="label">news</text>
+          </svg>
+        </div>
+        <ul class="facts"><li>Selection rationale: A dense 48 hours of local-first signal: HF’s new quant-level agentic leaderboard, Meta’s 30B Muse Glimmer 1.5 update, an open full-duplex desktop agent, and a hybrid-routing paper with concrete token savings. Coverage gap: the last local-serving lane ran Dec 8.</li></ul>
+      </article>
+      <article class="card">
+  <h2><a href="https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard">Hugging Face Local LLM Leaderboard: the file is what gets tested</a></h2>
+  <div class="badges"><span class="badge good">primary data</span><span class="badge good">decision support</span><span class="badge spec">preview</span></div>
+  <ul class="facts"><li>Index: 0.5×DeepSWE + 0.5×Terminal-Bench 2.1</li><li>Harness: Pi 1.10.0, 262k context, one attempt/task</li><li>Grading: sandbox tests, no LLM judge</li><li>Top: DeepSeek-V4.1-Flash FP8 83.4; Muse-Glimmer-1.5-30B Q8_0 77.1</li><li>Trap: Qwen4 1-bit quant → 17.7% DeepSWE</li></ul>
+  <div class="diagram"><svg viewBox="0 0 640 210" role="img" aria-label="Index scores by quant level">
+  <text x="320" y="18" text-anchor="middle" class="label">Local AI Intelligence Index v0.1 (agentic tasks)</text>
+  <g class="label">
+    <text x="150" y="52" text-anchor="end">DS-V4.1-Flash FP8 (API)</text><rect x="160" y="40" width="417" height="16" rx="4" fill="#01dc82"/><text x="585" y="52">83.4</text>
+    <text x="150" y="82" text-anchor="end">DS-V4.1-Flash UD-Q2_K_XL</text><rect x="160" y="70" width="413" height="16" rx="4" fill="#01dc82" opacity=".75"/><text x="581" y="82">82.7</text>
+    <text x="150" y="112" text-anchor="end">Muse-Glimmer-1.5-30B Q8_0</text><rect x="160" y="100" width="385" height="16" rx="4" fill="#cfe66a"/><text x="553" y="112">77.1</text>
+    <text x="150" y="142" text-anchor="end">Muse-Glimmer-1.5-30B NVFP4</text><rect x="160" y="130" width="351" height="16" rx="4" fill="#cfe66a" opacity=".7"/><text x="519" y="142">70.3</text>
+    <text x="150" y="172" text-anchor="end">Qwen4 UD-Q4_K_XL</text><rect x="160" y="160" width="327" height="16" rx="4" fill="#cbd5e1"/><text x="495" y="172">~55%</text>
+    <text x="150" y="200" text-anchor="end">Qwen4 UD-IQ1_S (1-bit)</text><rect x="160" y="188" width="88" height="16" rx="4" fill="#b3261e"/><text x="256" y="200" fill="var(--red)">17.7 — the 1-bit trap</text>
+  </g>
+</svg></div>
+  <div class="whatwhy"><p><strong>What it is:</strong> A HF Space from OpenEvals scoring specific GGUF/EXL3/FP8/FP4 files on agentic tasks with one harness, one context window and one budget, with file size, minimum memory and cost-per-task columns. “The artifact you download is what we test.”</p><p><strong>Why it matters now:</strong> Model names stopped being a proxy for quality the moment quantization arrived. The data shows 1-bit agent quants are a trap (17.7%) while 4-bit mid-size models with comfortable context often beat 2-bit giants — exactly the mistake a repo-picker makes.</p></div>
+  <ul class="wins"><li>Pick quants by file + memory, not by model name</li><li>4-bit is the sweet spot; 1-bit is a trap</li><li>Filter by your actual VRAM first</li></ul>
+  <div class="callout"><strong>Caveat:</strong> Preview: one attempt per task, ~18-point intervals on DeepSWE rows, traces still private, and HF both hosts and tests many of the models.</div>
+  <p style="margin:.8rem 0 0"><strong>Follow-up:</strong> Pick the smallest quant whose interval overlaps the top row for Buildn’s actual VRAM budget, then run 10 real repo tasks on it.</p>
+</article><article class="card">
+  <h2><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4">Muse Glimmer 1.5: Meta’s 30B local agent model, with its own engine</a></h2>
+  <div class="badges"><span class="badge good">release</span><span class="badge spec">vendor scores</span></div>
+  <ul class="facts"><li>30B dense, Apache 2.0, released Dec 18</li><li>Meta-reported DeepSWE v1.1: 74.1 (from 4.4)</li><li>Independent: AA Intelligence Index v5.1 = 31</li><li>INT4 ≈ 22.1 GiB with 1M KV cache; NVFP4 ≈ 21.8</li><li>Speed: up to 271.8 tok/s INT4 on RTX 5090 (vendor)</li></ul>
+  <div class="diagram"><svg viewBox="0 0 560 150" role="img" aria-label="Muse Glimmer 1.5 deployment options">
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+  <rect x="8" y="55" width="150" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="83.0" y="79.0" text-anchor="middle" class="label">30B weights (Apache 2.0)</text>
+  <line x1="158" y1="75" x2="210" y2="75" stroke="#94a3b8" marker-end="url(#a)"/>
+  <rect x="210" y="55" width="110" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="265.0" y="79.0" text-anchor="middle" class="label">INT4 ≈ 22 GiB</text>
+  <line x1="320" y1="75" x2="372" y2="75" stroke="#94a3b8" marker-end="url(#a)"/>
+  <rect x="372" y="55" width="90" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="417.0" y="79.0" text-anchor="middle" class="label">1M ctx KV</text>
+  <line x1="462" y1="75" x2="504" y2="75" stroke="#94a3b8" marker-end="url(#a)"/>
+  <rect x="504" y="55" width="48" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="528.0" y="79.0" text-anchor="middle" class="label">Agent</text>
+  <text x="280" y="25" text-anchor="middle" class="label">independent signal: AA Index v5.1 = 31 (best open &lt;40B)</text>
+  <text x="280" y="120" text-anchor="middle" class="label">also: muse-inference local server, llama.cpp, vLLM, SGLang</text>
+</svg></div>
+  <div class="whatwhy"><p><strong>What it is:</strong> Same 30B architecture as Glimmer 1.0 with a coding/agentic post-training round: Meta claims 74.1 on DeepSWE v1.1 (vs 4.4). Ships INT4/NVFP4 checkpoints, DFlash-2 drafters, and muse-inference, an open local HTTP server with tool calling. Also runs in llama.cpp/vLLM/SGLang.</p><p><strong>Why it matters now:</strong> The independent signal (AA v5.1 index 31, best open-weights under 40B; Terminal-Bench 4.1 34.8%) says this is a real local agent model, not a benchmark artifact. Apache 2.0 plus a 1M-context INT4 that fits ~32 GB removes the license and memory excuses for keeping agent work on-device.</p></div>
+  <ul class="wins"><li>Apache 2.0, no Llama-style restrictions</li><li>1M context in ~32 GB via 4-bit KV cache</li><li>Works with existing 1.0 tooling scaffolds</li></ul>
+  <div class="callout"><strong>Caveat:</strong> Most scores are Meta-reported at xhigh effort (88.65M output tokens); a circulating “Coding Agent Index 36” claim is unverified — AA has not published one.</div>
+  <p style="margin:.8rem 0 0"><strong>Follow-up:</strong> Point an OpenAI-compatible client (e.g. an OpenCode/Pi session) at muse-inference locally and compare token cost vs your current provider on 10 real tasks.</p>
+</article><article class="card">
+  <h2><a href="https://github.com/MiG-NJU/MiniSkydive">MiniSkydive: an open full-duplex desktop agent (acts mid-sentence)</a></h2>
+  <div class="badges"><span class="badge good">open source</span><span class="badge spec">unreplicated</span><span class="badge warn">trust decision</span></div>
+  <ul class="facts"><li>Apache-2.0, training-free scaffold</li><li>Backbone in tests: DeepSeek V4.1 Flash</li><li>OSWorld-Verified: 47.5 (turn-based baseline 47.2, but 16.8 vs 20.6 steps)</li><li>Skydive-Arena: 453.0 open-best (closed Skydive 814.7)</li><li>Ships MCP + skill layer, Mac app; Win/Linux/Android previews</li></ul>
+  
+  <div class="whatwhy"><p><strong>What it is:</strong> Nanjing University’s streaming voice+screen desktop agent: it hears you and watches the screen continuously, starts acting before you finish speaking, and stops on interrupt. Ships Skydive-Arena, a 13-task real-time benchmark that runs offline in a browser.</p><p><strong>Why it matters now:</strong> The interesting number is the step count: same score as a turn-based agent with ~18% fewer steps, and a big lead on real-time collaboration. The benchmark is the most reusable part — you can feel why turn-waiting breaks live tasks before installing anything.</p></div>
+  <ul class="wins"><li>Open counterpart to OpenAI Skydive</li><li>Fewer steps per task than turn-based</li><li>Browser-run benchmark, no install needed</li></ul>
+  <div class="callout"><strong>Caveat:</strong> All numbers are author-reported on one backbone; no independent replication. Screen + shell + total-computer memory is a large trust grant — use a VM.</div>
+  <p style="margin:.8rem 0 0"><strong>Follow-up:</strong> Open Skydive-Arena in a browser to study the task design; test the agent only on a throwaway account.</p>
+</article><article class="card">
+  <h2><a href="https://arxiv.org/abs/2612.36899">WorkX: route each agent turn to local or cloud, cut cloud tokens 42%</a></h2>
+  <div class="badges"><span class="badge spec">paper</span><span class="badge good">copyable pattern</span></div>
+  <ul class="facts"><li>Router: on-device classifier scores difficulty 1–4</li><li>Result: cloud tokens −42.6%, cost −38.1% ($19.54→$12.11)</li><li>Quality: composite 95.53→86.44; local-only turns score 77.6</li><li>Shared log, per-model cursors + rolling summaries</li><li>Test: 9 simulated conversations, 79 turns</li></ul>
+  <div class="diagram"><svg viewBox="0 0 640 160" role="img" aria-label="Difficulty router splitting turns between local and cloud">
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+  <rect x="8" y="60" width="120" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="68.0" y="84.0" text-anchor="middle" class="label">Agent turn</text>
+  <line x1="128" y1="80" x2="190" y2="80" stroke="#94a3b8" marker-end="url(#a)"/>
+  <rect x="190" y="60" width="130" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="255.0" y="84.0" text-anchor="middle" class="label">Difficulty classifier</text>
+  <line x1="320" y1="70" x2="392" y2="45" stroke="#94a3b8" marker-end="url(#a)"/>
+  <line x1="320" y1="90" x2="392" y2="115" stroke="#94a3b8" marker-end="url(#a)"/>
+  <rect x="392" y="25" width="120" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="452.0" y="49.0" text-anchor="middle" class="label">Local model</text>
+  <rect x="392" y="95" width="120" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="452.0" y="119.0" text-anchor="middle" class="label">Cloud model</text>
+  <line x1="512" y1="45" x2="560" y2="70" stroke="#94a3b8" marker-end="url(#a)"/>
+  <line x1="512" y1="115" x2="560" y2="90" stroke="#94a3b8" marker-end="url(#a)"/>
+  <rect x="560" y="60" width="72" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/><text x="596.0" y="84.0" text-anchor="middle" class="label">Shared log</text>
+  <text x="452" y="18" text-anchor="middle" class="label" fill="#166534">−42.6% cloud tokens</text>
+  <text x="320" y="145" text-anchor="middle" class="label">watch the local-only turns: 77.6 vs cloud 96.1 on the same tasks</text>
+</svg></div>
+  <div class="whatwhy"><p><strong>What it is:</strong> A desktop agent where a small on-device classifier decides per turn whether a local or cloud model answers. Local turns go to LFM3-1.7B / MiniCPM-V-4.7-35B-A3B with quantization, speculative decoding and prefix caching.</p><p><strong>Why it matters now:</strong> The mechanism is fully copyable without WorkX: sort a week of real agent turns into easy/hard, run the easy bucket through a small local model, and log route + tokens + pass/fail per turn. The paper’s honest number — local-only turns score 77.6 vs cloud’s 96.1 — tells you the threshold is the whole design.</p></div>
+  <ul class="wins"><li>Difficulty router is ~a page of code</li><li>Log route, tokens, and outcome per turn</li><li>Raise tau when quality matters</li></ul>
+  <div class="callout"><strong>Caveat:</strong> Nine simulated conversations, estimated (not billed) costs, no listed affiliations, no independent replication. Privacy claim is a design goal, not a measured result.</div>
+  <p style="margin:.8rem 0 0"><strong>Follow-up:</strong> Prototype the router on Buildn’s own agent logs: classify last week’s turns, measure what a small local model misses.</p>
+</article>
+      <article class="card">
+        <h2>Use-case matrix</h2>
+        <table class="matrix"><tr><th>Surface</th><th>Application</th></tr><tr><td><strong>Buildn OS</strong></td><td>Local quant for cheap agent turns; muse-inference as a dev-default endpoint</td></tr><tr><td><strong>Client work</strong></td><td>“Local-first” tier as a privacy pitch: files never leave the machine for routine work</td></tr><tr><td><strong>Agent workflows</strong></td><td>Difficulty router over shared-log design; measure per-route quality</td></tr><tr><td><strong>Personal leverage</strong></td><td>Leaderboard as the pre-filter before any local model purchase/download</td></tr></table>
+      </article>
+      <article class="card">
+        <h2>Top actions</h2>
+        <ol class="actions"><li>Run the Local LLM Leaderboard filter for Buildn’s VRAM budget and shortlist two quants.</li><li>Stand up muse-inference locally and point one coding-agent session at it; compare cost/quality on 10 tasks.</li><li>Prototype a local/cloud difficulty router on last week’s real agent turns.</li></ol>
+      </article>
+      <article class="card">
+        <h2>Source trail</h2>
+        <ul class="trail"><li><a href="https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard">HF Local LLM Leaderboard</a></li><li><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4">Muse Glimmer 1.5 INT4</a></li><li><a href="https://github.com/MiG-NJU/MiniSkydive">MiniSkydive repo</a></li><li><a href="https://arxiv.org/abs/2612.36899">WorkX paper</a></li><li><a href="https://unsloth.ai/docs/models/muse-glimmer">Unsloth Muse Glimmer guide</a></li><li><a href="https://explainx.ai/blog/nvidia-dory2-0-4b-looped-language-model-open-weights-loops-aime25-swe-bench-december-2026">NVIDIA Dory2.0 4B</a></li></ul>
+      </article></section>
+    </main>
+  </body>
+</html>
