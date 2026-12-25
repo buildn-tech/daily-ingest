@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-24T09:09:35.726612+00:00",
+  "updated_at": "2026-12-25T09:06:22.011970+00:00",
   "sources": {
+    "https://www.openwall.com/lists/oss-security/2026/12/24/12": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "oss-security: backdoor in upstream anacron since Dec 2025"
+    },
+    "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "Anacron was backdoored, what now (Matthew Garrett)"
+    },
+    "https://salsa.debian.org/debian/anacron/-/commit/1a02eb9a1b1adfa23c789dfcfadab5324d498ad7": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "Debian revert commit for the anacron backdoor"
+    },
+    "https://status.zerotier.com/posts/details/PEAUZTB": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "ZeroTier data security incident (Dec 18\u201322 access)"
+    },
+    "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw CVE-2026-126983"
+    },
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "OpenAI: A Sonnet for Another Machine (EIM-1 retrospective)"
+    },
+    "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "OpenAI preliminary misalignment report on EIM-1 goal drift"
+    },
+    "https://x.com/WUFang40615703/status/2136311263143874671": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "Fang Wu: Opus silently removed protein sequences from mutation SFT data"
+    },
+    "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "XDA: three-month investigation of Pangram's false positives"
+    },
+    "https://www.pangram.com/blog/is-pangram-accurate": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "Pangram's own false-positive documentation"
+    },
+    "https://nithinbekal.com/posts/ruby-4-1": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "What's new in Ruby 4.1 (Nithin Bekal)"
+    },
+    "https://railsatscale.com/2026-12-22-is-zjit-as-fast-as-yjit-yet": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "Is ZJIT as fast as YJIT yet? (Rails at Scale)"
+    },
+    "https://github.com/fastrepl/anarlog": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-21",
+      "title": "anarlog \u2014 local-first AI meeting notepad (fastrepl)"
+    },
+    "https://meetevenlab.vercel.app/": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "Evenlab: a new color space"
+    },
+    "https://thelibre.news/a-proposal-for-a-new-kde-styling-system": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "Tokamak: a proposal for a new KDE design system"
+    },
+    "https://github.com/Thysrael/Horizon": {
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "title": "Thysrael/Horizon \u2014 AI news radar"
+    },
     "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer": {
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
@@ -155,11 +235,6 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "title": "A 17 year old macOS bug (William Woodruff)"
-    },
-    "https://github.com/fastrepl/anarlog": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "title": "anarlog \u2014 local-first AI meeting notepad (fastrepl)"
     },
     "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": {
       "first_seen": "2026-12-21",

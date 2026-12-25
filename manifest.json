@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-24T09:09:35.726612+00:00",
+  "updated_at": "2026-12-25T09:06:22.011970+00:00",
   "days": [
+    {
+      "date": "2026-12-25",
+      "path": "2026-12-25",
+      "reports": [
+        {
+          "lane": "supply-chain-labs",
+          "title": "Supply-Chain Forensics Labs",
+          "url": "2026-12-25/supply-chain-labs.html"
+        },
+        {
+          "lane": "agent-oversight",
+          "title": "Agent Oversight + Model Honesty",
+          "url": "2026-12-25/agent-oversight.html"
+        },
+        {
+          "lane": "desktop-and-craft",
+          "title": "Desktop Craft + Local-First Tools",
+          "url": "2026-12-25/desktop-and-craft.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "path": "2026-12-24",
