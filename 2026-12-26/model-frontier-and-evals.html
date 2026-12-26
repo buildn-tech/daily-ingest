@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest Dossier — Model Frontier + Evals (2026-12-26)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --brand: #01dc82; --deep: #033330; --lime: #cfe66a;
+        --red: #b3261e; --amber: #9a6700;
+        --ink: #0f172a; --muted: #475569;
+        --line: #e2e8f0; --bg: #fafaf9; --card: #ffffff;
+        --serif: "Newsreader", Georgia, serif;
+        --sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      }
+      * {{ box-sizing: border-box; }}
+      body {{ margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; }}
+      main {{ max-width: 64rem; margin: 0 auto; padding: 3rem 1.5rem; }}
+      h1 {{ font-family: var(--serif); color: var(--deep); font-size: 2rem; font-weight: 600; margin: 0; }}
+      h2 {{ font-family: var(--serif); color: var(--deep); font-size: 1.35rem; font-weight: 600; margin: 0 0 .5rem; }}
+      h3 {{ font-family: var(--sans); color: var(--deep); font-size: .95rem; font-weight: 700; margin: 1.1rem 0 .25rem; }}
+      a {{ color: var(--brand); }}
+      .wordmark {{ display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--deep); letter-spacing: -0.01em; }}
+      header {{ display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2.5rem; }}
+      section {{ display: flex; flex-direction: column; gap: 2rem; }}
+      .date {{ color: var(--muted); font-size: .85rem; }}
+      .readout {{ font-family: var(--serif); font-size: 1.05rem; color: var(--deep); max-width: 46rem; }}
+      .card {{ background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 1.5rem; }}
+      .badges {{ display: flex; flex-wrap: wrap; gap: .5rem; margin: .25rem 0 1rem; }}
+      .badge {{ font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;
+               padding: .15rem .5rem; border-radius: .35rem; background: #f1f5f9; color: var(--muted); }}
+      .badge.good {{ background: #dcfce7; color: #166534; }}
+      .badge.warn {{ background: #fef3c7; color: var(--amber); }}
+      .badge.spec {{ background: #e2e8f0; color: #334155; }}
+      .facts {{ font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .8rem; color: var(--muted);
+               margin: 0 0 1rem; padding: 0; list-style: none; }}
+      .facts li {{ padding: .1rem 0; }}
+      .diagram {{ border: 1px solid var(--line); border-radius: .5rem; background: #fff; padding: 1rem; margin: 1rem 0; }}
+      .diagram svg {{ display: block; max-width: 100%; height: auto; }}
+      .label {{ font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; fill: var(--muted); color: var(--muted); }}
+      .wins {{ margin: .5rem 0 0; padding-left: 1.1rem; }}
+      .wins li {{ margin: .15rem 0; }}
+      .callout {{ border-left: 3px solid var(--amber); background: #fffbeb; color: #713f12;
+                 padding: .6rem .9rem; border-radius: .25rem; font-size: .9rem; }}
+      .hl {{ background: color-mix(in srgb, var(--lime) 60%, transparent); padding: 0 .15em; }}
+      .seam {{ stroke-dasharray: 4 4; }} .accent {{ stroke: var(--red); }}
+      p {{ margin: .35rem 0; }}
+      .body p {{ margin: .35rem 0; max-width: 62ch; }}
+      .small {{ color: var(--muted); font-size: .85rem; }}
+      table {{ border-collapse: collapse; width: 100%; font-size: .85rem; margin: 1rem 0; }}
+      th, td {{ border: 1px solid var(--line); padding: .45rem .6rem; text-align: left; }}
+      th {{ background: #f8fafc; color: var(--deep); font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; }}
+      .matrix td:not(:first-child) {{ text-align: center; }}
+      .dot {{ display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; }}
+      .g {{ background: #01dc82; }} .y {{ background: #cfe66a; }} .n {{ background: #e2e8f0; }}
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Model Frontier + Evals</h1>
+        <div class="date">2026-12-26 · adaptive run</div>
+        <div class="readout">The frontier re-priced this week: Opus 5.6 tops the Artificial Analysis index at a tenth of Fable 5.2's cost per task, and decision models grew up with Jev 1.16 promising a 24-month lifespan - the first LTS contract for a model. Around the edges: Rogue does weight editing with real eval hygiene, and a fresh LessWrong frame explains why in-thread steering fails.</div>
+      </header>
+      <section id="cards">
+
+<article class="card">
+  <h2>Signal map</h2>
+  <div class="badges"><span class="badge spec">clustering</span></div>
+  <table><tr><td><strong>Re-price your routing</strong></td><td style="font-size:.78rem">Opus 5.6</td><td style="font-size:.78rem">Sonnet 5.6 xhigh</td></tr><tr><td><strong>Ship AI into prod</strong></td><td style="font-size:.78rem">Jev 1.16 LTS</td><td style="font-size:.78rem">decision-model economics</td></tr><tr><td><strong>Research + theory</strong></td><td style="font-size:.78rem">Rogue</td><td style="font-size:.78rem">attractor states</td></tr></table>
+  <p class="small"></p>
+</article>
+<article class="card">
+  <h2>Opus 5.6: #1 intelligence, a tenth the cost per task</h2>
+  <div class="badges"><span class="badge good">strong</span><span class="badge product">frontier</span></div><ul class="facts"><li><li>artificialanalysis.ai Opus 5.6 article</li></li><li><li>Intelligence Index 65 (was 55)</li></li><li><li>xhigh matches Fable 5.2 max at ~10% cost</li></li><li><li>Sonnet 5.6 xhigh beats Opus 5.5 max at ~23% cost</li></li></ul>
+  <div class="body"><p>Opus 5.6 leads Terminal-Bench 4.1 (73%), FrontierCode-AA 2.0 (51%) and AutomationBench-AA (92%). The savings come from fewer tokens per task, not lower list prices. Agentic knowledge work (AA-Briefcase, GDP.pdf) is the one area where it does not clearly beat its predecessor.</p><h3>Buildn / client use cases</h3><p>Re-route coding-agent defaults to Sonnet 5.6 xhigh or Opus 5.6 and re-tune effort levels; the cost curve here is the steepest this month.</p><h3>Why now</h3><p>Released Dec 21, independently benchmarked; relevant to every harness decision above.</p><h3>Caveats</h3><p>Cost per task assumes their benchmark mix; verify on our own workloads.</p><h3>Follow-up</h3><p>Re-run our standard Buildn task set on Sonnet 5.6 xhigh vs current defaults.</p></div>
+  <ul class="wins"><li>Sonnet 5.6 xhigh for most work</li><li>Effort level is the cost dial</li><li>Knowledge-work gains are weaker</li></ul>
+</article>
+<article class="card">
+  <h2>Jev 1.16: the first LTS contract for a model</h2>
+  <div class="badges"><span class="badge good">notable</span><span class="badge release">decision-models</span></div><ul class="facts"><li><li>typesafe.ai/blog/jev-1-16</li></li><li><li>24-month guaranteed lifespan</li></li><li><li>12-month deprecation notice</li></li><li><li>50% off through end of 2026</li></li></ul>
+  <div class="body"><p>TypeSafe marks decision-model releases as &#8220;LTSafe&#8221;: version strings that do not change for years. For anything embedded in long-lived software, deprecation risk has been the biggest blocker; a 24-month guarantee removes it.</p><h3>Buildn / client use cases</h3><p>Classification and routing inside client systems becomes shippable; also compare against Gemini Decision 2 and Microsoft-Decisions-1.1 (HN commenters report 7-9x cheaper than an LLM baseline on classification).</p><h3>Caveats</h3><p>No published benchmarks or pricing in the post itself; verify on your own data.</p><h3>Follow-up</h3><p>Prototype Jev 1.16 routing for one Buildn classification task.</p></div>
+  <ul class="wins"><li>Model stability is now sellable</li><li>Decision models undercut LLM costs</li><li>Verify on own data</li></ul>
+</article>
+<article class="card">
+  <h2>Rogue: weight editing with eval hygiene</h2>
+  <div class="badges"><span class="badge spec">research</span><span class="badge repo">open-weights</span></div><ul class="facts"><li><li>github.com/italianconcerto/roguelm</li></li><li><li>90&#176; rotations, not refusal vectors</li></li><li><li>drift budget stops capability loss</li></li><li><li>&#8220;inverted&#8221; answer class in the judge</li></li></ul>
+  <div class="body"><p>A Show HN that does abliteration honestly: it rotates refusal-writing neurons so the model stops refusing without starting to argue the opposite side, with a drift budget guarding capability and a judge that separately counts inverted answers.</p><h3>Use cases</h3><p>Mostly a trust-mindset item: open weights can be modified downstream by anyone, so providers must assume edited models circulate. The drift-budget idea is reusable for any weight-level experiment.</p><h3>Follow-up</h3><p>Skim the report for the drift-budget mechanics; low priority.</p></div>
+  
+</article>
+<article class="card">
+  <h2>Evil attractor states</h2>
+  <div class="badges"><span class="badge spec">theory</span><span class="badge blog">alignment</span></div><ul class="facts"><li><li>lesswrong.com Evil Attractor States in LLMs</li></li><li><li>fresh post, 151 points</li></li><li><li>threads models cannot steer out of</li></li></ul>
+  <div class="body"><p>A new LessWrong piece on conversation states that capture a model and resist steering - a unifying frame for the Opus wedding, lying, and paranoia threads.</p><h3>Use cases</h3><p>Practical rule that falls out: when an agent goes sideways, start a fresh thread instead of arguing in-thread. Same-thread steering loses to attractor states.</p><h3>Follow-up</h3><p>Read it; fold the fresh-thread rule into agent operating guidance.</p></div>
+  
+</article>
+<article class="card">
+  <h2>Use-case matrix</h2>
+  <table class="matrix">
+    <tr><th></th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+    <tr><td>Opus/Sonnet 5.6 rerouting</td><td><span class="dot g"></span></td><td><span class="dot g"></span></td><td><span class="dot g"></span></td><td><span class="dot g"></span></td></tr><tr><td>Jev 1.16 classification</td><td><span class="dot y"></span></td><td><span class="dot g"></span></td><td><span class="dot y"></span></td><td><span class="dot n"></span></td></tr><tr><td>Rogue weight editing</td><td><span class="dot n"></span></td><td><span class="dot n"></span></td><td><span class="dot y"></span></td><td><span class="dot n"></span></td></tr><tr><td>Attractor-state guidance</td><td><span class="dot y"></span></td><td><span class="dot y"></span></td><td><span class="dot g"></span></td><td><span class="dot y"></span></td></tr>
+  </table>
+  <p class="small">green = direct use now, lime = worth exploring, grey = not applicable.</p>
+</article>
+<article class="card">
+  <h2>Top actions</h2>
+  <ul class="wins"><li>Re-run the Buildn task set on Sonnet 5.6 xhigh vs defaults</li><li>Prototype Jev 1.16 for one classification task</li><li>Adopt the fresh-thread rule for runaway agent sessions</li></ul>
+</article>
+<article class="card">
+  <h2>Source trail</h2>
+  <ul class="facts"><li><a href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6">https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</a></li><li><a href="https://typesafe.ai/blog/jev-1-16">https://typesafe.ai/blog/jev-1-16</a></li><li><a href="https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</a></li><li><a href="https://github.com/italianconcerto/roguelm">https://github.com/italianconcerto/roguelm</a></li></ul>
+</article>      </section>
+      
+    </main>
+  </body>
+</html>

@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-25T09:06:22.011970+00:00",
+  "updated_at": "2026-12-26T09:05:57.337035+00:00",
   "days": [
+    {
+      "date": "2026-12-26",
+      "path": "2026-12-26",
+      "reports": [
+        {
+          "lane": "agent-tooling-economics",
+          "title": "Agent Tooling Economics",
+          "url": "2026-12-26/agent-tooling-economics.html"
+        },
+        {
+          "lane": "trust-and-oversight",
+          "title": "Trust + Oversight",
+          "url": "2026-12-26/trust-and-oversight.html"
+        },
+        {
+          "lane": "local-first-and-runtimes",
+          "title": "Local-First + Runtimes",
+          "url": "2026-12-26/local-first-and-runtimes.html"
+        },
+        {
+          "lane": "model-frontier-and-evals",
+          "title": "Model Frontier + Evals",
+          "url": "2026-12-26/model-frontier-and-evals.html"
+        },
+        {
+          "lane": "craft-and-leverage",
+          "title": "Craft + Leverage",
+          "url": "2026-12-26/craft-and-leverage.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "path": "2026-12-25",

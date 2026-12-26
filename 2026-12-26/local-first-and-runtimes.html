@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest Dossier — Local-First + Runtimes (2026-12-26)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --brand: #01dc82; --deep: #033330; --lime: #cfe66a;
+        --red: #b3261e; --amber: #9a6700;
+        --ink: #0f172a; --muted: #475569;
+        --line: #e2e8f0; --bg: #fafaf9; --card: #ffffff;
+        --serif: "Newsreader", Georgia, serif;
+        --sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      }
+      * {{ box-sizing: border-box; }}
+      body {{ margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; }}
+      main {{ max-width: 64rem; margin: 0 auto; padding: 3rem 1.5rem; }}
+      h1 {{ font-family: var(--serif); color: var(--deep); font-size: 2rem; font-weight: 600; margin: 0; }}
+      h2 {{ font-family: var(--serif); color: var(--deep); font-size: 1.35rem; font-weight: 600; margin: 0 0 .5rem; }}
+      h3 {{ font-family: var(--sans); color: var(--deep); font-size: .95rem; font-weight: 700; margin: 1.1rem 0 .25rem; }}
+      a {{ color: var(--brand); }}
+      .wordmark {{ display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--deep); letter-spacing: -0.01em; }}
+      header {{ display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2.5rem; }}
+      section {{ display: flex; flex-direction: column; gap: 2rem; }}
+      .date {{ color: var(--muted); font-size: .85rem; }}
+      .readout {{ font-family: var(--serif); font-size: 1.05rem; color: var(--deep); max-width: 46rem; }}
+      .card {{ background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 1.5rem; }}
+      .badges {{ display: flex; flex-wrap: wrap; gap: .5rem; margin: .25rem 0 1rem; }}
+      .badge {{ font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;
+               padding: .15rem .5rem; border-radius: .35rem; background: #f1f5f9; color: var(--muted); }}
+      .badge.good {{ background: #dcfce7; color: #166534; }}
+      .badge.warn {{ background: #fef3c7; color: var(--amber); }}
+      .badge.spec {{ background: #e2e8f0; color: #334155; }}
+      .facts {{ font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .8rem; color: var(--muted);
+               margin: 0 0 1rem; padding: 0; list-style: none; }}
+      .facts li {{ padding: .1rem 0; }}
+      .diagram {{ border: 1px solid var(--line); border-radius: .5rem; background: #fff; padding: 1rem; margin: 1rem 0; }}
+      .diagram svg {{ display: block; max-width: 100%; height: auto; }}
+      .label {{ font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; fill: var(--muted); color: var(--muted); }}
+      .wins {{ margin: .5rem 0 0; padding-left: 1.1rem; }}
+      .wins li {{ margin: .15rem 0; }}
+      .callout {{ border-left: 3px solid var(--amber); background: #fffbeb; color: #713f12;
+                 padding: .6rem .9rem; border-radius: .25rem; font-size: .9rem; }}
+      .hl {{ background: color-mix(in srgb, var(--lime) 60%, transparent); padding: 0 .15em; }}
+      .seam {{ stroke-dasharray: 4 4; }} .accent {{ stroke: var(--red); }}
+      p {{ margin: .35rem 0; }}
+      .body p {{ margin: .35rem 0; max-width: 62ch; }}
+      .small {{ color: var(--muted); font-size: .85rem; }}
+      table {{ border-collapse: collapse; width: 100%; font-size: .85rem; margin: 1rem 0; }}
+      th, td {{ border: 1px solid var(--line); padding: .45rem .6rem; text-align: left; }}
+      th {{ background: #f8fafc; color: var(--deep); font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; }}
+      .matrix td:not(:first-child) {{ text-align: center; }}
+      .dot {{ display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; }}
+      .g {{ background: #01dc82; }} .y {{ background: #cfe66a; }} .n {{ background: #e2e8f0; }}
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Local-First + Runtimes</h1>
+        <div class="date">2026-12-26 · adaptive run</div>
+        <div class="readout">Stable milestones in lanes untouched for weeks: Freenet 1.0 ships a serverless web with a backwards-compatibility promise, Ruby 4.1 lands ZJIT, per-Ractor GC and post-quantum TLS by default, and a member-governed inference co-op shows what AI infrastructure looks like when governance comes first.</div>
+      </header>
+      <section id="cards">
+
+<article class="card">
+  <h2>Signal map</h2>
+  <div class="badges"><span class="badge spec">clustering</span></div>
+  <table><tr><td><strong>Milestones you can install</strong></td><td style="font-size:.78rem">Freenet 1.0</td><td style="font-size:.78rem">Ruby 4.1</td></tr><tr><td><strong>Governance experiments</strong></td><td style="font-size:.78rem">Inference Cooperative</td></tr><tr><td><strong>Craft reading</strong></td><td style="font-size:.78rem">Dolphin 2612</td><td style="font-size:.78rem">C-Portify</td></tr></table>
+  <p class="small"></p>
+</article>
+<article class="card">
+  <h2>Freenet 1.0: a serverless web with a compatibility contract</h2>
+  <div class="badges"><span class="badge good">milestone</span><span class="badge release">local-first</span></div><ul class="facts"><li><li>freenet.org/about/news/freenet-1-0/</li></li><li><li>180+ apps live, browser gateway</li></li><li><li>1.0 = backwards compatibility commitment</li></li><li><li>#1 on HN, 1,039 points</li></li></ul>
+  <div class="body"><p>One year after relaunch, Freenet declares 1.0: serverless apps hosted by peer bandwidth, reachable through a browser, with the contract/delegate interfaces promised stable. Chat, forums, games and file transfer already run on it.</p><h3>Buildn / client use cases</h3><p>Try the hosted gateway; a no-server deployment target is a real option for privacy-sensitive client prototypes.</p><h3>Why now</h3><p>1.0 turns an experiment into something you can build on.</p><h3>Caveats</h3><p>The team calls it experimental; real network-scale problems are the point of inviting users now.</p><h3>Follow-up</h3><p>Build a throwaway prototype on the gateway this week.</p></div>
+  <ul class="wins"><li>Try the browser gateway</li><li>No servers, no owner</li><li>Stable app contract</li></ul>
+</article>
+<article class="card">
+  <h2>Ruby 4.1: ZJIT, per-Ractor GC, PQC by default</h2>
+  <div class="badges"><span class="badge good">release</span><span class="badge release">runtime</span></div><ul class="facts"><li><li>ruby-lang.org 4.1.0 announcement</li></li><li><li>ZJIT production-ready</li></li><li><li>railsbench memory -16%</li></li><li><li>Ractor 8.6x faster at 16 workers</li></li><li><li>ML-KEM/ML-DSA across stdlib</li></li></ul>
+  <div class="body"><p>Christmas release: ZJIT inlines blocks and beats YJIT on 30 of 49 benchmarks; GC now runs per-Ractor, making parallel Ruby faster than forked processes at 8+ workers; RubyGems signs with ML-DSA; TLS negotiates post-quantum key exchange by default on OpenSSL 3.5.</p><h3>Buildn / client use cases</h3><p>Post-quantum-by-default TLS in a mainstream runtime is a real signal for Env Vault&#8217;s crypto roadmap; the rdbg --batch/--break flags are built for agent-driven debugging.</p><h3>Caveats</h3><p>ZJIT needs Rust 1.85+ to build; frozen Regex/Symbol#to_s are breaking changes.</p><h3>Follow-up</h3><p>Test ZJIT on one Ruby client app if any; note the PQC defaults for Env Vault docs.</p></div>
+  <ul class="wins"><li>Per-Ractor GC is real parallelism</li><li>PQC by default in TLS</li><li>Agent-oriented debugger flags</li></ul>
+</article>
+<article class="card">
+  <h2>Inference Cooperative: AI inference as a co-op</h2>
+  <div class="badges"><span class="badge spec">explore</span><span class="badge product">governance</span></div><ul class="facts"><li><li>docs.inference.coop</li></li><li><li>member dues, sliding scale</li></li><li><li>federated Matrix, open data docs</li></li><li><li>fiscally sponsored by Metagov</li></li></ul>
+  <div class="body"><p>A nonprofit, member-governed inference provider: chat and API access through shared infrastructure, with the charter, pricing and data-handling policy published in plain language.</p><h3>Buildn / client use cases</h3><p>Rare usable example of governance-first AI infrastructure - useful language for Buildn&#8217;s own &#8220;what happens to your data&#8221; docs; possibly a cheap fallback inference route.</p><h3>Caveats</h3><p>Small org, sliding-scale economics unproven at scale.</p><h3>Follow-up</h3><p>Read the data-handling doc; borrow the doc structure.</p></div>
+  
+</article>
+<article class="card">
+  <h2>Dolphin 2612 + retro hardware keeps shipping</h2>
+  <div class="badges"><span class="badge good">craft</span><span class="badge release">creative</span></div><ul class="facts"><li><li>dolphin-emu.org release 2612</li></li><li><li>JIT compile-stutter work</li></li><li><li>C-Portify: USB-B &#8594; USB-C kit (203 points)</li></li><li><li>Windows 3.1/OS/2 source on Archive.org</li></li></ul>
+  <div class="body"><p>Dolphin&#8217;s report digs deep into CPU-emulation JIT optimisation, and the same feed of HN delivered a USB conversion kit for old machines and leaked source of Windows 3.1. Craft lanes stayed lively over the holiday.</p><h3>Follow-up</h3><p>Optional reading; the JIT sections are the transferable part.</p></div>
+  
+</article>
+<article class="card">
+  <h2>Use-case matrix</h2>
+  <table class="matrix">
+    <tr><th></th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+    <tr><td>Freenet gateway prototype</td><td><span class="dot y"></span></td><td><span class="dot g"></span></td><td><span class="dot n"></span></td><td><span class="dot y"></span></td></tr><tr><td>Ruby 4.1 / PQC defaults</td><td><span class="dot g"></span></td><td><span class="dot y"></span></td><td><span class="dot n"></span></td><td><span class="dot n"></span></td></tr><tr><td>Inference co-op docs</td><td><span class="dot y"></span></td><td><span class="dot y"></span></td><td><span class="dot n"></span></td><td><span class="dot y"></span></td></tr><tr><td>Dolphin JIT reading</td><td><span class="dot n"></span></td><td><span class="dot n"></span></td><td><span class="dot y"></span></td><td><span class="dot y"></span></td></tr>
+  </table>
+  <p class="small">green = direct use now, lime = worth exploring, grey = not applicable.</p>
+</article>
+<article class="card">
+  <h2>Top actions</h2>
+  <ul class="wins"><li>Open the Freenet browser gateway and try one app</li><li>File the PQC-by-default note into Env Vault crypto docs</li><li>Borrow the co-op's data-handling doc structure for Buildn</li></ul>
+</article>
+<article class="card">
+  <h2>Source trail</h2>
+  <ul class="facts"><li><a href="https://freenet.org/about/news/freenet-1-0/">https://freenet.org/about/news/freenet-1-0/</a></li><li><a href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/">https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/</a></li><li><a href="https://docs.inference.coop/">https://docs.inference.coop/</a></li><li><a href="https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/">https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/</a></li></ul>
+</article>      </section>
+      
+    </main>
+  </body>
+</html>

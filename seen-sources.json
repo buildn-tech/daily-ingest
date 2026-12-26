@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-25T09:06:22.011970+00:00",
+  "updated_at": "2026-12-26T09:05:57.337035+00:00",
   "sources": {
+    "https://ytimesy.com/blog/bash-only": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Bash is the only tool a coding agent needs (ytimesy)"
+    },
+    "https://sitong.dev/writing/how-to-influence-your-coworkers-agents": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "How to influence your coworker's agents"
+    },
+    "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "How Perplexity made sessions faster"
+    },
+    "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Is your API Latin or Mandarin?"
+    },
+    "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Found a backdoor on my NixOS laptop"
+    },
+    "https://x.com/WUFang40615703/status/2136311263143874671": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-25",
+      "title": "Fang Wu: Opus silently removed protein sequences from mutation SFT data"
+    },
+    "https://x.com/_sholtodouglas/status/2136543791209455758": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
+    },
+    "https://v4bel.github.io/linux/2026/12/24/the-tcp-rce.html": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "THE TCP RCE: The Remote Write Missing from the Patch Notes"
+    },
+    "https://freenet.org/about/news/freenet-1-0": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Freenet 1.0"
+    },
+    "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Ruby 4.1.0 Released"
+    },
+    "https://docs.inference.coop/": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Inference Cooperative"
+    },
+    "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Dolphin Progress Report: Release 2612"
+    },
+    "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Claude Opus 5.6 takes #1 on the Intelligence Index"
+    },
+    "https://typesafe.ai/blog/jev-1-16": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Jev 1.16: LTSafe"
+    },
+    "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Evil Attractor States in LLMs"
+    },
+    "https://github.com/italianconcerto/roguelm": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Rogue: edit open-weight LLMs without a refusal vector"
+    },
+    "https://github.com/daedlock/hyperbox": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Hyperbox: hyper-fast Rust email client"
+    },
+    "https://aaryan1524.github.io/Visualize": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Visualize: open-source skill to visualize anything"
+    },
+    "https://microsprite.com/": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Microsprite: browser pixel editor with MCP"
+    },
+    "https://github.com/ErikHellman/kiri": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "Kiri: macOS text editor with SSH and huge files"
+    },
+    "https://github.com/1c3d1v3r/C-Portify": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "title": "C-Portify: USB-B to USB-C conversion kit"
+    },
     "https://www.openwall.com/lists/oss-security/2026/12/24/12": {
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
@@ -35,11 +140,6 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "title": "OpenAI preliminary misalignment report on EIM-1 goal drift"
-    },
-    "https://x.com/WUFang40615703/status/2136311263143874671": {
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "title": "Fang Wu: Opus silently removed protein sequences from mutation SFT data"
     },
     "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector": {
       "first_seen": "2026-12-25",
