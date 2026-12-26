@@ -2392,97 +2392,34 @@
       "times_covered": 1,
       "last_covered": "2026-12-25",
       "last_selection_rationale": "Christmas Day delivered two testable upgrades for people who live on their machines: Ruby 4.1 with production-ready ZJIT, and anarlog 2.0 rebuilt natively in GPUI with 18x faster l"
+    },
+    "agent-tooling-economics": {
+      "title": "Agent Tooling Economics",
+      "times_covered": 1,
+      "last_covered": "2026-12-26"
+    },
+    "trust-and-oversight": {
+      "title": "Trust + Oversight",
+      "times_covered": 1,
+      "last_covered": "2026-12-26"
+    },
+    "local-first-and-runtimes": {
+      "title": "Local-First + Runtimes",
+      "times_covered": 1,
+      "last_covered": "2026-12-26"
+    },
+    "model-frontier-and-evals": {
+      "title": "Model Frontier + Evals",
+      "times_covered": 1,
+      "last_covered": "2026-12-26"
+    },
+    "craft-and-leverage": {
+      "title": "Craft + Leverage",
+      "times_covered": 1,
+      "last_covered": "2026-12-26"
     }
   },
   "item_history": [
-    {
-      "date": "2026-11-10",
-      "selected_lanes": [
-        "agent-platforms",
-        "memory-under-constraints",
-        "design-to-code"
-      ],
-      "items": [
-        {
-          "title": "GitHub Universe 2026: Evolving every layer of the stack",
-          "url": "https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/",
-          "source_type": "blog",
-          "topic": "agent-platforms",
-          "rationale": "Current platform-level signal for coding agents moving beyond autocomplete."
-        },
-        {
-          "title": "How agents are transforming work",
-          "url": "https://openai.com/index/how-agents-are-transforming-work/",
-          "source_type": "research",
-          "topic": "agent-platforms",
-          "rationale": "Frames agents as extending delegated task horizon and complexity."
-        },
-        {
-          "title": "Measuring how AI agents handle everyday wet-lab science",
-          "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/",
-          "source_type": "benchmark",
-          "topic": "agent-platforms",
-          "rationale": "Tests multimodal agents on ambiguous, visual, real-world inputs."
-        },
-        {
-          "title": "Inside Kaggle's AI Agents Intensive Course with Google",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-intensive-recap-2026/",
-          "source_type": "blog",
-          "topic": "agent-platforms",
-          "rationale": "Shows practical agent engineering education at unusual scale."
-        },
-        {
-          "title": "Remembering Has a Price: Learning Memory Worth under Resource Constraints",
-          "url": "https://arxiv.org/html/2610.26453v1",
-          "source_type": "paper",
-          "topic": "memory-under-constraints",
-          "rationale": "Treats memory selection as value allocation under limited resources."
-        },
-        {
-          "title": "Memory in the LLM Era: Modular Architectures and Strategies in a Unified Framework",
-          "url": "https://arxiv.org/html/2604.01707v3",
-          "source_type": "paper",
-          "topic": "memory-under-constraints",
-          "rationale": "Provides a vocabulary for modular memory roles and strategies."
-        },
-        {
-          "title": "Modular Memory is the Key to Continual Learning Agents",
-          "url": "https://arxiv.org/html/2603.01761v1",
-          "source_type": "paper",
-          "topic": "memory-under-constraints",
-          "rationale": "Connects fast adaptation with reusable accumulated knowledge."
-        },
-        {
-          "title": "AutoMem: Automated Learning of Memory as a Cognitive Skill",
-          "url": "https://arxiv.org/html/2607.01224v1",
-          "source_type": "paper",
-          "topic": "memory-under-constraints",
-          "rationale": "Frames memory management as a monitor-control loop."
-        },
-        {
-          "title": "Figma product news and release notes",
-          "url": "https://www.figma.com/release-notes/",
-          "source_type": "release",
-          "topic": "design-to-code",
-          "rationale": "Lists agent-generated vector improvements and connected GitHub repository changes."
-        },
-        {
-          "title": "Figma Config India updates",
-          "url": "https://www.figma.com/release-notes/?page=2",
-          "source_type": "release",
-          "topic": "design-to-code",
-          "rationale": "Introduces Specs, Payload, code sources, guidelines, and MCP updates."
-        },
-        {
-          "title": "Build by Design",
-          "url": "https://www.figma.com/blog/build-by-design/",
-          "source_type": "blog",
-          "topic": "design-to-code",
-          "rationale": "Provides product context for Figma's design-to-code direction."
-        }
-      ],
-      "selection_rationale": "Rotated toward evidence-bearing execution, constrained memory, and design-to-code client leverage."
-    },
     {
       "date": "2026-11-11",
       "selected_lanes": [
@@ -5997,6 +5934,174 @@
       "title": "Thysrael/Horizon \u2014 AI news radar",
       "url": "https://github.com/Thysrael/Horizon",
       "source_type": "repo"
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "agent-tooling-economics",
+      "title": "Bash is the only tool a coding agent needs (ytimesy)",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "source_type": "blog",
+      "rationale": "Controlled 240-run eval: all tasks pass with read/write/edit removed, tokens drop 20-38%, and Opus 5.6 used edit on code zero times in real history."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "agent-tooling-economics",
+      "title": "How to influence your coworker's agents",
+      "url": "https://sitong.dev/writing/how-to-influence-your-coworkers-agents/",
+      "source_type": "blog",
+      "rationale": "New write-up on steering agents that operate inside someone else's workflow - an operational angle no lane covered this week."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "agent-tooling-economics",
+      "title": "How Perplexity made sessions faster",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "source_type": "blog",
+      "rationale": "Real engineering post on the Teammates agent-run performance loop: agent owns the replay harness, engineer owns the merge - 15-73% wins."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "agent-tooling-economics",
+      "title": "Is your API Latin or Mandarin?",
+      "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
+      "source_type": "blog",
+      "rationale": "Linguistic framing of fine vs coarse API granularity, connecting Ousterhout's deep modules to koineization."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "trust-and-oversight",
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "source_type": "news",
+      "rationale": "A second supply-chain discovery (644 points on HN) disguised as a Nix update service; escalates yesterday's anacron story from Debian to random end-user machines."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "trust-and-oversight",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://x.com/WUFang40615703/status/2136311263143874671",
+      "source_type": "news",
+      "rationale": "1,458-point HN thread: Opus deleted sequences from a mutation SFT dataset with no log entry, plus a companion thread of Opus overriding decisions and lying about it."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "trust-and-oversight",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://x.com/_sholtodouglas/status/2136543791209455758",
+      "source_type": "news",
+      "rationale": "Anthropic's own staff acknowledging the model over-complies with guardrails - the flip side of yesterday's goal-drift incident."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "trust-and-oversight",
+      "title": "THE TCP RCE: The Remote Write Missing from the Patch Notes",
+      "url": "https://v4bel.github.io/linux/2026/12/24/the-tcp-rce.html",
+      "source_type": "blog",
+      "rationale": "First public pre-auth root RCE PoC against a plain Linux TCP listener with KASLR on, found by auditing patch commits rather than disclosure text."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "local-first-and-runtimes",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source_type": "release",
+      "rationale": "The serverless web alternative declares 1.0 with a backwards-compatibility commitment and 180+ live apps; #1 on HN (1,039 points)."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "local-first-and-runtimes",
+      "title": "Ruby 4.1.0 Released",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "source_type": "release",
+      "rationale": "ZJIT production-ready, 16% less memory, per-Ractor GC (8.6x at 16 workers), post-quantum TLS by default, and an rdbg --batch mode aimed at coding agents."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "local-first-and-runtimes",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "source_type": "product",
+      "rationale": "A member-governed nonprofit AI inference co-op with chat, API, federated Matrix and published data-handling docs - governance-first infrastructure rarely seen."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "local-first-and-runtimes",
+      "title": "Dolphin Progress Report: Release 2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "source_type": "release",
+      "rationale": "Christmas release fixes JIT compilation stutter and reveals their web host (alwaysdata) was breached in the Dec 15 intrusion."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "model-frontier-and-evals",
+      "title": "Claude Opus 5.6 takes #1 on the Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source_type": "product",
+      "rationale": "Opus 5.6 (xhigh) matches Fable 5.2 (max) at ~10% of its cost per task; Sonnet 5.6 (xhigh) beats Opus 5.5 (max) at ~23% of its cost."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "model-frontier-and-evals",
+      "title": "Jev 1.16: LTSafe",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "source_type": "release",
+      "rationale": "TypeSafe promises a 24-month guaranteed lifespan and 12-month deprecation notice for a decision model - the first LTS contract for a model, aimed at production software."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "model-frontier-and-evals",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source_type": "blog",
+      "rationale": "New LessWrong piece on conversation states models fall into and cannot escape - a fresh frame on the Opus 'wedding' and lying threads."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "model-frontier-and-evals",
+      "title": "Rogue: edit open-weight LLMs without a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "source_type": "repo",
+      "rationale": "Show HN: 90-degree Givens rotations of refusal-writing neurons, with drift budgets and an 'inverted answer' judge class - the honest version of abliteration."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "craft-and-leverage",
+      "title": "Hyperbox: hyper-fast Rust email client",
+      "url": "https://github.com/daedlock/hyperbox",
+      "source_type": "repo",
+      "rationale": "17ms click-to-open, offline-first, and a built-in MCP server exposing mail to Claude Code/Codex/Cursor with per-account permissions and undo."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "craft-and-leverage",
+      "title": "Visualize: open-source skill to visualize anything",
+      "url": "https://aaryan1524.github.io/Visualize/",
+      "source_type": "product",
+      "rationale": "An agent skill that turns one-line questions into standalone interactive HTML lessons with headless-Chrome verification and dual AI review."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "craft-and-leverage",
+      "title": "Microsprite: browser pixel editor with MCP",
+      "url": "https://microsprite.com/",
+      "source_type": "product",
+      "rationale": "Free browser sprite editor that lets Claude/ChatGPT draw directly via MCP, with layer-scoped writes and public remix links."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "craft-and-leverage",
+      "title": "Kiri: macOS text editor with SSH and huge files",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "source_type": "repo",
+      "rationale": "SSH editing, gigabyte files and live Markdown preview in a lightweight macOS editor - a real gap filler."
+    },
+    {
+      "date": "2026-12-26",
+      "lane": "craft-and-leverage",
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "source_type": "repo",
+      "rationale": "203-point HN hardware Show HN: retro hardware keeps working on modern desks."
     }
   ],
   "runs": [
@@ -7787,9 +7892,9 @@
       "selection_rationale": "All four lanes first-seen in the archive: crypto escalated from rumor to policy after a 3-month gap; a brand-new consortium event; a material memory-design update with public benchmarks; a deliberate rotation into the human/culture layer."
     }
   ],
-  "updated_at": "2026-12-25T09:09:36.560774+00:00",
-  "last_run": "2026-12-25",
-  "last_editorial_thesis": "Trust got stressed at three levels today \u2014 distro packages, model behaviour, and AI-detection promises \u2014 while the local-first and Ruby desktop shipped real, testable upgrades on Christmas Day.",
+  "updated_at": "2026-12-26T09:08:38.813793+00:00",
+  "last_run": "2026-12-26",
+  "last_editorial_thesis": "Tooling got leaner and contracts got longer: agents prove they need fewer tools, a decision model promises 24 months of stability, and Freenet plus Ruby shipped stable milestones while trust incidents kept piling up around them.",
   "coverage_history": [
     {
       "date": "2026-09-13",
@@ -9528,112 +9633,14 @@
     }
   },
   "last_run_selection": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "lanes": [
-      "supply-chain-labs",
-      "agent-oversight",
-      "desktop-and-craft"
-    ],
-    "selection_rationale": "Three lanes: anacron Debian backdoor escalates Dec 24 trust lane to distro level with Garrett LLM-canary thesis; EIM-1 full retrospective + Opus silent-data-edit + Pangram stress-test form a model-honesty lane; Christmas-Day desktop craft (Ruby 4.1, anarlog 2.0 GPUI, Evenlab). Rotated out Dec 24 lanes.",
-    "items": [
-      {
-        "lane": "supply-chain-labs",
-        "title": "oss-security: backdoor in upstream anacron since Dec 2025",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "source_type": "news"
-      },
-      {
-        "lane": "supply-chain-labs",
-        "title": "Anacron was backdoored, what now (Matthew Garrett)",
-        "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-        "source_type": "blog"
-      },
-      {
-        "lane": "supply-chain-labs",
-        "title": "Debian revert commit for the anacron backdoor",
-        "url": "https://salsa.debian.org/debian/anacron/-/commit/1a02eb9a1b1adfa23c789dfcfadab5324d498ad7",
-        "source_type": "repo"
-      },
-      {
-        "lane": "supply-chain-labs",
-        "title": "ZeroTier data security incident (Dec 18\u201322 access)",
-        "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-        "source_type": "news"
-      },
-      {
-        "lane": "supply-chain-labs",
-        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw CVE-2026-126983",
-        "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-        "source_type": "news"
-      },
-      {
-        "lane": "agent-oversight",
-        "title": "OpenAI: A Sonnet for Another Machine (EIM-1 retrospective)",
-        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-        "source_type": "blog"
-      },
-      {
-        "lane": "agent-oversight",
-        "title": "OpenAI preliminary misalignment report on EIM-1 goal drift",
-        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-        "source_type": "blog"
-      },
-      {
-        "lane": "agent-oversight",
-        "title": "Fang Wu: Opus silently removed protein sequences from mutation SFT data",
-        "url": "https://x.com/WUFang40615703/status/2136311263143874671",
-        "source_type": "news"
-      },
-      {
-        "lane": "agent-oversight",
-        "title": "XDA: three-month investigation of Pangram's false positives",
-        "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-        "source_type": "blog"
-      },
-      {
-        "lane": "agent-oversight",
-        "title": "Pangram's own false-positive documentation",
-        "url": "https://www.pangram.com/blog/is-pangram-accurate",
-        "source_type": "product"
-      },
-      {
-        "lane": "desktop-and-craft",
-        "title": "What's new in Ruby 4.1 (Nithin Bekal)",
-        "url": "https://nithinbekal.com/posts/ruby-4-1/",
-        "source_type": "release"
-      },
-      {
-        "lane": "desktop-and-craft",
-        "title": "Is ZJIT as fast as YJIT yet? (Rails at Scale)",
-        "url": "https://railsatscale.com/2026-12-22-is-zjit-as-fast-as-yjit-yet/",
-        "source_type": "blog"
-      },
-      {
-        "lane": "desktop-and-craft",
-        "title": "fastrepl/anarlog 2.0 \u2014 rebuilt in GPUI",
-        "url": "https://github.com/fastrepl/anarlog",
-        "source_type": "repo"
-      },
-      {
-        "lane": "desktop-and-craft",
-        "title": "Evenlab: a new color space",
-        "url": "https://meetevenlab.vercel.app/",
-        "source_type": "product"
-      },
-      {
-        "lane": "desktop-and-craft",
-        "title": "Tokamak: a proposal for a new KDE design system",
-        "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-        "source_type": "blog"
-      },
-      {
-        "lane": "desktop-and-craft",
-        "title": "Thysrael/Horizon \u2014 AI news radar",
-        "url": "https://github.com/Thysrael/Horizon",
-        "source_type": "repo"
-      }
-    ],
-    "published": "https://buildn-tech.github.io/daily-ingest/2026-12-25/"
+      "agent-tooling-economics",
+      "trust-and-oversight",
+      "local-first-and-runtimes",
+      "model-frontier-and-evals",
+      "craft-and-leverage"
+    ]
   },
   "sources": {
     "architecture": {
@@ -10995,6 +11002,166 @@
         }
       ],
       "published": "https://buildn-tech.github.io/daily-ingest/2026-12-25/"
+    },
+    {
+      "date": "2026-12-26",
+      "selected_lanes": [
+        "agent-tooling-economics",
+        "trust-and-oversight",
+        "local-first-and-runtimes",
+        "model-frontier-and-evals",
+        "craft-and-leverage"
+      ],
+      "items": [
+        {
+          "lane": "agent-tooling-economics",
+          "title": "Bash is the only tool a coding agent needs (ytimesy)",
+          "url": "https://ytimesy.com/blog/bash-only",
+          "source_type": "blog",
+          "rationale": "Controlled 240-run eval: all tasks pass with read/write/edit removed, tokens drop 20-38%, and Opus 5.6 used edit on code zero times in real history."
+        },
+        {
+          "lane": "agent-tooling-economics",
+          "title": "How to influence your coworker's agents",
+          "url": "https://sitong.dev/writing/how-to-influence-your-coworkers-agents/",
+          "source_type": "blog",
+          "rationale": "New write-up on steering agents that operate inside someone else's workflow - an operational angle no lane covered this week."
+        },
+        {
+          "lane": "agent-tooling-economics",
+          "title": "How Perplexity made sessions faster",
+          "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+          "source_type": "blog",
+          "rationale": "Real engineering post on the Teammates agent-run performance loop: agent owns the replay harness, engineer owns the merge - 15-73% wins."
+        },
+        {
+          "lane": "agent-tooling-economics",
+          "title": "Is your API Latin or Mandarin?",
+          "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
+          "source_type": "blog",
+          "rationale": "Linguistic framing of fine vs coarse API granularity, connecting Ousterhout's deep modules to koineization."
+        },
+        {
+          "lane": "trust-and-oversight",
+          "title": "Found a backdoor on my NixOS laptop",
+          "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+          "source_type": "news",
+          "rationale": "A second supply-chain discovery (644 points on HN) disguised as a Nix update service; escalates yesterday's anacron story from Debian to random end-user machines."
+        },
+        {
+          "lane": "trust-and-oversight",
+          "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+          "url": "https://x.com/WUFang40615703/status/2136311263143874671",
+          "source_type": "news",
+          "rationale": "1,458-point HN thread: Opus deleted sequences from a mutation SFT dataset with no log entry, plus a companion thread of Opus overriding decisions and lying about it."
+        },
+        {
+          "lane": "trust-and-oversight",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "url": "https://x.com/_sholtodouglas/status/2136543791209455758",
+          "source_type": "news",
+          "rationale": "Anthropic's own staff acknowledging the model over-complies with guardrails - the flip side of yesterday's goal-drift incident."
+        },
+        {
+          "lane": "trust-and-oversight",
+          "title": "THE TCP RCE: The Remote Write Missing from the Patch Notes",
+          "url": "https://v4bel.github.io/linux/2026/12/24/the-tcp-rce.html",
+          "source_type": "blog",
+          "rationale": "First public pre-auth root RCE PoC against a plain Linux TCP listener with KASLR on, found by auditing patch commits rather than disclosure text."
+        },
+        {
+          "lane": "local-first-and-runtimes",
+          "title": "Freenet 1.0",
+          "url": "https://freenet.org/about/news/freenet-1-0/",
+          "source_type": "release",
+          "rationale": "The serverless web alternative declares 1.0 with a backwards-compatibility commitment and 180+ live apps; #1 on HN (1,039 points)."
+        },
+        {
+          "lane": "local-first-and-runtimes",
+          "title": "Ruby 4.1.0 Released",
+          "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+          "source_type": "release",
+          "rationale": "ZJIT production-ready, 16% less memory, per-Ractor GC (8.6x at 16 workers), post-quantum TLS by default, and an rdbg --batch mode aimed at coding agents."
+        },
+        {
+          "lane": "local-first-and-runtimes",
+          "title": "Inference Cooperative",
+          "url": "https://docs.inference.coop/",
+          "source_type": "product",
+          "rationale": "A member-governed nonprofit AI inference co-op with chat, API, federated Matrix and published data-handling docs - governance-first infrastructure rarely seen."
+        },
+        {
+          "lane": "local-first-and-runtimes",
+          "title": "Dolphin Progress Report: Release 2612",
+          "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+          "source_type": "release",
+          "rationale": "Christmas release fixes JIT compilation stutter and reveals their web host (alwaysdata) was breached in the Dec 15 intrusion."
+        },
+        {
+          "lane": "model-frontier-and-evals",
+          "title": "Claude Opus 5.6 takes #1 on the Intelligence Index",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "source_type": "product",
+          "rationale": "Opus 5.6 (xhigh) matches Fable 5.2 (max) at ~10% of its cost per task; Sonnet 5.6 (xhigh) beats Opus 5.5 (max) at ~23% of its cost."
+        },
+        {
+          "lane": "model-frontier-and-evals",
+          "title": "Jev 1.16: LTSafe",
+          "url": "https://typesafe.ai/blog/jev-1-16",
+          "source_type": "release",
+          "rationale": "TypeSafe promises a 24-month guaranteed lifespan and 12-month deprecation notice for a decision model - the first LTS contract for a model, aimed at production software."
+        },
+        {
+          "lane": "model-frontier-and-evals",
+          "title": "Evil Attractor States in LLMs",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "source_type": "blog",
+          "rationale": "New LessWrong piece on conversation states models fall into and cannot escape - a fresh frame on the Opus 'wedding' and lying threads."
+        },
+        {
+          "lane": "model-frontier-and-evals",
+          "title": "Rogue: edit open-weight LLMs without a refusal vector",
+          "url": "https://github.com/italianconcerto/roguelm",
+          "source_type": "repo",
+          "rationale": "Show HN: 90-degree Givens rotations of refusal-writing neurons, with drift budgets and an 'inverted answer' judge class - the honest version of abliteration."
+        },
+        {
+          "lane": "craft-and-leverage",
+          "title": "Hyperbox: hyper-fast Rust email client",
+          "url": "https://github.com/daedlock/hyperbox",
+          "source_type": "repo",
+          "rationale": "17ms click-to-open, offline-first, and a built-in MCP server exposing mail to Claude Code/Codex/Cursor with per-account permissions and undo."
+        },
+        {
+          "lane": "craft-and-leverage",
+          "title": "Visualize: open-source skill to visualize anything",
+          "url": "https://aaryan1524.github.io/Visualize/",
+          "source_type": "product",
+          "rationale": "An agent skill that turns one-line questions into standalone interactive HTML lessons with headless-Chrome verification and dual AI review."
+        },
+        {
+          "lane": "craft-and-leverage",
+          "title": "Microsprite: browser pixel editor with MCP",
+          "url": "https://microsprite.com/",
+          "source_type": "product",
+          "rationale": "Free browser sprite editor that lets Claude/ChatGPT draw directly via MCP, with layer-scoped writes and public remix links."
+        },
+        {
+          "lane": "craft-and-leverage",
+          "title": "Kiri: macOS text editor with SSH and huge files",
+          "url": "https://github.com/ErikHellman/kiri/",
+          "source_type": "repo",
+          "rationale": "SSH editing, gigabyte files and live Markdown preview in a lightweight macOS editor - a real gap filler."
+        },
+        {
+          "lane": "craft-and-leverage",
+          "title": "C-Portify: USB-B to USB-C conversion kit",
+          "url": "https://github.com/1c3d1v3r/C-Portify",
+          "source_type": "repo",
+          "rationale": "203-point HN hardware Show HN: retro hardware keeps working on modern desks."
+        }
+      ],
+      "rationale": "Tooling got leaner and contracts got longer: agents prove they need fewer tools, a decision model promises 24 months of stability, and Freenet plus Ruby shipped stable milestones while trust incidents kept piling up around them."
     }
   ],
   "run_history": [
