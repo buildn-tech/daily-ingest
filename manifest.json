@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-26T09:05:57.337035+00:00",
+  "updated_at": "2026-12-27T09:07:06.296867+00:00",
   "days": [
+    {
+      "date": "2026-12-27",
+      "path": "2026-12-27",
+      "reports": [
+        {
+          "lane": "local-model-economics",
+          "title": "Local Model Economics",
+          "url": "2026-12-27/local-model-economics.html"
+        },
+        {
+          "lane": "test-verification-craft",
+          "title": "Test + Verification Craft",
+          "url": "2026-12-27/test-verification-craft.html"
+        },
+        {
+          "lane": "build-systems-speed",
+          "title": "Build Systems + Speed",
+          "url": "2026-12-27/build-systems-speed.html"
+        },
+        {
+          "lane": "knowledge-work-pkm",
+          "title": "Knowledge Work + Memory",
+          "url": "2026-12-27/knowledge-work-pkm.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "path": "2026-12-26",

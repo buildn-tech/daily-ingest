@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Daily Ingest Overview — 2026-12-27</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --brand: #01dc82; --deep: #033330; --lime: #cfe66a; --red: #b3261e; --amber: #9a6700;
+  --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --bg: #fafaf9; --card: #ffffff;
+  --serif: "Newsreader", Georgia, serif;
+  --sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; }
+main { max-width: 64rem; margin: 0 auto; padding: 3rem 1.5rem; }
+h1 { font-family: var(--serif); color: var(--deep); font-size: 2rem; font-weight: 600; margin: 0; }
+h2 { font-family: var(--serif); color: var(--deep); font-size: 1.35rem; font-weight: 600; margin: 0 0 .5rem; }
+h3 { font-family: var(--serif); color: var(--deep); font-size: 1.05rem; font-weight: 600; margin: 0 0 .35rem; }
+a { color: var(--brand); }
+.wordmark { display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--deep); letter-spacing: -0.01em; }
+header { display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2.5rem; }
+section { display: flex; flex-direction: column; gap: 2rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 1.5rem; }
+.badges { display: flex; flex-wrap: wrap; gap: .5rem; margin: .25rem 0 1rem; }
+.badge { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;
+         padding: .15rem .5rem; border-radius: .35rem; background: #f1f5f9; color: var(--muted); }
+.badge.good { background: #dcfce7; color: #166534; }
+.badge.warn { background: #fef3c7; color: var(--amber); }
+.badge.spec { background: #e2e8f0; color: #334155; }
+.facts { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .8rem; color: var(--muted);
+         margin: 0 0 1rem; padding: 0; list-style: none; }
+.facts li { padding: .1rem 0; }
+.diagram { border: 1px solid var(--line); border-radius: .5rem; background: #fff; padding: 1rem; margin: 1rem 0; }
+.diagram svg { display: block; max-width: 100%; height: auto; }
+.label { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; fill: var(--muted); color: var(--muted); }
+.wins { margin: .5rem 0 0; padding-left: 1.1rem; }
+.wins li { margin: .15rem 0; }
+.callout { border-left: 3px solid var(--amber); background: #fffbeb; color: #713f12;
+           padding: .6rem .9rem; border-radius: .25rem; font-size: .9rem; }
+.hl { background: color-mix(in srgb, var(--lime) 60%, transparent); padding: 0 .15em; }
+.seam { stroke-dasharray: 4 4; } .accent { stroke: var(--red); }
+.exec { font-size: 1rem; color: var(--muted); max-width: 46rem; }
+table.matrix { width: 100%; border-collapse: collapse; font-size: .85rem; margin-top: 1rem; }
+table.matrix th, table.matrix td { border: 1px solid var(--line); padding: .45rem .6rem; text-align: left; vertical-align: top; }
+table.matrix th { background: #f8fafc; color: var(--deep); font-weight: 600; }
+.meta { color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="wordmark"><svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22"><path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/><path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/><path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/></svg><span>Buildn</span></div>
+  
+  <h1>Daily Ingest Dossier — Overview</h1>
+  <p class="meta">2026-12-27 · adaptive daily ingest · <a href="index.html">all lanes</a></p>
+<section>
+<div class="card">
+<h2>Executive readout</h2>
+<p class="exec">Today's dossier selects four lanes from the December 25–27 front page, deliberately rotating away from yesterday's trust/tooling emphasis. The thesis: <span class="hl">capability is arriving locally faster than the average gap suggests, and the bottleneck is verification</span> — of models (Epoch's data), of tests (Parrot/Stryker), of builds (FTLC/Skymetal), and of knowledge bases (Obsidian's survey). Every lane ships something installable this week.</p>
+</div>
+<div class="card"><h2>Lane selection rationale</h2><ul class="wins">
+<li>Local Model Economics — the weekend's biggest story (1,008 HN points); material update to yesterday's model lane with hard lag numbers.</li>
+<li>Test + Verification Craft — fills the verification-tooling gap untouched this week; three fresh items.</li>
+<li>Build Systems + Speed — Skymetal and FTLC are the two most-discussed engineering threads of Dec 25–26.</li>
+<li>Knowledge Work + Memory — learning/knowledge lane last ran mid-December; Obsidian's survey is the strongest data point since.</li>
+</ul></div>
+<div class="card"><h2>All-lanes top 3</h2><ul class="wins">
+<li><strong>Epoch's laptop-model data</strong> — coding gap of small open models is only 5–7 months; route local models as the worker tier now. (Local Model Economics)</li>
+<li><strong>Parrot</strong> — diff-scoped mutation testing that exposes hollow agent-written tests; drop it into the PR review gate. (Test + Verification Craft)</li>
+<li><strong>Obsidian survey</strong> — 1 in 5 vaults is already agent memory; plain Markdown files beat plugins as the agent-knowledge substrate. (Knowledge Work)</li>
+</ul></div>
+<section><a class="card" href="daily-ingest-local-model-economics-20261227.html"><h2>Local Model Economics</h2><p class="exec">Frontier capability now fits a 48GB laptop; the 11-month gap hides a 5–7 month coding gap.</p></a><a class="card" href="daily-ingest-test-verification-craft-20261227.html"><h2>Test + Verification Craft</h2><p class="exec">Mutation testing scoped to the diff, and the build loop deleted — verify the verifiers.</p></a><a class="card" href="daily-ingest-build-systems-speed-20261227.html"><h2>Build Systems + Speed</h2><p class="exec">Skymetal ports Bazel to Rust incrementally; FTLC claims 405x faster C/C++ builds.</p></a><a class="card" href="daily-ingest-knowledge-work-pkm-20261227.html"><h2>Knowledge Work + Memory</h2><p class="exec">Obsidian survey: 1 in 5 vaults is agent memory; collaboration is the 2027 gap.</p></a></section>
+</section>
+</header>
+
+  <h1>Daily Ingest Dossier — Overview</h1>
+  <p class="meta">2026-12-27 · adaptive daily ingest · <a href="index.html">all lanes</a></p>
+<section>
+<div class="card">
+<h2>Executive readout</h2>
+<p class="exec">Today's dossier selects four lanes from the December 25–27 front page, deliberately rotating away from yesterday's trust/tooling emphasis. The thesis: <span class="hl">capability is arriving locally faster than the average gap suggests, and the bottleneck is verification</span> — of models (Epoch's data), of tests (Parrot/Stryker), of builds (FTLC/Skymetal), and of knowledge bases (Obsidian's survey). Every lane ships something installable this week.</p>
+</div>
+<div class="card"><h2>Lane selection rationale</h2><ul class="wins">
+<li>Local Model Economics — the weekend's biggest story (1,008 HN points); material update to yesterday's model lane with hard lag numbers.</li>
+<li>Test + Verification Craft — fills the verification-tooling gap untouched this week; three fresh items.</li>
+<li>Build Systems + Speed — Skymetal and FTLC are the two most-discussed engineering threads of Dec 25–26.</li>
+<li>Knowledge Work + Memory — learning/knowledge lane last ran mid-December; Obsidian's survey is the strongest data point since.</li>
+</ul></div>
+<div class="card"><h2>All-lanes top 3</h2><ul class="wins">
+<li><strong>Epoch's laptop-model data</strong> — coding gap of small open models is only 5–7 months; route local models as the worker tier now. (Local Model Economics)</li>
+<li><strong>Parrot</strong> — diff-scoped mutation testing that exposes hollow agent-written tests; drop it into the PR review gate. (Test + Verification Craft)</li>
+<li><strong>Obsidian survey</strong> — 1 in 5 vaults is already agent memory; plain Markdown files beat plugins as the agent-knowledge substrate. (Knowledge Work)</li>
+</ul></div>
+<section><a class="card" href="daily-ingest-local-model-economics-20261227.html"><h2>Local Model Economics</h2><p class="exec">Frontier capability now fits a 48GB laptop; the 11-month gap hides a 5–7 month coding gap.</p></a><a class="card" href="daily-ingest-test-verification-craft-20261227.html"><h2>Test + Verification Craft</h2><p class="exec">Mutation testing scoped to the diff, and the build loop deleted — verify the verifiers.</p></a><a class="card" href="daily-ingest-build-systems-speed-20261227.html"><h2>Build Systems + Speed</h2><p class="exec">Skymetal ports Bazel to Rust incrementally; FTLC claims 405x faster C/C++ builds.</p></a><a class="card" href="daily-ingest-knowledge-work-pkm-20261227.html"><h2>Knowledge Work + Memory</h2><p class="exec">Obsidian survey: 1 in 5 vaults is agent memory; collaboration is the 2027 gap.</p></a></section>
+</section>
+</main>
+</body>
+</html>

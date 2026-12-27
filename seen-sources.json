@@ -1,6 +1,91 @@
 {
-  "updated_at": "2026-12-26T09:05:57.337035+00:00",
+  "updated_at": "2026-12-27T09:07:06.296867+00:00",
   "sources": {
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+    },
+    "https://github.com/RavenscarAI/WholeChip": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "WholeChip - Swift Metal 4.1 FP8 training (2.1-2.4x MLX)"
+    },
+    "https://github.com/blaneart/chatporteur": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "Mistral 5 Nano (58tok/s) and Flash (8.7 tok/s) on a 48 GB Mac"
+    },
+    "https://github.com/boristsr/buncha.ai": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "Buncha.ai - AI Router Built for Self-Hosted AI"
+    },
+    "https://github.com/ghassan-gaidi/parrot": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "Parrot - Find tests that pass without testing anything"
+    },
+    "https://stryker-mutator.io/docs": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "Stryker - What is mutation testing?"
+    },
+    "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?"
+    },
+    "https://rysana.com/ftlc/agents": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "FTLC for coding agents"
+    },
+    "https://github.com/bazelbuild/bazel/issues/32824": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust"
+    },
+    "https://rysana.com/ftlc": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "C/C++: Faster Than Light Compiler"
+    },
+    "https://github.com/addisonhuddy/kite": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "Kite - Single-binary Zig Kafka CLI"
+    },
+    "https://github.com/kanutocd/pipelane-tools": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "Parallel grep, cat and stats for rotated gzip and plain logs"
+    },
+    "https://obsidian.md/2026": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "State of Obsidian 2026"
+    },
+    "https://obsidian.md/roadmap": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "Obsidian CLI + Headless Sync (2026 additions)"
+    },
+    "https://apps.apple.com/at/app/atlas-library/id6849308820": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "Atlas: on-device Wikipedia and on-device AI"
+    },
+    "https://github.com/jillesvangurp/local-rag": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "Local RAG - self-hosted RSS reader with local LLM and MCP"
+    },
+    "https://write.aroice.in/": {
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "title": "Graphite - Markdown app that dims all but the sentence you're on"
+    },
     "https://ytimesy.com/blog/bash-only": {
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",

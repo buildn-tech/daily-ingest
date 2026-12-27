@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T09:06:54.817039+00:00",
+  "editorial_thesis": "Capability went local and verification became the bottleneck: Epoch quantified the 11-month laptop-model gap (5-7 months for coding), mutation testing scoped to the diff attacked hollow agent tests, Bazel began an incremental Rust port, and Obsidian's survey showed one in five vaults already serving as agent memory.",
+  "topic_groups": [
+    {
+      "slug": "local-model-economics",
+      "title": "Local Model Economics",
+      "selection_rationale": "Epoch's 1,008-point data insight is the weekend's biggest story and a material update to yesterday's model lane: hard lag numbers (11.2 months overall, 5-7 for coding) instead of vibes.",
+      "sources": [
+        {
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source_type": "paper",
+          "published_or_updated": "2026-12-26",
+          "why_selected": "First quantified trend fit of the under-40B open-model gap, verified by running real coding-agent tasks on a 48GB MacBook Pro.",
+          "usefulness": "Replaces every hand-wavy 'open models are a year behind' claim with 11.2 months overall and 5-7 months on agentic coding."
+        },
+        {
+          "title": "WholeChip - Swift Metal 4.1 FP8 training (2.1-2.4x MLX)",
+          "url": "https://github.com/RavenscarAI/WholeChip",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-26",
+          "why_selected": "Makes local fine-tuning a plausible first-class Apple-Silicon workload.",
+          "usefulness": "2.1-2.4x MLX training throughput; pairs with the QAT quantization findings."
+        },
+        {
+          "title": "Mistral 5 Nano (58tok/s) and Flash (8.7 tok/s) on a 48 GB Mac",
+          "url": "https://github.com/blaneart/chatporteur",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-25",
+          "why_selected": "Concrete two-speed local tier benchmark: interactive Nano vs unattended Flash.",
+          "usefulness": "A starting point for routing local worker tiers."
+        },
+        {
+          "title": "Buncha.ai - AI Router Built for Self-Hosted AI",
+          "url": "https://github.com/boristsr/buncha.ai",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-26",
+          "why_selected": "Routing as infrastructure for local models, in the same week the local tier's economics were quantified.",
+          "usefulness": "Early but matches the Buildn gateway/routing design."
+        }
+      ]
+    },
+    {
+      "slug": "test-verification-craft",
+      "title": "Test + Verification Craft",
+      "selection_rationale": "Fills the verification-tooling gap untouched all week; three fresh front-page items converge on 'did the check check anything'.",
+      "sources": [
+        {
+          "title": "Parrot - Find tests that pass without testing anything",
+          "url": "https://github.com/ghassan-gaidi/parrot",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-27",
+          "why_selected": "Diff-scoped AST linting and mutation testing for hollow/circular tests, on the front page the morning it matters.",
+          "usefulness": "Drop into the agent PR review gate: no merge without mutation-tested diffs."
+        },
+        {
+          "title": "Stryker - What is mutation testing?",
+          "url": "https://stryker-mutator.io/docs/",
+          "source_type": "docs",
+          "published_or_updated": "2026-12-27",
+          "why_selected": "The citable plain-language explainer, resurfaced on the front page.",
+          "usefulness": "Client-facing citation for why 100% passing coverage is not evidence."
+        },
+        {
+          "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+          "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-26",
+          "why_selected": "161-point open question on whether small models now handle memory-bug review.",
+          "usefulness": "If true, local security review replaces a frontier-model step."
+        },
+        {
+          "title": "FTLC for coding agents",
+          "url": "https://rysana.com/ftlc/agents",
+          "source_type": "product",
+          "published_or_updated": "2026-12-26",
+          "why_selected": "Attacks the other half of agent iteration time: waiting on builds.",
+          "usefulness": "Claims ms-scale edit-build-test loops for C/C++; verify before adopting."
+        }
+      ]
+    },
+    {
+      "slug": "build-systems-speed",
+      "title": "Build Systems + Speed",
+      "selection_rationale": "The two most-discussed engineering threads of Dec 25-26 (Skymetal, FTLC) plus shell-native ops tools; pipeline removal over pipeline tuning.",
+      "sources": [
+        {
+          "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+          "url": "https://github.com/bazelbuild/bazel/issues/32824",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-25",
+          "why_selected": "186-point public thread documenting an incremental language-by-language port of a decade-old build system.",
+          "usefulness": "Template for any large rewrite: merge continuously, never big-bang."
+        },
+        {
+          "title": "C/C++: Faster Than Light Compiler",
+          "url": "https://rysana.com/ftlc",
+          "source_type": "product",
+          "published_or_updated": "2026-12-26",
+          "why_selected": "158 points, 135 skeptical comments: claims 405x faster builds by deleting the compile pipeline.",
+          "usefulness": "If reproduced, agent C/C++ iteration collapses from minutes to milliseconds."
+        },
+        {
+          "title": "Kite - Single-binary Zig Kafka CLI",
+          "url": "https://github.com/addisonhuddy/kite",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-26",
+          "why_selected": "Kafka ops without the JVM, built for shell pipelines and AI agents.",
+          "usefulness": "Agent-callable ops tool, one binary."
+        },
+        {
+          "title": "Parallel grep, cat and stats for rotated gzip and plain logs",
+          "url": "https://github.com/kanutocd/pipelane-tools",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-26",
+          "why_selected": "Direct replacement for shell log-triage spaghetti.",
+          "usefulness": "Immediate server-hygiene agent value."
+        }
+      ]
+    },
+    {
+      "slug": "knowledge-work-pkm",
+      "title": "Knowledge Work + Memory",
+      "selection_rationale": "Learning/knowledge lane untouched since mid-December; Obsidian's 3,785-person survey is the strongest data point since and directly relevant to agent-memory design.",
+      "sources": [
+        {
+          "title": "State of Obsidian 2026",
+          "url": "https://obsidian.md/2026/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-26",
+          "why_selected": "119-point survey: 1 in 5 vaults used for agent memory/LLM wikis; 90% prize local files; AI satisfaction far below the app's 97%.",
+          "usefulness": "Validates plain-Markdown-files as the agent knowledge substrate; collaboration lands 2027."
+        },
+        {
+          "title": "Obsidian CLI + Headless Sync (2026 additions)",
+          "url": "https://obsidian.md/roadmap",
+          "source_type": "product",
+          "published_or_updated": "2026-12-26",
+          "why_selected": "Makes vaults scriptable for agents without UI automation.",
+          "usefulness": "Programmatic read/write access to agent memory."
+        },
+        {
+          "title": "Atlas: on-device Wikipedia and on-device AI",
+          "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+          "source_type": "product",
+          "published_or_updated": "2026-12-25",
+          "why_selected": "Offline knowledge fallback in one iOS app.",
+          "usefulness": "No-network demos and privacy-sensitive client setups."
+        },
+        {
+          "title": "Local RAG - self-hosted RSS reader with local LLM and MCP",
+          "url": "https://github.com/jillesvangurp/local-rag",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-25",
+          "why_selected": "Private retrieval over your own feeds, MCP-callable.",
+          "usefulness": "Self-hosted agent retrieval without cloud tokens."
+        },
+        {
+          "title": "Graphite - Markdown app that dims all but the sentence you're on",
+          "url": "https://write.aroice.in/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-26",
+          "why_selected": "Small focus affordance for long document writing.",
+          "usefulness": "Useful for PRD and report prose sessions."
+        }
+      ]
+    }
+  ]
+}
