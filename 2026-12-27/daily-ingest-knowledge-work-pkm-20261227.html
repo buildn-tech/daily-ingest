@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Daily Ingest — Knowledge Work + Memory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --brand: #01dc82; --deep: #033330; --lime: #cfe66a; --red: #b3261e; --amber: #9a6700;
+  --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --bg: #fafaf9; --card: #ffffff;
+  --serif: "Newsreader", Georgia, serif;
+  --sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; }
+main { max-width: 64rem; margin: 0 auto; padding: 3rem 1.5rem; }
+h1 { font-family: var(--serif); color: var(--deep); font-size: 2rem; font-weight: 600; margin: 0; }
+h2 { font-family: var(--serif); color: var(--deep); font-size: 1.35rem; font-weight: 600; margin: 0 0 .5rem; }
+h3 { font-family: var(--serif); color: var(--deep); font-size: 1.05rem; font-weight: 600; margin: 0 0 .35rem; }
+a { color: var(--brand); }
+.wordmark { display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--deep); letter-spacing: -0.01em; }
+header { display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2.5rem; }
+section { display: flex; flex-direction: column; gap: 2rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 1.5rem; }
+.badges { display: flex; flex-wrap: wrap; gap: .5rem; margin: .25rem 0 1rem; }
+.badge { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;
+         padding: .15rem .5rem; border-radius: .35rem; background: #f1f5f9; color: var(--muted); }
+.badge.good { background: #dcfce7; color: #166534; }
+.badge.warn { background: #fef3c7; color: var(--amber); }
+.badge.spec { background: #e2e8f0; color: #334155; }
+.facts { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .8rem; color: var(--muted);
+         margin: 0 0 1rem; padding: 0; list-style: none; }
+.facts li { padding: .1rem 0; }
+.diagram { border: 1px solid var(--line); border-radius: .5rem; background: #fff; padding: 1rem; margin: 1rem 0; }
+.diagram svg { display: block; max-width: 100%; height: auto; }
+.label { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; fill: var(--muted); color: var(--muted); }
+.wins { margin: .5rem 0 0; padding-left: 1.1rem; }
+.wins li { margin: .15rem 0; }
+.callout { border-left: 3px solid var(--amber); background: #fffbeb; color: #713f12;
+           padding: .6rem .9rem; border-radius: .25rem; font-size: .9rem; }
+.hl { background: color-mix(in srgb, var(--lime) 60%, transparent); padding: 0 .15em; }
+.seam { stroke-dasharray: 4 4; } .accent { stroke: var(--red); }
+.exec { font-size: 1rem; color: var(--muted); max-width: 46rem; }
+table.matrix { width: 100%; border-collapse: collapse; font-size: .85rem; margin-top: 1rem; }
+table.matrix th, table.matrix td { border: 1px solid var(--line); padding: .45rem .6rem; text-align: left; vertical-align: top; }
+table.matrix th { background: #f8fafc; color: var(--deep); font-weight: 600; }
+.meta { color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="wordmark"><svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22"><path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/><path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/><path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/></svg><span>Buildn</span></div>
+  
+  <h1>Daily Ingest Dossier — Knowledge Work + Memory</h1>
+  <p class="meta">2026-12-27 · adaptive daily ingest · <a href="index.html">all lanes</a></p>
+<section>
+<div class="card">
+<h2>Executive readout</h2>
+<p class="exec">Knowledge work earned its lane back with hard numbers: Obsidian's 3,785-person survey shows one in five vaults already serves as agent memory, with external agents pointed at plain Markdown files rather than plugins — and satisfaction with AI features dramatically lower than with the app itself. The 2027 collaboration roadmap is the gap Buildn OS's task-and-governance model is already positioned for. Around it: offline knowledge (Atlas), self-hosted retrieval (Local RAG), and focus (Graphite).</p>
+</div>
+<article class="card"><h2>Signal map</h2>
+<div class="diagram"><svg viewBox="0 0 640 190" role="img" aria-label="Obsidian survey: agent memory is one in five vaults">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+<rect x="10" y="20" width="190" height="50" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="105" y="41" text-anchor="middle" class="label">3,785 respondents</text>
+<text x="105" y="57" text-anchor="middle" class="label">272,344 data points</text>
+<rect x="10" y="90" width="190" height="50" rx="6" fill="#fff" stroke="#01dc82"/>
+<text x="105" y="111" text-anchor="middle" class="label">1 in 5: agent memory</text>
+<text x="105" y="127" text-anchor="middle" class="label">or LLM wikis</text>
+<line x1="200" y1="115" x2="290" y2="115" stroke="#94a3b8" marker-end="url(#a)"/>
+<rect x="290" y="90" width="160" height="50" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="370" y="111" text-anchor="middle" class="label">2 in 5 use AI</text>
+<text x="370" y="127" text-anchor="middle" class="label">most point Claude Code at files</text>
+<line x1="450" y1="115" x2="540" y2="115" stroke="#94a3b8" marker-end="url(#a)"/>
+<rect x="540" y="90" width="90" height="50" rx="6" fill="#fff" stroke="var(--amber)"/>
+<text x="585" y="111" text-anchor="middle" class="label">AI satisfaction</text>
+<text x="585" y="127" text-anchor="middle" class="label">way below 97%</text>
+<text x="320" y="170" text-anchor="middle" class="label">2027 roadmap: collaboration — the gap Buildn OS already designs for</text>
+</svg></div></article>
+<article class="card"><h2>State of Obsidian 2026</h2>
+<div class="badges"><span class="badge dataset">good</span><span class="badge signal">good</span></div>
+<ul class="facts"><li>url: https://obsidian.md/2026/</li><li>3,785 respondents · 272,344 data points · 119 HN points</li></ul>
+<p><strong>Problem.</strong> Is 'local Markdown files as the agent's knowledge substrate' a niche or the mainstream?</p>
+<p><strong>Solution.</strong> The survey answers it: 90% value local files and offline use most; 1 in 5 uses the vault for agent memory or LLM wikis; most AI users point external agents (Claude Code, Codex) at the files rather than using plugins. And AI satisfaction (~1/3) trails the app's 97% by a mile.</p>
+<ul class='wins'><li>Local files = the interface</li><li>Bases adopted as fast as Tags</li><li>Publishing beats collaboration today</li><li>Collaboration ships 2027</li></ul></article><article class="card"><h2>Obsidian CLI + Headless Sync (2026 additions)</h2>
+<div class="badges"><span class="badge agent-fit">good</span></div>
+<ul class="facts"><li>url: https://obsidian.md/roadmap</li><li>early adopters already using them</li></ul>
+<p><strong>Problem.</strong> Agents need scriptable access to vaults, not UI automation.</p>
+<p><strong>Solution.</strong> The 2026 additions — a real Obsidian CLI and Headless Sync — turn the vault into a programmable knowledge layer, exactly what an agent-memory design needs.</p>
+<ul class='wins'><li>Scriptable vault access</li><li>Sync without the UI</li><li>Pairs with the survey data</li><li>Try on one existing vault</li></ul></article><article class="card"><h2>Atlas: on-device Wikipedia and on-device AI</h2>
+<div class="badges"><span class="badge offline">good</span></div>
+<ul class="facts"><li>url: https://apps.apple.com/at/app/atlas-library/id6849308820</li><li>Show HN Dec 25 · 11 points</li></ul>
+<p><strong>Problem.</strong> Agents lose their knowledge the moment the network does.</p>
+<p><strong>Solution.</strong> Atlas ships the full Wikipedia and on-device AI offline — a ready-made no-network knowledge fallback for demos, field work, or privacy-sensitive client setups.</p>
+<ul class='wins'><li>Whole Wikipedia offline</li><li>On-device AI included</li><li>iOS only</li><li>Zero recurring cost</li></ul></article><article class="card"><h2>Local RAG: self-hosted RSS reader with local LLM + MCP</h2>
+<div class="badges"><span class="badge self-hosted">good</span><span class="badge mcp">good</span></div>
+<ul class="facts"><li>url: https://github.com/jillesvangurp/local-rag</li><li>Show HN Dec 25</li></ul>
+<p><strong>Problem.</strong> Reading lists get read by nobody; summarising them costs cloud tokens.</p>
+<p><strong>Solution.</strong> A self-hosted RSS reader with a local LLM and MCP support — private retrieval over your own feeds, callable by agents through MCP.</p>
+<ul class='wins'><li>Feeds → private RAG</li><li>MCP interface included</li><li>No cloud dependency</li><li>Match with Atlas for offline</li></ul></article><article class="card"><h2>Graphite: Markdown app that dims all but the current sentence</h2>
+<div class="badges"><span class="badge focus-tool">warn</span></div>
+<ul class="facts"><li>url: https://write.aroice.in/</li><li>Show HN Dec 26</li></ul>
+<p><strong>Problem.</strong> Long writing sessions fragment attention across the whole page.</p>
+<p><strong>Solution.</strong> Graphite dims everything except the sentence you are on — a small, free focus affordance for writing the long docs Buildn produces weekly.</p>
+<ul class='wins'><li>One-sentence spotlight</li><li>Zero setup, browser app</li><li>Useful for PRD prose</li><li>Not a vault replacement</li></ul></article>
+<div class="card"><h2>Use-case matrix</h2><table class="matrix"><tr><th>Item</th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr><tr><td><strong>Obsidian survey</strong></td><td>Local-files-first validation</td><td>Client knowledge ops</td><td>Agent memory via vault files</td><td>Model own vault on it</td></tr><tr><td><strong>Obsidian CLI + Headless Sync</strong></td><td>Scriptable knowledge layer</td><td>Docs pipelines</td><td>Agents read/write vaults</td><td>Try the CLI</td></tr><tr><td><strong>Atlas on-device Wikipedia</strong></td><td>Offline knowledge fallback</td><td>Field demos</td><td>No-network agent context</td><td>Install and test</td></tr><tr><td><strong>Local RAG reader</strong></td><td>Self-hosted retrieval</td><td>Private document Q&A</td><td>MCP-ready RSS+LLM</td><td>Deploy for one feed</td></tr></table></div>
+<div class="card"><h2>Top actions</h2><ul class="wins">
+<li>Read the survey's AI section; benchmark your own vault usage against the 1-in-5 pattern.</li>
+<li>Install the Obsidian CLI and script one agent read/write against a test vault.</li>
+<li>Deploy Local RAG on one RSS feed as a private agent-retrieval trial.</li>
+<li>Keep Atlas in mind as the offline fallback for any field or no-network demo.</li>
+</ul></div>
+<div class="card"><h2>Source trail</h2><ul class='wins'><li><a href="https://obsidian.md/2026/">https://obsidian.md/2026/</a></li><li><a href="https://obsidian.md/roadmap">https://obsidian.md/roadmap</a></li><li><a href="https://apps.apple.com/at/app/atlas-library/id6849308820">https://apps.apple.com/at/app/atlas-library/id6849308820</a></li><li><a href="https://github.com/jillesvangurp/local-rag">https://github.com/jillesvangurp/local-rag</a></li><li><a href="https://write.aroice.in/">https://write.aroice.in/</a></li></ul></div>
+</section>
+</header>
+
+  <h1>Daily Ingest Dossier — Knowledge Work + Memory</h1>
+  <p class="meta">2026-12-27 · adaptive daily ingest · <a href="index.html">all lanes</a></p>
+<section>
+<div class="card">
+<h2>Executive readout</h2>
+<p class="exec">Knowledge work earned its lane back with hard numbers: Obsidian's 3,785-person survey shows one in five vaults already serves as agent memory, with external agents pointed at plain Markdown files rather than plugins — and satisfaction with AI features dramatically lower than with the app itself. The 2027 collaboration roadmap is the gap Buildn OS's task-and-governance model is already positioned for. Around it: offline knowledge (Atlas), self-hosted retrieval (Local RAG), and focus (Graphite).</p>
+</div>
+<article class="card"><h2>Signal map</h2>
+<div class="diagram"><svg viewBox="0 0 640 190" role="img" aria-label="Obsidian survey: agent memory is one in five vaults">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+<rect x="10" y="20" width="190" height="50" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="105" y="41" text-anchor="middle" class="label">3,785 respondents</text>
+<text x="105" y="57" text-anchor="middle" class="label">272,344 data points</text>
+<rect x="10" y="90" width="190" height="50" rx="6" fill="#fff" stroke="#01dc82"/>
+<text x="105" y="111" text-anchor="middle" class="label">1 in 5: agent memory</text>
+<text x="105" y="127" text-anchor="middle" class="label">or LLM wikis</text>
+<line x1="200" y1="115" x2="290" y2="115" stroke="#94a3b8" marker-end="url(#a)"/>
+<rect x="290" y="90" width="160" height="50" rx="6" fill="#fff" stroke="#cbd5e1"/>
+<text x="370" y="111" text-anchor="middle" class="label">2 in 5 use AI</text>
+<text x="370" y="127" text-anchor="middle" class="label">most point Claude Code at files</text>
+<line x1="450" y1="115" x2="540" y2="115" stroke="#94a3b8" marker-end="url(#a)"/>
+<rect x="540" y="90" width="90" height="50" rx="6" fill="#fff" stroke="var(--amber)"/>
+<text x="585" y="111" text-anchor="middle" class="label">AI satisfaction</text>
+<text x="585" y="127" text-anchor="middle" class="label">way below 97%</text>
+<text x="320" y="170" text-anchor="middle" class="label">2027 roadmap: collaboration — the gap Buildn OS already designs for</text>
+</svg></div></article>
+<article class="card"><h2>State of Obsidian 2026</h2>
+<div class="badges"><span class="badge dataset">good</span><span class="badge signal">good</span></div>
+<ul class="facts"><li>url: https://obsidian.md/2026/</li><li>3,785 respondents · 272,344 data points · 119 HN points</li></ul>
+<p><strong>Problem.</strong> Is 'local Markdown files as the agent's knowledge substrate' a niche or the mainstream?</p>
+<p><strong>Solution.</strong> The survey answers it: 90% value local files and offline use most; 1 in 5 uses the vault for agent memory or LLM wikis; most AI users point external agents (Claude Code, Codex) at the files rather than using plugins. And AI satisfaction (~1/3) trails the app's 97% by a mile.</p>
+<ul class='wins'><li>Local files = the interface</li><li>Bases adopted as fast as Tags</li><li>Publishing beats collaboration today</li><li>Collaboration ships 2027</li></ul></article><article class="card"><h2>Obsidian CLI + Headless Sync (2026 additions)</h2>
+<div class="badges"><span class="badge agent-fit">good</span></div>
+<ul class="facts"><li>url: https://obsidian.md/roadmap</li><li>early adopters already using them</li></ul>
+<p><strong>Problem.</strong> Agents need scriptable access to vaults, not UI automation.</p>
+<p><strong>Solution.</strong> The 2026 additions — a real Obsidian CLI and Headless Sync — turn the vault into a programmable knowledge layer, exactly what an agent-memory design needs.</p>
+<ul class='wins'><li>Scriptable vault access</li><li>Sync without the UI</li><li>Pairs with the survey data</li><li>Try on one existing vault</li></ul></article><article class="card"><h2>Atlas: on-device Wikipedia and on-device AI</h2>
+<div class="badges"><span class="badge offline">good</span></div>
+<ul class="facts"><li>url: https://apps.apple.com/at/app/atlas-library/id6849308820</li><li>Show HN Dec 25 · 11 points</li></ul>
+<p><strong>Problem.</strong> Agents lose their knowledge the moment the network does.</p>
+<p><strong>Solution.</strong> Atlas ships the full Wikipedia and on-device AI offline — a ready-made no-network knowledge fallback for demos, field work, or privacy-sensitive client setups.</p>
+<ul class='wins'><li>Whole Wikipedia offline</li><li>On-device AI included</li><li>iOS only</li><li>Zero recurring cost</li></ul></article><article class="card"><h2>Local RAG: self-hosted RSS reader with local LLM + MCP</h2>
+<div class="badges"><span class="badge self-hosted">good</span><span class="badge mcp">good</span></div>
+<ul class="facts"><li>url: https://github.com/jillesvangurp/local-rag</li><li>Show HN Dec 25</li></ul>
+<p><strong>Problem.</strong> Reading lists get read by nobody; summarising them costs cloud tokens.</p>
+<p><strong>Solution.</strong> A self-hosted RSS reader with a local LLM and MCP support — private retrieval over your own feeds, callable by agents through MCP.</p>
+<ul class='wins'><li>Feeds → private RAG</li><li>MCP interface included</li><li>No cloud dependency</li><li>Match with Atlas for offline</li></ul></article><article class="card"><h2>Graphite: Markdown app that dims all but the current sentence</h2>
+<div class="badges"><span class="badge focus-tool">warn</span></div>
+<ul class="facts"><li>url: https://write.aroice.in/</li><li>Show HN Dec 26</li></ul>
+<p><strong>Problem.</strong> Long writing sessions fragment attention across the whole page.</p>
+<p><strong>Solution.</strong> Graphite dims everything except the sentence you are on — a small, free focus affordance for writing the long docs Buildn produces weekly.</p>
+<ul class='wins'><li>One-sentence spotlight</li><li>Zero setup, browser app</li><li>Useful for PRD prose</li><li>Not a vault replacement</li></ul></article>
+<div class="card"><h2>Use-case matrix</h2><table class="matrix"><tr><th>Item</th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr><tr><td><strong>Obsidian survey</strong></td><td>Local-files-first validation</td><td>Client knowledge ops</td><td>Agent memory via vault files</td><td>Model own vault on it</td></tr><tr><td><strong>Obsidian CLI + Headless Sync</strong></td><td>Scriptable knowledge layer</td><td>Docs pipelines</td><td>Agents read/write vaults</td><td>Try the CLI</td></tr><tr><td><strong>Atlas on-device Wikipedia</strong></td><td>Offline knowledge fallback</td><td>Field demos</td><td>No-network agent context</td><td>Install and test</td></tr><tr><td><strong>Local RAG reader</strong></td><td>Self-hosted retrieval</td><td>Private document Q&A</td><td>MCP-ready RSS+LLM</td><td>Deploy for one feed</td></tr></table></div>
+<div class="card"><h2>Top actions</h2><ul class="wins">
+<li>Read the survey's AI section; benchmark your own vault usage against the 1-in-5 pattern.</li>
+<li>Install the Obsidian CLI and script one agent read/write against a test vault.</li>
+<li>Deploy Local RAG on one RSS feed as a private agent-retrieval trial.</li>
+<li>Keep Atlas in mind as the offline fallback for any field or no-network demo.</li>
+</ul></div>
+<div class="card"><h2>Source trail</h2><ul class='wins'><li><a href="https://obsidian.md/2026/">https://obsidian.md/2026/</a></li><li><a href="https://obsidian.md/roadmap">https://obsidian.md/roadmap</a></li><li><a href="https://apps.apple.com/at/app/atlas-library/id6849308820">https://apps.apple.com/at/app/atlas-library/id6849308820</a></li><li><a href="https://github.com/jillesvangurp/local-rag">https://github.com/jillesvangurp/local-rag</a></li><li><a href="https://write.aroice.in/">https://write.aroice.in/</a></li></ul></div>
+</section>
+</main>
+</body>
+</html>
