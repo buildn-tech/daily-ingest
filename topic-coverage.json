@@ -2441,6 +2441,36 @@
       "times_covered": 1,
       "last_covered": "2026-12-27",
       "last_selection_rationale": "Learning/knowledge lane untouched since mid-December; Obsidian's 3,785-person survey is the strongest data point since and directly relevant to agent-memory design."
+    },
+    "desktop-agent-trust": {
+      "title": "Desktop Agent Trust",
+      "times_covered": 1,
+      "last_covered": "2026-12-29",
+      "last_selection_rationale": "Biggest story of Dec 28 (2,990 pts): confirmed hidden device-scanner in Claude Desktop, community removal tooling within 24h; concrete desktop-agent trust incident not covered since Nov 25."
+    },
+    "registry-security": {
+      "title": "Registry + Platform Security",
+      "times_covered": 1,
+      "last_covered": "2026-12-29",
+      "last_selection_rationale": "Zero-day exploited in Ansible Galaxy production since Dec 7 (registry offline) plus OpenSSH 10.7 post-quantum keys and the man-pages funding halt: foundations under attack, upgrade, and abandonment."
+    },
+    "agent-mcp-surfaces": {
+      "title": "Agent + MCP Surfaces",
+      "times_covered": 1,
+      "last_covered": "2026-12-29",
+      "last_selection_rationale": "FastAPI shipped native MCP support (tiangolo, 206 pts) with a documented auth gap; most directly buildable lane, fills the MCP gap untouched since mid-November."
+    },
+    "creative-tooling": {
+      "title": "Creative + Media Tooling",
+      "times_covered": 1,
+      "last_covered": "2026-12-29",
+      "last_selection_rationale": "Meta Stem Fission (SOTA source separation, paper + weights) and Claymation's headless agent skill (796 pts): creative lane untouched since Nov 6, both immediately runnable."
+    },
+    "learning-craft": {
+      "title": "Learning + Craft",
+      "times_covered": 1,
+      "last_covered": "2026-12-29",
+      "last_selection_rationale": "'Writing Leads to Thinking' at 834 pts is the skill-side counterweight to agent saturation; rotates from Dec 27's PKM tool survey to what agents cannot do."
     }
   },
   "item_history": [
@@ -7981,7 +8011,7 @@
       "selection_rationale": "All four lanes first-seen in the archive: crypto escalated from rumor to policy after a 3-month gap; a brand-new consortium event; a material memory-design update with public benchmarks; a deliberate rotation into the human/culture layer."
     }
   ],
-  "updated_at": "2026-12-27T09:09:09.332076+00:00",
+  "updated_at": "2026-12-29T09:00:00+00:00",
   "last_run": "2026-12-26",
   "last_editorial_thesis": "Tooling got leaner and contracts got longer: agents prove they need fewer tools, a decision model promises 24 months of stability, and Freenet plus Ruby shipped stable milestones while trust incidents kept piling up around them.",
   "coverage_history": [
@@ -15780,6 +15810,16 @@
         }
       ],
       "selection_rationale": "All four lanes first-seen in the archive: crypto escalated from rumor to policy after a 3-month gap; a brand-new consortium event; a material memory-design update with public benchmarks; a deliberate rotation into the human/culture layer."
+    },
+    {
+      "date": "2026-12-29",
+      "lanes": [
+        "desktop-agent-trust",
+        "registry-security",
+        "agent-mcp-surfaces",
+        "creative-tooling",
+        "learning-craft"
+      ]
     }
   ],
   "daily_runs": [
@@ -16553,6 +16593,72 @@
         }
       ],
       "published": "https://buildn-tech.github.io/daily-ingest/2026-12-25/"
+    },
+    {
+      "date": "2026-12-29",
+      "selected_lanes": [
+        {
+          "slug": "desktop-agent-trust",
+          "rationale": "Biggest story of Dec 28 (2,990 pts): confirmed hidden device-scanner in Claude Desktop, community removal tooling within 24h; concrete desktop-agent trust incident not covered since Nov 25."
+        },
+        {
+          "slug": "registry-security",
+          "rationale": "Zero-day exploited in Ansible Galaxy production since Dec 7 (registry offline) plus OpenSSH 10.7 post-quantum keys and the man-pages funding halt: foundations under attack, upgrade, and abandonment."
+        },
+        {
+          "slug": "agent-mcp-surfaces",
+          "rationale": "FastAPI shipped native MCP support (tiangolo, 206 pts) with a documented auth gap; most directly buildable lane, fills the MCP gap untouched since mid-November."
+        },
+        {
+          "slug": "creative-tooling",
+          "rationale": "Meta Stem Fission (SOTA source separation, paper + weights) and Claymation's headless agent skill (796 pts): creative lane untouched since Nov 6, both immediately runnable."
+        },
+        {
+          "slug": "learning-craft",
+          "rationale": "'Writing Leads to Thinking' at 834 pts is the skill-side counterweight to agent saturation; rotates from Dec 27's PKM tool survey to what agents cannot do."
+        }
+      ],
+      "editorial_thesis": "Trust in agent platforms broke in public on Dec 28 (a hidden Claude Desktop scanner, an Ansible Galaxy zero-day, Mistral's sandbox breach) while the counterweight shipped in code: FastAPI made MCP a first-class decorator, OpenSSH moved keys post-quantum, and Meta open-sourced a state-of-the-art separator and an agent-ready clay kit.",
+      "item_titles": {
+        "desktop-agent-trust": [
+          "Anthropic engineer confirms putting a trojan in Claude Desktop (HN 51080837)",
+          "Anthropic disables hidden Claude Desktop Umber Finch device check (mlq.ai)",
+          "Time to DeClaude",
+          "Fraude - Anthropic Wall of Shame",
+          "Anthropic researcher work/account-ban thread (HN 51086611)",
+          "Mistral AI Vibe sandbox breach disclosure (SecurityWeek)"
+        ],
+        "registry-security": [
+          "Lava uncovers breach of Ansible's official registry",
+          "Ansible Galaxy down over 24 hours",
+          "OpenSSH 10.7 release notes",
+          "Linux man-pages maintenance halted (LWN)",
+          "New collision attacks on SHA-512 (IACR, via HN Dec 27)",
+          "University of Arizona cybersecurity incident"
+        ],
+        "agent-mcp-surfaces": [
+          "FastAPI now supports MCP (FastMCP)",
+          "Kalino - 10 MB open agent runtime",
+          "Google Search Console MCP (searchconsole.ai)",
+          "Multiplayer ADE (chord.xerus.ai)",
+          "Poldrix - self-hosted data platform",
+          "Microsoft Agent Control Specification (ACS)"
+        ],
+        "creative-tooling": [
+          "Stem Fission (facebookresearch)",
+          "Stem Fission paper arXiv 2612.27694",
+          "Claymation - stop-motion clay kit + agent skill",
+          "Broland - planetary simulation in browser",
+          "QBasically"
+        ],
+        "learning-craft": [
+          "Writing Leads to Thinking (historians.org)",
+          "What will enter the public domain in 2027?",
+          "Yacht simulator - theory + 3D drills",
+          "Royal Society: AI in 2050"
+        ]
+      },
+      "rotation_notes": "Avoided repeating Dec 24-27 lanes (local-model-economics, test-verification-craft, build-systems-speed, knowledge-work-pkm, supply-chain-labs, agent-oversight, desktop-and-craft, craft-and-leverage, model-frontier-and-evals). Marketing lane (last covered Nov 22) was considered but Search Console MCP was folded into agent-mcp-surfaces; consider a dedicated marketing lane next runs if fresh signal appears."
     }
   ],
   "last_updated": "2026-12-15T09:10:13.395552+00:00",
