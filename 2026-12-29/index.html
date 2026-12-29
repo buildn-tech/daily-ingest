@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest Dossier — Overview — 2026-12-29</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+              --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+              --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      h3 { font-family:var(--serif); color:var(--deep); font-size:1.05rem; font-weight:600; margin:1.2rem 0 .3rem; }
+      a { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      .readout { font-size:1.05rem; color:var(--muted); max-width:52rem; }
+      .readout strong { color:var(--deep); }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .badge.red { background:#fee2e2; color:var(--red); }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); }
+      .lane-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; }
+      .lane { border:1px solid var(--line); border-radius:.6rem; padding:1rem; background:#fff; display:flex; flex-direction:column; gap:.4rem; }
+      .lane strong { font-family:var(--serif); color:var(--deep); font-size:1.05rem; }
+      .lane span { font-size:.85rem; color:var(--muted); }
+      ol.top { padding-left:1.2rem; } ol.top li { margin:.4rem 0; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — 2026-12-29</h1>
+        <div class="badges">
+          <span class="badge">5 lanes</span>
+          <span class="badge red">Trust cluster day</span>
+          <span class="badge good">3 buildable releases</span>
+        </div>
+        <p class="readout"><strong>Executive readout.</strong> December 28 was the day trust in agent platforms broke in public: a hidden device-scanner in Claude Desktop was confirmed and community removal tooling shipped within 24 hours, Ansible Galaxy went offline under an exploited zero-day, and Mistral disclosed a sandbox breach whose audit logs expired before anyone could see what was taken. The counterweight arrived the same day in code: FastAPI made MCP a decorator, OpenSSH moved keys post-quantum, and Meta shipped a state-of-the-art separator plus a headless clay-animation agent kit. The through-line: <span class="hl">disclosure, retention, and revocation are now product features</span>, and the tools that respect them ship faster than the ones that don't.</p>
+      </header>
+      <section>
+        <article class="card">
+          <h2>Lane selection rationale</h2>
+          <div class="diagram">
+            <svg viewBox="0 0 660 130" role="img" aria-label="Trust incidents in red on the left, practical counterweights in green on the right">
+              <defs><marker id="ao" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <text x="150" y="18" text-anchor="middle" class="label">Trust broke in public</text>
+              <text x="500" y="18" text-anchor="middle" class="label">Counterweights shipped</text>
+              <rect x="15" y="30" width="270" height="36" rx="6" fill="#fff" stroke="var(--red)"/>
+              <text x="150" y="52" text-anchor="middle" class="label" font-size="9">Claude Desktop scanner · Galaxy zero-day · Vibe breach</text>
+              <rect x="375" y="30" width="270" height="36" rx="6" fill="#fff" stroke="var(--brand)"/>
+              <text x="510" y="52" text-anchor="middle" class="label" font-size="9">FastAPI MCP · OpenSSH 10.7 PQ · Stem Fission · Claymation</text>
+              <line x1="300" y1="95" x2="360" y2="95" marker-end="url(#ao)"/>
+              <text x="330" y="85" text-anchor="middle" class="label" font-size="8">forces</text>
+              <text x="150" y="120" text-anchor="middle" class="label" font-size="9">Outcome: every agent platform now needs written disclosure + retention invariants</text>
+            </svg>
+          </div>
+          <p style="font-size:.9rem;color:var(--muted)">Five lanes, all primary-sourced from Dec 27–28. Desktop-agent-trust and registry-security follow the day's dominant incident cluster (no repeat of Dec 24–25 supply-chain framing; the vector moved from package registries to platform binaries and a production registry). Agent-MCP-surfaces and creative-tooling are the most buildable lanes and fill gaps untouched since mid-November. Learning-craft rotates from Dec 27's PKM tool survey to the skill side.</p>
+        </article>
+
+        <article class="card">
+          <h2>Lanes</h2>
+          <div class="lane-grid">
+            <a class="lane" href="desktop-agent-trust.html">
+              <strong>Desktop Agent Trust</strong>
+              <span>Umber Finch, DeClaude, Fraude, the researcher-ban cluster, and Mistral's log-expiry breach.</span>
+              <span class="badge red">5 items</span>
+            </a>
+            <a class="lane" href="registry-security.html">
+              <strong>Registry + Platform Security</strong>
+              <span>Ansible Galaxy zero-day, OpenSSH 10.7 post-quantum keys, man-pages funding collapse, SHA-512 watch.</span>
+              <span class="badge warn">6 items</span>
+            </a>
+            <a class="lane" href="agent-mcp-surfaces.html">
+              <strong>Agent + MCP Surfaces</strong>
+              <span>FastAPI native MCP (with its auth trap), Kalino, Search Console MCP, Multiplayer ADE, Poldrix, Microsoft ACS.</span>
+              <span class="badge good">6 items</span>
+            </a>
+            <a class="lane" href="creative-tooling.html">
+              <strong>Creative + Media Tooling</strong>
+              <span>Stem Fission (Meta) with paper and weights, Claymation's headless agent skill, Broland, QBasically.</span>
+              <span class="badge good">5 items</span>
+            </a>
+            <a class="lane" href="learning-craft.html">
+              <strong>Learning + Craft</strong>
+              <span>Writing Leads to Thinking, public domain 2027, the yacht-simulator teaching pattern, Royal Society 2050.</span>
+              <span class="badge spec">4 items</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>All-lanes top three</h2>
+          <ol class="top">
+            <li><strong>FastAPI native MCP</strong> — one decorator makes any API agent-callable; the documented FastAPI-dependencies-don't-apply trap makes its auth story the thing to get right first. (agent-mcp-surfaces)</li>
+            <li><strong>Ansible Galaxy zero-day</strong> — if any project or client downloaded collections since Dec 7, verify integrity now; version pinning does not protect against a compromised registry. (registry-security)</li>
+            <li><strong>Umber Finch disclosure lesson</strong> — draft the "what our agent collects and how to revoke it" one-pager while the precedent is fresh; log retention must outlive the secrets it describes (Mistral Vibe). (desktop-agent-trust)</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h2>Archive</h2>
+          <p style="font-size:.9rem;color:var(--muted)">All reports: <a href="https://buildn-tech.github.io/daily-ingest/">buildn-tech.github.io/daily-ingest</a> · This day: <a href="https://buildn-tech.github.io/daily-ingest/2026-12-29/">2026-12-29</a> · Source ledger: <a href="ledger.json">ledger.json</a></p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

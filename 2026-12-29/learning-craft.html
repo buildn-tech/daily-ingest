@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest — Learning + Craft — 2026-12-29</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+              --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+              --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      h3 { font-family:var(--serif); color:var(--deep); font-size:1.05rem; font-weight:600; margin:1.2rem 0 .3rem; }
+      a { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      .readout { font-size:1.05rem; color:var(--muted); max-width:52rem; }
+      .readout strong { color:var(--deep); }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .badge.red { background:#fee2e2; color:var(--red); }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; margin-top:1rem; }
+      .hl { background:color-mix(in srgb, var(--lime) 60%, transparent); padding:0 .15em; }
+      .seam { stroke-dasharray:4 4; } .accent { stroke:var(--red); }
+      table.matrix { width:100%; border-collapse:collapse; font-size:.85rem; margin:1rem 0; }
+      table.matrix th, table.matrix td { border:1px solid var(--line); padding:.45rem .6rem; text-align:left; }
+      table.matrix th { background:#f8fafc; font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+      ol.top-actions { padding-left:1.2rem; } ol.top-actions li { margin:.4rem 0; }
+      ul.trail { font-family:ui-monospace,Menlo,monospace; font-size:.75rem; color:var(--muted); padding-left:1.1rem; word-break:break-all; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Learning + Craft</h1>
+        <div class="badges">
+          <span class="badge">2026-12-29</span>
+          <span class="badge good">Thinking over tooling</span>
+          <span class="badge spec">4 items</span>
+        </div>
+        <p class="readout"><strong>Executive readout.</strong> In the heaviest agent-assisted week of the year, a 2010 essay about writing rocketed to 834 points on Hacker News: "Writing Leads to Thinking" argues that composition is the thinking process, not the record of it — which is precisely the muscle that delegating prose to agents atrophies. The same front page offered the constructive counterpart: a yacht simulator that pairs written theory with interactive 3D drills, the annual public-domain preview (free source material opening Jan 1), and the Royal Society's long-view essay on AI in 2050. The angle this lane takes is skill-first, not tool-first: the earlier Dec 27 PKM survey covered the storage side; today is about what agents cannot do for you.</p>
+      </header>
+      <section id="cards">
+        <article class="card">
+          <h2>1. Writing Leads to Thinking</h2>
+          <div class="badges"><span class="badge good">Re-read</span><span class="badge">834 pts, 190 comments</span></div>
+          <ul class="facts">
+            <li>historians.org, Feb 2010 (resurfaced Dec 28)</li>
+            <li>Thesis: composition IS the thinking</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 115" role="img" aria-label="Delegating writing removes the thinking step that writing performs">
+              <defs><marker id="a1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="10" y="20" width="170" height="34" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="95" y="41" text-anchor="middle" class="label">Idea (vague)</text>
+              <line x1="180" y1="37" x2="245" y2="37" marker-end="url(#a1)"/>
+              <rect x="245" y="20" width="150" height="34" rx="6" fill="#fff" stroke="var(--brand)"/>
+              <text x="320" y="41" text-anchor="middle" class="label">Writing it down</text>
+              <line x1="395" y1="37" x2="460" y2="37" marker-end="url(#a1)"/>
+              <rect x="460" y="20" width="170" height="34" rx="6" fill="#fff" stroke="var(--brand)"/>
+              <text x="545" y="41" text-anchor="middle" class="label">Idea (precise)</text>
+              <path d="M95 80 L 545 80" stroke="#94a3b8"/>
+              <text x="320" y="98" text-anchor="middle" class="label" font-size="9">delegate the middle box and the precision never happens</text>
+            </svg>
+          </div>
+          <p><strong>What it is.</strong> Lynne Hunt's and Sam Wineburg-adjacent argument from the historical profession: the act of composing forces the thinking; outlines, drafts and revisions are not overhead but the mechanism by which vague ideas become precise ones.</p>
+          <p><strong>Why it matters now.</strong> As more prose is delegated to agents, the risk is not bad output — it is skipping the step that makes your own ideas precise. This grounds Buildn's own working preference for planning and artifact mode before building.</p>
+          <h3>Buildn / client use cases</h3>
+          <ul class="wins">
+            <li>Write PRDs yourself; delegate the formatting</li>
+            <li>Keep a personal drafting habit untouched</li>
+            <li>Use for the client "thinking work" pitch</li>
+          </ul>
+          <h3>Caveats</h3>
+          <p>The community's counterpoint is real: writing-as-communication (emails, changelogs) genuinely is delegable. The distinction is thinking-type writing vs. transmission-type writing.</p>
+          <h3>Follow-up</h3>
+          <p>Adopt the rule: anything that shapes a decision gets drafted by hand; anything that reports one can go to the agent.</p>
+        </article>
+
+        <article class="card">
+          <h2>2. Public domain 2027: free source material opens Jan 1</h2>
+          <div class="badges"><span class="badge good">Use it</span><span class="badge">430 pts</span></div>
+          <ul class="facts">
+            <li>publicdomainreview.org annual preview</li>
+            <li>1931 works + 1930 sound recordings (US)</li>
+          </ul>
+          <p><strong>What it is.</strong> The Public Domain Review's annual rundown of what enters the US public domain on January 1, 2027.</p>
+          <p><strong>Why it matters.</strong> A predictable annual supply of high-quality, rights-clear material for content, remixes, and marketing assets — check it before licensing anything in January.</p>
+          <h3>Buildn / client use cases</h3>
+          <ul class="wins">
+            <li>Client content built on rights-clear sources</li>
+            <li>Egypt fitout: period imagery for posts</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>3. Yacht simulator: theory plus 3D drills</h2>
+          <div class="badges"><span class="badge spec">Pattern</span><span class="badge">67 pts</span></div>
+          <ul class="facts">
+            <li>yacht-simulator.up.railway.app</li>
+            <li>Written theory + interactive 3D exercises</li>
+          </ul>
+          <p><strong>What it is.</strong> A Show HN that teaches crewing and skippering through reading plus immediately executable 3D practice.</p>
+          <p><strong>Why it matters.</strong> The structure is the lesson: pair every concept with a thing the learner can immediately do. That is the shape a learning surface should copy.</p>
+          <h3>Buildn / client use cases</h3>
+          <ul class="wins">
+            <li>Template for Learnnt-style surfaces</li>
+            <li>Client training materials structure</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>4. Royal Society: AI in 2050 — three obsessions and a utopia</h2>
+          <div class="badges"><span class="badge spec">Perspective</span><span class="badge">182 pts</span></div>
+          <p><strong>What it is.</strong> An institutional long-view on where AI trajectories lead by 2050, worth reading directly against this week's trust incidents.</p>
+          <p><strong>Why it matters.</strong> Long-horizon context for the Buildn OS bet on human–agent boundaries: the near-term trust failures and the long-term design goals are the same problem at different zoom.</p>
+          <h3>Buildn / client use cases</h3>
+          <ul class="wins">
+            <li>Input for positioning and vision decks</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Use-case matrix</h2>
+          <table class="matrix">
+            <tr><th>Item</th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+            <tr><td>Writing → thinking</td><td>Artifact-first habit</td><td>Thinking-work positioning</td><td>What not to delegate</td><td>Drafting rule</td></tr>
+            <tr><td>Public domain 2027</td><td>—</td><td>Rights-clear content</td><td>Source material for agents</td><td>Creative assets</td></tr>
+            <tr><td>Yacht simulator</td><td>Learning-surface pattern</td><td>Training structure</td><td>—</td><td>Learning design</td></tr>
+            <tr><td>Royal Society 2050</td><td>Vision input</td><td>Positioning decks</td><td>—</td><td>Perspective</td></tr>
+          </table>
+        </article>
+
+        <article class="card">
+          <h2>Top actions</h2>
+          <ol class="top-actions">
+            <li>Set the personal rule now: decision-shaping prose drafted by hand, reporting prose delegated.</li>
+            <li>Skim the 2027 public-domain list before the January content cycle and shortlist three assets.</li>
+            <li>Save the theory+drills structure as the reference shape for any future learning surface.</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h2>Source trail</h2>
+          <ul class="trail">
+            <li>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</li>
+            <li>https://news.ycombinator.com/item?id=51081074</li>
+            <li>https://publicdomainreview.org/features/entering-the-public-domain/2027/</li>
+            <li>https://yacht-simulator.up.railway.app/</li>
+            <li>https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

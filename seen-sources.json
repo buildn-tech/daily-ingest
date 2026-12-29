@@ -1,6 +1,141 @@
 {
-  "updated_at": "2026-12-27T09:07:06.296867+00:00",
+  "updated_at": "2026-12-29T09:14:27.242695+00:00",
   "sources": {
+    "https://news.ycombinator.com/item?id=51080837": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop (HN #1, 2,990 pts)"
+    },
+    "https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Anthropic says Claude device test hit under 10% of accounts, deletes data (mlq.ai)"
+    },
+    "https://de-claude.net/": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Time to DeClaude"
+    },
+    "https://edison-land.github.io/fraude?lang=en": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Fraude - Anthropic Wall of Shame"
+    },
+    "https://twitter.com/centendwiz/status/2137249654743941211": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Anthropic is stealing researchers' work and banning their accounts? (1,970 pts)"
+    },
+    "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Intruder breached Mistral AI's Vibe sandboxes; exposure of customer code and secrets unresolved"
+    },
+    "https://lava.security/blog/ansible-galaxy-compromise": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Lava uncovers major breach of Ansible's official registry (zero-day, production compromise)"
+    },
+    "https://status.ansible.community/": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery"
+    },
+    "https://www.openssh.org/releasenotes.html": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "OpenSSH 10.7 (post-quantum ML-DSA-87/P-384 composite keys, P-384 default, pre-auth DoS fix)"
+    },
+    "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Linux man-pages maintenance halted: sponsors fell from five to three"
+    },
+    "https://news.ycombinator.com/front?day=2026-12-27": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "New collision attacks on SHA-512 (IACR)"
+    },
+    "https://it.arizona.edu/incident": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "University of Arizona systems down after cybersecurity incident"
+    },
+    "https://fastapi.tiangolo.com/tutorial/mcp": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "FastAPI now supports MCP (powered by FastMCP)"
+    },
+    "https://github.com/anycua/kalino": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Kalino - a 10 MB open-source alternative to OpenAI Skydive"
+    },
+    "https://searchconsole.ai/": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Google Search Console MCP (read-only, secure MCP server)"
+    },
+    "https://chord.xerus.ai/": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Multiplayer ADE for Teams Alignment (Show HN)"
+    },
+    "https://github.com/poldrix-org/poldrix": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Poldrix - self-hosted open-source data platform (AGPL-3.0)"
+    },
+    "https://microsoft.github.io/ai-agents-for-beginners/02-explore-agentic-frameworks": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Microsoft Agent Control Specification (ACS): open-source spec to govern agent behavior"
+    },
+    "https://github.com/facebookresearch/stem-fission": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Stem Fission: source separation using pre-learned embeddings (facebookresearch)"
+    },
+    "https://arxiv.org/abs/2612.27694": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Stem Fission paper (arXiv 2612.27694)"
+    },
+    "https://github.com/fournarin/claymation": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Claymation: a stop-motion clay kit for three.js, with a skill for your coding agent"
+    },
+    "https://github.com/adamveld12/broland": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Broland: planetary simulation engine in the browser"
+    },
+    "https://www.qbasically.com/": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "QBasically: BASIC in the browser"
+    },
+    "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Writing Leads to Thinking (historians.org)"
+    },
+    "https://publicdomainreview.org/features/entering-the-public-domain/2027": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "What will enter the public domain in 2027?"
+    },
+    "https://yacht-simulator.up.railway.app/": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises"
+    },
+    "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia": {
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "title": "AI in 2050: Three obsessions and a utopia (Royal Society)"
+    },
     "https://epoch.ai/data-insights/laptop-open-models-eci-gap": {
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",

@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-27T09:07:06.296867+00:00",
+  "updated_at": "2026-12-29T09:14:27.242695+00:00",
   "days": [
+    {
+      "date": "2026-12-29",
+      "path": "2026-12-29",
+      "reports": [
+        {
+          "lane": "desktop-agent-trust",
+          "title": "Desktop Agent Trust",
+          "url": "2026-12-29/desktop-agent-trust.html"
+        },
+        {
+          "lane": "registry-security",
+          "title": "Registry + Platform Security",
+          "url": "2026-12-29/registry-security.html"
+        },
+        {
+          "lane": "agent-mcp-surfaces",
+          "title": "Agent + MCP Surfaces",
+          "url": "2026-12-29/agent-mcp-surfaces.html"
+        },
+        {
+          "lane": "creative-tooling",
+          "title": "Creative + Media Tooling",
+          "url": "2026-12-29/creative-tooling.html"
+        },
+        {
+          "lane": "learning-craft",
+          "title": "Learning + Craft",
+          "url": "2026-12-29/learning-craft.html"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "path": "2026-12-27",

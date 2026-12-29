@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Ingest — Desktop Agent Trust — 2026-12-29</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#01dc82; --deep:#033330; --lime:#cfe66a; --red:#b3261e; --amber:#9a6700;
+              --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#fafaf9; --card:#ffffff;
+              --serif:"Newsreader",Georgia,serif; --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.55; }
+      main { max-width:64rem; margin:0 auto; padding:3rem 1.5rem; }
+      h1 { font-family:var(--serif); color:var(--deep); font-size:2rem; font-weight:600; margin:0; }
+      h2 { font-family:var(--serif); color:var(--deep); font-size:1.35rem; font-weight:600; margin:0 0 .5rem; }
+      h3 { font-family:var(--serif); color:var(--deep); font-size:1.05rem; font-weight:600; margin:1.2rem 0 .3rem; }
+      a { color:var(--brand); }
+      .wordmark { display:flex; align-items:center; gap:.6rem; font-weight:700; color:var(--deep); letter-spacing:-0.01em; }
+      header { display:flex; flex-direction:column; gap:1.25rem; margin-bottom:2.5rem; }
+      .readout { font-size:1.05rem; color:var(--muted); max-width:52rem; }
+      .readout strong { color:var(--deep); }
+      section { display:flex; flex-direction:column; gap:2rem; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:.75rem; padding:1.5rem; }
+      .badges { display:flex; flex-wrap:wrap; gap:.5rem; margin:.25rem 0 1rem; }
+      .badge { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600; padding:.15rem .5rem; border-radius:.35rem; background:#f1f5f9; color:var(--muted); }
+      .badge.good { background:#dcfce7; color:#166534; }
+      .badge.warn { background:#fef3c7; color:var(--amber); }
+      .badge.spec { background:#e2e8f0; color:#334155; }
+      .badge.red { background:#fee2e2; color:var(--red); }
+      .facts { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.8rem; color:var(--muted); margin:0 0 1rem; padding:0; list-style:none; }
+      .facts li { padding:.1rem 0; }
+      .diagram { border:1px solid var(--line); border-radius:.5rem; background:#fff; padding:1rem; margin:1rem 0; }
+      .diagram svg { display:block; max-width:100%; height:auto; }
+      .label { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; fill:var(--muted); color:var(--muted); }
+      .wins { margin:.5rem 0 0; padding-left:1.1rem; }
+      .wins li { margin:.15rem 0; }
+      .callout { border-left:3px solid var(--amber); background:#fffbeb; color:#713f12; padding:.6rem .9rem; border-radius:.25rem; font-size:.9rem; margin-top:1rem; }
+      .hl { background:color-mix(in srgb, var(--lime) 60%, transparent); padding:0 .15em; }
+      .seam { stroke-dasharray:4 4; } .accent { stroke:var(--red); }
+      table.matrix { width:100%; border-collapse:collapse; font-size:.85rem; margin:1rem 0; }
+      table.matrix th, table.matrix td { border:1px solid var(--line); padding:.45rem .6rem; text-align:left; }
+      table.matrix th { background:#f8fafc; font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+      ol.top-actions { padding-left:1.2rem; } ol.top-actions li { margin:.4rem 0; }
+      ul.trail { font-family:ui-monospace,Menlo,monospace; font-size:.75rem; color:var(--muted); padding-left:1.1rem; word-break:break-all; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 164 195" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="22">
+            <path d="M117 194.5H0L12 73C17.47 66.63 21.30 65.46 28.5 64.5L34.5 0H151.5C158.44 4.40 161.28 7.18 163.5 13L153 119.5C148.80 127.15 144.97 129.55 135.5 130.5L131 184.5C127.71 190.35 125.13 192.98 117 194.5Z" fill="#01dc82"/>
+            <path d="M64 33L61 64.5H93.5L91 97H123L127.5 46.5C125.53 37.94 122.01 35.19 112.5 33H64Z" fill="#033330"/>
+            <path d="M37 147.5L41.5 98H74.5L71.5 129.5L104 130.5L100.5 162H49.5C41.82 159.35 39.68 155.53 37 147.5Z" fill="#033330"/>
+          </svg>
+          <span>Buildn</span>
+        </div>
+        <h1>Daily Ingest Dossier — Desktop Agent Trust</h1>
+        <div class="badges">
+          <span class="badge">2026-12-29</span>
+          <span class="badge red">Trust incident cluster</span>
+          <span class="badge spec">5 items</span>
+        </div>
+        <p class="readout"><strong>Executive readout.</strong> December 28 was the worst single trust day for a desktop AI product this year. Anthropic's engineer confirmed that a hidden 256 KB encrypted binary, <span class="hl">"Umber Finch,"</span> shipped inside Claude Desktop and collected hardware identifiers, security settings, network details and activity counts from under 10% of accounts without notice — framed as a test against account farms and resellers. Within 24 hours the community had reverse-engineered it, built removal tooling, and opened a crowd-sourced wall of shame. A second independent story (researcher account bans) and Mistral's Vibe sandbox breach, where audit logs expired before anyone could see what was copied, turned one incident into a cluster. The lesson for Buildn and clients is not "Anthropic bad"; it is that any agent platform holding desktop or sandbox access needs disclosure, retention, and revocation guarantees that survive a hostile audit.</p>
+      </header>
+      <section id="cards">
+        <article class="card">
+          <h2>1. Umber Finch: the hidden Claude Desktop scanner</h2>
+          <div class="badges"><span class="badge red">Incident</span><span class="badge">Confirmed</span></div>
+          <ul class="facts">
+            <li>HN #1, Dec 28 — 2,990 points, 785 comments</li>
+            <li>Binary: encrypted ~256 KB "Umber Finch" module</li>
+            <li>Scope: &lt;10% of Claude Desktop accounts (per Anthropic)</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 130" role="img" aria-label="Hidden binary collects device data, community reverse-engineers within 24h">
+              <defs><marker id="a1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="10" y="45" width="130" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="75" y="62" text-anchor="middle" class="label">Claude Desktop</text>
+              <text x="75" y="76" text-anchor="middle" class="label" font-size="8">user machine</text>
+              <line x1="140" y1="65" x2="205" y2="65" class="accent" marker-end="url(#a1)"/>
+              <rect x="205" y="45" width="130" height="40" rx="6" fill="#fff" stroke="var(--red)"/>
+              <text x="270" y="62" text-anchor="middle" class="label">Umber Finch</text>
+              <text x="270" y="76" text-anchor="middle" class="label" font-size="8">hidden binary</text>
+              <line x1="335" y1="65" x2="400" y2="65" class="accent" marker-end="url(#a1)"/>
+              <rect x="400" y="45" width="110" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="455" y="69" text-anchor="middle" class="label">HW + net data</text>
+              <path d="M470 85 C 470 115, 300 118, 270 87" class="accent seam" fill="none" marker-end="url(#a1)"/>
+              <text x="330" y="124" text-anchor="middle" class="label">community reverse-engineered &lt;24h</text>
+            </svg>
+          </div>
+          <p><strong>What it is.</strong> Addy Osmani (Anthropic engineer) confirmed on X that a device-check test ran on select Claude Desktop accounts to detect bulk-registered account farms and unauthorized resellers. It "didn't read your chats" and is now turned off.</p>
+          <p><strong>Why it matters.</strong> The mechanism is exactly what the trojan label implies: undisclosed collection on the user's machine. Disclosure came only after a developer reverse-engineered the app and published the module (claude-risk-control-report on GitHub).</p>
+          <h3>Buildn / client use cases</h3>
+          <ul class="wins">
+            <li>Write the desktop-agent trust checklist clients now expect</li>
+            <li>Env Vault: device keys with explicit, revocable shares</li>
+            <li>Benchmark: would our disclosure survive this audit?</li>
+          </ul>
+          <h3>Why now</h3>
+          <p>The precedent is set and documented in public; any vendor policy written after it will be measured against it.</p>
+          <h3>Caveats</h3>
+          <p>Anthropic says chats were not read and data was deleted; the effectiveness of the test against actual account farms is unproven. The "trojan" framing is the community's; the undisclosed collection is confirmed.</p>
+          <h3>Follow-up</h3>
+          <p>Draft the one-page "what our agent collects, when, and how you revoke it" doc this week; use the Umber Finch disclosure timeline as the counter-example.</p>
+          <div class="callout">Trust debt compounds publicly: the "Fraude" wall of shame was live within hours of the confirmation.</div>
+        </article>
+
+        <article class="card">
+          <h2>2. DeClaude and the 24-hour response economy</h2>
+          <div class="badges"><span class="badge good">Fast signal</span><span class="badge">1,619 pts</span></div>
+          <ul class="facts">
+            <li>de-claude.net — removal tooling, HN #2 Dec 28</li>
+            <li>Discovery → tooling → wall-of-shame in under 24 h</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 110" role="img" aria-label="Response timeline from discovery to tooling to aggregator">
+              <defs><marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <line x1="30" y1="55" x2="610" y2="55" stroke="#cbd5e1" marker-end="url(#a2)"/>
+              <circle cx="60" cy="55" r="6" fill="var(--red)"/><text x="60" y="38" text-anchor="middle" class="label">RE discovery</text>
+              <circle cx="240" cy="55" r="6" fill="#9a6700"/><text x="240" y="38" text-anchor="middle" class="label">HN thread explodes</text>
+              <circle cx="420" cy="55" r="6" fill="var(--brand)"/><text x="420" y="38" text-anchor="middle" class="label">DeClaude ships</text>
+              <circle cx="570" cy="55" r="6" fill="#334155"/><text x="570" y="38" text-anchor="middle" class="label">Fraude page</text>
+              <text x="60" y="85" text-anchor="middle" class="label" font-size="9">Dec 26</text>
+              <text x="420" y="85" text-anchor="middle" class="label" font-size="9">Dec 28</text>
+              <text x="570" y="85" text-anchor="middle" class="label" font-size="9">Dec 28</text>
+            </svg>
+          </div>
+          <p><strong>What it is.</strong> DeClaude strips the scanner from Claude Desktop installs. "Fraude — Anthropic Wall of Shame" (488 pts) aggregates the week's controversies on one page.</p>
+          <p><strong>Why it matters.</strong> Community response now operates at vendor speed. Any platform behavior users dislike gets named, tooled, and archived publicly within a news cycle.</p>
+          <h3>Buildn / client use cases</h3>
+          <ul class="wins">
+            <li>Study as rapid-response product playbook</li>
+            <li>Assume every platform change is scrutable</li>
+            <li>Trust surfaces deserve their own roadmap item</li>
+          </ul>
+          <h3>Caveats</h3>
+          <p>DeClaude modifies a vendor's app; using it likely violates terms of service. Treat as a signal, not a supported tool.</p>
+          <h3>Follow-up</h3>
+          <p>Bookmark the claude-risk-control-report repo; it is the working methodology for auditing any Electron-style agent app.</p>
+        </article>
+
+        <article class="card">
+          <h2>3. Mistral Vibe sandbox breach: logs expired before the audit</h2>
+          <div class="badges"><span class="badge red">Breach</span><span class="badge warn">Unresolved exposure</span></div>
+          <ul class="facts">
+            <li>Intruder accessed sandboxes active Nov 3–4</li>
+            <li>Potentially exposed: source code, files, session histories</li>
+            <li>Audit logs had expired — contents "cannot be confirmed"</li>
+          </ul>
+          <div class="diagram">
+            <svg viewBox="0 0 640 120" role="img" aria-label="Sandbox breach where log expiry prevents investigation">
+              <defs><marker id="a3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#94a3b8"/></marker></defs>
+              <rect x="10" y="40" width="120" height="40" rx="6" fill="#fff" stroke="var(--red)"/>
+              <text x="70" y="57" text-anchor="middle" class="label">Intruder</text>
+              <text x="70" y="71" text-anchor="middle" class="label" font-size="8">Nov 3–4 access</text>
+              <line x1="130" y1="60" x2="195" y2="60" class="accent" marker-end="url(#a3)"/>
+              <rect x="195" y="40" width="130" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="260" y="57" text-anchor="middle" class="label">Vibe sandboxes</text>
+              <text x="260" y="71" text-anchor="middle" class="label" font-size="8">code, files, sessions</text>
+              <line x1="325" y1="60" x2="390" y2="60" class="accent seam" marker-end="url(#a3)"/>
+              <rect x="390" y="40" width="115" height="40" rx="6" fill="#fff" stroke="#cbd5e1"/>
+              <text x="447" y="57" text-anchor="middle" class="label">Audit logs</text>
+              <text x="447" y="71" text-anchor="middle" class="label" font-size="8">expired before review</text>
+              <line x1="505" y1="60" x2="555" y2="60" class="accent seam" marker-end="url(#a3)"/>
+              <rect x="555" y="40" width="75" height="40" rx="6" fill="#fff" stroke="var(--red)"/>
+              <text x="592" y="64" text-anchor="middle" class="label" font-size="9">Unknown</text>
+              <text x="592" y="77" text-anchor="middle" class="label" font-size="8">exposure</text>
+            </svg>
+          </div>
+          <p><strong>What it is.</strong> Mistral disclosed Dec 28 that an attacker reached a limited number of Vibe sandboxes (Vibe Code / Vibe Work) in early November. Stolen system credentials were revoked and affected sandboxes decommissioned, but because audit logs expired, Mistral cannot say what each sandbox contained or what was copied.</p>
+          <p><strong>Why it matters.</strong> This is a material update to the sandbox-security theme from Nov 25–26: retention policy quietly determines whether an incident is investigable. Customers are being asked to rotate credentials stored in sandboxes with no way to know if they were taken.</p>
+          <h3>Buildn / client use cases</h3>
+          <ul class="wins">
+            <li>Env Vault: retention must exceed incident horizon</li>
+            <li>Never treat ephemeral sandboxes as secret-safe</li>
+            <li>Copy the "rotate everything" customer comms</li>
+          </ul>
+          <h3>Caveats</h3>
+          <p>Mistral describes contained access within hours; no attribution. The unresolved part is the blast radius, not the containment.</p>
+          <h3>Follow-up</h3>
+          <p>Write the retention invariant into Env Vault design notes: security-relevant audit logs must outlive the secrets they describe.</p>
+        </article>
+
+        <article class="card">
+          <h2>4. The researcher-ban story: moderation as a trust surface</h2>
+          <div class="badges"><span class="badge warn">Unverified</span><span class="badge">1,970 pts</span></div>
+          <p><strong>What it is.</strong> A second Anthropic-focused front-page thread (Dec 28, 1,970 pts) alleges work theft and account bans for researchers. Details are contested; the cluster signal is not.</p>
+          <p><strong>Why it matters.</strong> Even unverified, the community's default reaction was belief-by-pattern. Vendor moderation and appeal processes are now judged in the same breath as security.</p>
+          <h3>Buildn / client use cases</h3>
+          <ul class="wins">
+            <li>Design appeal paths with evidence, not vibes</li>
+            <li>Ban decisions need audit trails too</li>
+          </ul>
+          <div class="callout">Treat the underlying claims as unconfirmed; cover it as a cluster datapoint only.</div>
+        </article>
+
+        <article class="card">
+          <h2>Use-case matrix</h2>
+          <table class="matrix">
+            <tr><th>Item</th><th>Buildn OS</th><th>Client work</th><th>Agent workflows</th><th>Personal leverage</th></tr>
+            <tr><td>Umber Finch disclosure</td><td>Trust checklist input</td><td>Vendor-vetting questions</td><td>Desktop-agent audit method</td><td>Know your apps</td></tr>
+            <tr><td>DeClaude / Fraude</td><td>Rapid-response model</td><td>Reputation playbook</td><td>RE methodology</td><td>—</td></tr>
+            <tr><td>Mistral Vibe breach</td><td>Retention invariant</td><td>Sandbox hygiene rules</td><td>Secret-in-sandbox ban</td><td>Credential rotation</td></tr>
+            <tr><td>Researcher bans</td><td>Appeal-path design</td><td>Moderation expectations</td><td>—</td><td>—</td></tr>
+          </table>
+        </article>
+
+        <article class="card">
+          <h2>Top actions</h2>
+          <ol class="top-actions">
+            <li>Draft Buildn's "what our agent collects and how to revoke it" one-pager (Umber Finch as counter-example).</li>
+            <li>Write the Env Vault retention invariant: audit logs outlive the secrets they describe.</li>
+            <li>Adopt a no-secrets-in-agent-sandboxes rule for any client workflow using hosted coding sandboxes.</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h2>Source trail</h2>
+          <ul class="trail">
+            <li>https://news.ycombinator.com/item?id=51080837</li>
+            <li>https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/</li>
+            <li>https://de-claude.net/</li>
+            <li>https://edison-land.github.io/fraude/?lang=en</li>
+            <li>https://twitter.com/centendwiz/status/2137249654743941211</li>
+            <li>https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/</li>
+            <li>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</li>
+            <li>https://github.com/LiteLoaderCC/claude-risk-control-report</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T10:00:00+01:00",
+  "editorial_thesis": "Trust in agent platforms broke in public on Dec 28 (a hidden Claude Desktop scanner, an Ansible Galaxy zero-day, Mistral's sandbox breach) while the counterweight shipped in code: FastAPI made MCP a first-class decorator, OpenSSH moved keys post-quantum, and Meta open-sourced a state-of-the-art separator and an agent-ready clay kit.",
+  "topic_groups": [
+    {
+      "slug": "desktop-agent-trust",
+      "title": "Desktop Agent Trust",
+      "selection_rationale": "The single biggest story of Dec 28 (2,990 pts, 785 comments): Anthropic confirmed a hidden device-scanning binary in Claude Desktop, and the community responded with removal tooling and a crowd-sourced wall of shame within hours. Desktop-agent trust has not been covered with an incident this concrete since Nov 25.",
+      "sources": [
+        {
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop (HN #1, 2,990 pts)",
+          "url": "https://news.ycombinator.com/item?id=51080837",
+          "source_type": "news",
+          "published_or_updated": "2026-12-27",
+          "why_selected": "Addy Osmani confirmed the hidden 'Umber Finch' binary collected hardware identifiers, security settings and network details without notice to catch account farms and resellers.",
+          "usefulness": "Sets the trust baseline for every desktop agent Buildn or clients embed: undocumented device collection is now a live precedent, not a hypothetical."
+        },
+        {
+          "title": "Anthropic says Claude device test hit under 10% of accounts, deletes data (mlq.ai)",
+          "url": "https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "Confirms the test is off, data deleted, and that the module shipped to under 10% of accounts; the reverse-engineering artifact (claude-risk-control-report) is public.",
+          "usefulness": "Primary timeline for incident-response language clients can reuse in their own disclosure drafts."
+        },
+        {
+          "title": "Time to DeClaude",
+          "url": "https://de-claude.net/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "1,619-point HN launch of tooling to strip the Claude Desktop scanner; the community moved from discovery to removal tooling in under a day.",
+          "usefulness": "Model for a buildn class of 'agent hygiene' utilities; also a rapid-response marketing case study."
+        },
+        {
+          "title": "Fraude - Anthropic Wall of Shame",
+          "url": "https://edison-land.github.io/fraude/?lang=en",
+          "source_type": "product",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "488 points: a community-run aggregator compiling the week's Anthropic controversies into one legible page.",
+          "usefulness": "Shows how trust debt compounds visibly; a pattern any AI vendor platform (including Buildn) should expect from its users."
+        },
+        {
+          "title": "Anthropic is stealing researchers' work and banning their accounts? (1,970 pts)",
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "source_type": "news",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "A second, independent trust story hit the front page the same day, showing cluster formation rather than a one-off.",
+          "usefulness": "Signals that moderation/appeal processes are the next trust surface users will judge vendors on."
+        },
+        {
+          "title": "Intruder breached Mistral AI's Vibe sandboxes; exposure of customer code and secrets unresolved",
+          "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "Material update to Nov's sandbox-security coverage: audit logs expired before Mistral could determine what was copied in its Vibe coding sandboxes.",
+          "usefulness": "Directly relevant to Env Vault's retention guarantees: log expiry made the breach un-investigable."
+        }
+      ]
+    },
+    {
+      "slug": "registry-security",
+      "title": "Registry + Platform Security",
+      "selection_rationale": "Lava disclosed a zero-day exploited in Ansible Galaxy's production infrastructure on Dec 7, forcing the registry offline during peak holiday automation work. Combined with OpenSSH 10.7's post-quantum key defaults and the Linux man-pages funding collapse, the day's theme is that infrastructure foundations are the active battlefield.",
+      "sources": [
+        {
+          "title": "Lava uncovers major breach of Ansible's official registry (zero-day, production compromise)",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "Critical: collections downloaded since Dec 7 (including via mirrors and CI caches) may be trojaned; version pinning does not protect because the registry itself served the artifact.",
+          "usefulness": "Concrete remediation checklist (SHA-256 comparison, log preservation, credential rotation) applicable to any registry dependency."
+        },
+        {
+          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+          "url": "https://status.ansible.community/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-27",
+          "why_selected": "Shows the operational blast radius: the official registry went dark while incident response was still in progress.",
+          "usefulness": "Argument for pinned, mirrored, checksum-verified dependency stores in any client infrastructure Buildn operates."
+        },
+        {
+          "title": "OpenSSH 10.7 (post-quantum ML-DSA-87/P-384 composite keys, P-384 default, pre-auth DoS fix)",
+          "url": "https://www.openssh.org/releasenotes.html",
+          "source_type": "release",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "Default key type moves from ed25519 to NIST P-384 ECDSA and composite post-quantum ML-DSA-87/P-384 signatures arrive; release cadence is increasing due to AI-assisted security reports.",
+          "usefulness": "Env Vault's SSH-style device keys should track the PQ composite sigs; Dec 21 covered yubikey-agent PQ, this is the upstream platform change."
+        },
+        {
+          "title": "Linux man-pages maintenance halted: sponsors fell from five to three",
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-25",
+          "why_selected": "Alejandro Colomar stopped maintaining Linux man-pages and shadow on Dec 25 after Google funding ended; 765-point HN discussion of the sustainability gap.",
+          "usefulness": "Documentation infrastructure the agent ecosystem quietly consumes; also an argument for paid-maintenance contracts in client open-source work."
+        },
+        {
+          "title": "New collision attacks on SHA-512 (IACR)",
+          "url": "https://news.ycombinator.com/front?day=2026-12-27",
+          "source_type": "paper",
+          "published_or_updated": "2026-12-27",
+          "why_selected": "Front-page cryptography news that lands the same week as registry compromises requiring SHA-256 integrity verification.",
+          "usefulness": "Watch item: if SHA-2 collision resistance degrades further, artifact-verification guidance needs a hash-algorithm migration plan."
+        },
+        {
+          "title": "University of Arizona systems down after cybersecurity incident",
+          "url": "https://it.arizona.edu/incident",
+          "source_type": "news",
+          "published_or_updated": "2026-12-27",
+          "why_selected": "Third institution-scale outage of the holiday week; incident disclosure pages are becoming a genre worth benchmarking.",
+          "usefulness": "Template source for Buildn's own incident-communication surface."
+        }
+      ]
+    },
+    {
+      "slug": "agent-mcp-surfaces",
+      "title": "Agent + MCP Surfaces",
+      "selection_rationale": "FastAPI shipped native MCP support (powered by FastMCP) with a decorator-based API, and the day's Show HN added an open lightweight competitor to a consumer agent plus a read-only SEO MCP. This is the most directly buildable lane of the day and fills the MCP-infrastructure gap untouched since mid-November.",
+      "sources": [
+        {
+          "title": "FastAPI now supports MCP (powered by FastMCP)",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "source_type": "docs",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "app.mcp() turns any FastAPI function into an MCP tool with docstring/typing discovery; posted by tiangolo himself, 206 points. Important caveat documented: FastAPI dependencies do NOT apply to MCP tools.",
+          "usefulness": "Zero-cost path to make Buildn client APIs agent-callable; the auth gap is exactly the boundary Env Vault's design already handles."
+        },
+        {
+          "title": "Kalino - a 10 MB open-source alternative to OpenAI Skydive",
+          "url": "https://github.com/anycua/kalino",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "Fresh Show HN: a tiny open agent runtime competing with a consumer-grade agent product; tiny-footprint agentic execution is becoming its own category.",
+          "usefulness": "Candidate for embedding in client workflows where a 10 MB agent runtime beats a full IDE harness."
+        },
+        {
+          "title": "Google Search Console MCP (read-only, secure MCP server)",
+          "url": "https://searchconsole.ai/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "Connects Search Console to Codex/ChatGPT/Claude Code/Cursor read-only; SEO analysis becomes a prompt, not a dashboard exercise.",
+          "usefulness": "Direct marketing-lane leverage: Egypt fitout lead-gen and Buildn site SEO can be queried by the resident agents safely."
+        },
+        {
+          "title": "Multiplayer ADE for Teams Alignment (Show HN)",
+          "url": "https://chord.xerus.ai/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "Collaborative agent-development environment aimed at team alignment; the multiplayer dimension of agent work is arriving.",
+          "usefulness": "Comparanda for Buildn OS's review/annotation surfaces for agent-produced artifacts."
+        },
+        {
+          "title": "Poldrix - self-hosted open-source data platform (AGPL-3.0)",
+          "url": "https://github.com/poldrix-org/poldrix",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "Fresh self-hosted data platform launch; agents need governed data planes and this is an open one.",
+          "usefulness": "Possible lightweight backing store for client agent workflows that must keep data in-house."
+        },
+        {
+          "title": "Microsoft Agent Control Specification (ACS): open-source spec to govern agent behavior",
+          "url": "https://microsoft.github.io/ai-agents-for-beginners/02-explore-agentic-frameworks/",
+          "source_type": "docs",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "Microsoft's new open specification for defining what agents can and cannot do across workflow stages; governance is becoming a spec, not a policy memo.",
+          "usefulness": "Reference point when wiring Buildn OS task gates and blocked-with-reason semantics into agent runtimes."
+        }
+      ]
+    },
+    {
+      "slug": "creative-tooling",
+      "title": "Creative + Media Tooling",
+      "selection_rationale": "Meta released Stem Fission, a new state-of-the-art music source separation model with a paper and one-command weights, and Claymation's stop-motion three.js kit with a built-in agent skill hit 796 points. Creative lanes have been untouched since Nov 6 and both items ship as immediately runnable artifacts.",
+      "sources": [
+        {
+          "title": "Stem Fission: source separation using pre-learned embeddings (facebookresearch)",
+          "url": "https://github.com/facebookresearch/stem-fission",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "Show HN #1 of the day (107 pts): conditions a separator on a self-supervised music foundation model (PupuM2D) pre-trained on millions of songs, no isolated stems needed; arXiv paper published.",
+          "usefulness": "One-command stem extraction (pip install from git + hf download) usable for client media work and for building audio-asset pipelines."
+        },
+        {
+          "title": "Stem Fission paper (arXiv 2612.27694)",
+          "url": "https://arxiv.org/abs/2612.27694",
+          "source_type": "paper",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "The architecture write-up: separation reformulated as conditioning on pre-learned embeddings rather than supervised stem pairs.",
+          "usefulness": "Pattern transferable to other media tasks: reuse a foundation model's representations instead of collecting paired ground truth."
+        },
+        {
+          "title": "Claymation: a stop-motion clay kit for three.js, with a skill for your coding agent",
+          "url": "https://github.com/fournarin/claymation",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "796 points: 240 KB kit plus an agent skill that lets Claude Code/Codex/Cursor author clay animations headlessly, no browser or screen needed.",
+          "usefulness": "Template for buildn skills: package a creative medium as a skill an agent can operate headlessly; candidate for Buildn marketing video assets."
+        },
+        {
+          "title": "Broland: planetary simulation engine in the browser",
+          "url": "https://github.com/adamveld12/broland",
+          "source_type": "repo",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "Show HN same-day launch: procedural world simulation running client-side.",
+          "usefulness": "Playground for interactive client-site visuals and for testing agent-authored WebGL scenes."
+        },
+        {
+          "title": "QBasically: BASIC in the browser",
+          "url": "https://www.qbasically.com/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "256-point launch reviving a classic language as a zero-install web app; nostalgia tooling with real education applications.",
+          "usefulness": "Example of extreme onboarding simplicity worth copying in Buildn product demos."
+        }
+      ]
+    },
+    {
+      "slug": "learning-craft",
+      "title": "Learning + Craft",
+      "selection_rationale": "'Writing Leads to Thinking' (834 pts) resurfaced a 2010 essay exactly as agent saturation raises the premium on un-delegatable thinking; the same page brought the public-domain 2027 preview and a 3D yacht-simulator learning tool. Fills the learning lane untouched since Dec 27's PKM survey with a different angle: the skill side, not the tool side.",
+      "sources": [
+        {
+          "title": "Writing Leads to Thinking (historians.org)",
+          "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+          "source_type": "blog",
+          "published_or_updated": "2010-02 (resurfaced 2026-12-28)",
+          "why_selected": "834 points, 190 comments: the argument that composition is the thinking process, not the record of it, resonating in the heaviest agent-assisted week of the year.",
+          "usefulness": "Grounds Buildn's planning/artifact-first preference: write the artifact to think, don't delegate the writing and lose the thinking."
+        },
+        {
+          "title": "What will enter the public domain in 2027?",
+          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+          "source_type": "news",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "430 points: annual preview; works from 1931 plus 1930 sound recordings open in the US on Jan 1.",
+          "usefulness": "Free high-quality material for client content and marketing assets: check it before licensing anything."
+        },
+        {
+          "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+          "url": "https://yacht-simulator.up.railway.app/",
+          "source_type": "product",
+          "published_or_updated": "2026-12-28",
+          "why_selected": "67-point launch combining written theory with interactive 3D drills; a compact model of good skill-teaching structure.",
+          "usefulness": "Template for Learnnt (or any buildn learning surface): pair reading with immediately executable practice."
+        },
+        {
+          "title": "AI in 2050: Three obsessions and a utopia (Royal Society)",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+          "source_type": "blog",
+          "published_or_updated": "2026-12-27",
+          "why_selected": "182 points: an institutional long-view worth reading against the week's trust incidents.",
+          "usefulness": "Perspective input for the Buildn OS bet on human-agent boundaries."
+        }
+      ]
+    }
+  ]
+}
